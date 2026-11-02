@@ -63,3 +63,7 @@ test
 test.zip
 testt.zip
 "no exploration"
+
+# Lab recording data (kept off GitHub)
+scripts/mouse_data/
+scripts/mouse_data_qc/

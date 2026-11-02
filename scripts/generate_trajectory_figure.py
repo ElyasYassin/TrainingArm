@@ -251,7 +251,7 @@ def main():
     env = gym.make('CenterReachOut-v0')
     
     # Load policy (update path as needed)
-    policy_path = "./policies/seed_42/best_policy.pickle"
+    policy_path = r"./policies/seed_42/best_policy.pickle"
     try:
         pi = pickle.load(open(policy_path, 'rb'))
         print(f"Loaded policy from {policy_path}")

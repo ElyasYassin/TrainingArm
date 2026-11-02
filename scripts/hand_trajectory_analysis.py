@@ -186,9 +186,8 @@ def collect_for_target(env, pi, target_pos, episodes=20, steps_per_episode=16):
 
         palm_traj, velocities = [], []
         for step in range(steps_per_episode):
-            # measure current
-            hand_qvel = np.copy(env.obs_dict['hand_qvel'])
-            velocities.append(np.linalg.norm(hand_qvel))
+            # measure current (end-effector velocity)
+            velocities.append(np.linalg.norm(env.obs_dict['palm_vel']))
 
             # act
             o = env.get_obs()

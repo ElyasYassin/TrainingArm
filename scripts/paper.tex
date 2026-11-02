@@ -1,0 +1,573 @@
+\documentclass[11pt]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage[nottoc]{tocbibind}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{comment}
+
+\usepackage{graphicx}
+
+% Title and Author
+\title{Investigating Rotational Dynamics in Motor Control: 
+The Interplay of Sensory Feedback and Neural Intrinsic Connectivity}
+
+\author{
+Elyas Larfi\thanks{Department of Computer Science, University of Colorado Denver. 
+Email: \texttt{elyas.larfi@ucdenver.edu}}
+\and
+Mazen~Al~Borno\thanks{Department of Computer Science, University of Colorado Denver. Email: \texttt{mazen.alborno@ucdenver.edu}}
+}
+
+\date{\today}
+
+% Custom commands
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\captionsetup[figure]{labelfont=bf}
+% New mouse-M1 text (2026-10-23) is wrapped in this environment for review; delete the colour once accepted
+\newenvironment{newtext}{\color{blue}}{}
+
+% Begin Document
+\begin{document}
+
+% Title Page
+\maketitle 
+
+% Abstract
+\begin{abstract}
+Neuroscientific studies have identified rotational dynamics in the motor cortex during reaching movements, suggesting an underlying low-dimensional oscillatory structure in motor control. However, a key question arises regarding whether these dynamics are driven by sensory information or intrinsic neural connections. In this work, we investigated these dynamics using the MuJoCo simulation environment and the MyoSuite upper extremity musculoskeletal model with 26 degrees-of-freedom (\textcolor{red}{are these DOFs all free, or are some fixed?}) and 32 muscles in a center-out reaching task trained via deep reinforcement learning. We observed that population-level dynamics exhibited structured rotational activity across neural activity, joint and fiber kinematics, but not muscle activations, suggesting that the rotational structure is more closely related to neural and joint/fiber interactions. Comparing artificial networks trained on the same task, we found that recurrent neural networks exhibited increased rotational dynamics and reduced neural tangling compared to feedforward neural networks. On task performance, recurrent neural networks exhibited increased robustness to noise perturbations, produced smoother movements and had less muscle activations than feedforward architectures. Our findings confirm prior work on simplified biomechanical models that indicate that sensory feedback contributes to rotational dynamics. Furthermore, our work shows that intrinsic neural dynamics can yield tangible benefits to reaching performance in the presence of noise. 
+\end{abstract}
+
+% Introduction
+\section{Introduction}
+% Broad motivation
+Primary motor cortex (M1) is a region of the brain responsible for the execution of voluntary movements. A longstanding debate concerns whether M1 activity reflects an internal dynamical system or the encoding of external movement parameters (or some combination of the two). The answer to this question is critical for understanding the computational role of M1 in generating and controlling movement. Early work by Georgopoulos et al. 1982 \cite{georgopoulos1982relations} suggested that many M1 neurons were tuned to movement direction and speed, suggesting a representational coding of movement parameters. Subsequent studies presented an alternative view whereas M1 population activity operates as a dynamic system, generating motor output through internal, time-evolving patterns rather than purely through the encoding of movement parameters \cite{kalidindi2021rotational, michaels2016neural, lara2018population, russo2018motor}. Low-dimensional rotational dynamics observed during reaching movements were interpreted to arise due to these putative internal dynamics \cite{churchland2012neural}. The emergence of such rotational dynamics has prompted growing interest in understanding their functional role and architectural origins. Do they support robustness, temporal coordination, or efficient motor output? Their functional utility remains undefined.\\
+
+% Computational modeling approaches (Deep RL for simulating reaching and neural dynamics)
+Computational modeling provides a powerful framework to explore these questions. By simulating neural systems in silico, we can examine whether similar population-level patterns emerge and whether they require recurrence, sensory feedback or specific task demands. Traditionally, such models were trained in simplified, open-loop settings \cite{kalidindi2021rotational} \cite{sussillo2015neural}. However, with the rise of deep reinforcement learning (RL), high-fidelity physics simulation environments and realistic musculoskeletal models, we can now leverage these new tools to study motor control and neural dynamics. By training controllers in physics-based RL environments to perform motor tasks \cite{aldarondo2024virtual} \cite{sanchez2011centeroutrlbmi} \cite{pohlmeyer2014stablebmi}, we can ask whether the emergent behavior and "neural" activity of these agents resemble their biological counterparts. This approach also allows us to observe how neural population activity evolves across learning, test their robustness to noise, and quantify properties like neural tangling or rotational structure in ways that directly parallel neurophysiological experiments. This computational framework has already been used to show that learned dynamics in RL agents can mirror cortical activity \cite{almani2024musim, xiao2024reinforcement}. \\
+
+Recurrent neural networks (RNNs), which possess intrinsic memory via feedback connections, have been shown to naturally develop smooth rotational dynamics when trained to perform motor tasks \cite{michaels2016neural, sussillo2015neural}. However, recent work has challenged the assumption that such dynamics require recurrence. Kalidindi et al. (2021)\cite{kalidindi2021rotational} trained both RNNs and multilayer perceptrons (MLPs) on motor control tasks and found that sensory feedback alone could sustain rotational structure, even in feedforward models lacking recurrent connections. However, their simulations used simplified limb dynamics and trained networks by directly differentiating through the system dynamics. While this differs slightly from our RL approach which learns through trial and error, both frameworks ultimately optimize similar task-level objectives. The $\mu$Sim framework \cite{almani2024musim} extended this line of inquiry using a more realistic musculoskeletal model of monkeys but focused primarily on ablation or removing recurrence from trained RNNs to evaluate the role of sensory feedback. They did not train separate MLPs and RNNs from the ground-up, which limits interpretability, as removing recurrence from a trained RNN inherently disrupts dynamics the model was optimized to use. As a result, any diminished rotational structure may arise due to this architectural mismatch rather than indicating that a feedforward network inherently can't produce these dynamics. \\
+
+% How is our work different
+In our work, we build on prior studies by comparing RNNs and MLPs trained in MuJoCo, a deep RL environment, using Myosuite's MyoArm model, a high-fidelity musculoskeletal human arm model. We ask: what role do intrinsic connections play in shaping neural population dynamics? Are recurrent networks more robust to noise, or better able to generate untangled trajectories? Do instrisic dynamics improve reaching performance? How does sensory feedback interact with recurrence to influence these dynamics? By exploring these questions, we aim to understand how recurrence and sensory feedback each contribute to the activity patterns seen in M1.  \textcolor{red}{These are all good questions.  We must be carefull that our work provides answers to these questions, and we should provide these answers in the discussion.  If we are not able to provide answers, we should not mention these questions here.}
+
+% Methodology
+\section{Methodology}
+
+\subsection{Arm Model}
+To achieve a physiologically realistic reaching task, we employed the MyoSuite MyoArm model implemented in the MuJoCo physics engine \cite{todorov2012mujoco} \cite{caggiano2022myosuite} \cite{almani2024musim}. The model captures the dynamics of the human upper limb, actuated by 63 Hill-type muscles. To improve training stability and computational efficiency, we reduced the action space from 63 to 32 muscles by excluding all intrinsic hand and finger actuators. These distal muscles primarily influence fine grasping and postural control rather than gross reaching motions and thus contribute minimally to the task objective. The retained subset includes shoulder, elbow, forearm, and wrist muscles responsible for generating the primary joint torques involved in target-directed reaching movements. Each muscle is modeled using experimentally validated force-length-velocity properties, tendon compliance, and muscle activation dynamics derived from OpenSim upper-limb models \cite{holzbaur2005model} \cite{saul2015benchmarking}. The model comprises 44 kinematic angles, including scapulothoracic and glenohumeral rotations, elbow flexion/extension, forearm pronation/supination, wrist flexion/extension and deviation, and detailed finger and thumb articulation \textcolor{red}{If the muscles actuating the fingers are off, then it is useless to have these joint angles.  How many joint angles do we have that can change? I see that we say 26 DOFs in the abstract}. This full-body configuration allows the exploration of biologically grounded sensory feedback during goal-directed reaching, supporting the investigation of how higher-dimensional muscle activations give rise to coordinated, dexterous behavior.
+
+\begin{comment}
+This reduction preserves the biomechanical realism of the reaching behavior while simplifying the control problem faced by the learning agent. Furthermore, limiting the muscle set to the  proximal group mitigates the dimensionality mismatch between the observation space and the control space, leading to faster convergence and smoother activation patterns. In addition, this abstraction aligns the simulated task more closely with studies of motor cortical control, where reaching behavior is typically analyzed in terms of proximal muscle synergies rather than individual finger articulations.
+\end{comment}
+%%
+% Describe Myosuite and MuJOCO environment:
+% - Musculoskeletal structure (number of muscles, joints and degrees of freedom)
+% - MuJoCo
+% - Inclusion of physical dynamics (gravity, inertia, tendon compliance)
+% - How it differs from kinematic-only models (i.e. dynamic simulation of forces, muscle activation delays)
+% - Explain how this differs from uSim environment (why did we use myosuite instead of uSim)
+%%
+
+\subsection{Environment and Task}
+\label{sec:environment}
+
+We use the MuJoCo physics simulation environment \cite{todorov2012mujoco}, specifically implementing the center-out reaching task, a paradigm often used in motor control as it provides a fixed initial position, well-controlled movement kinematics and consistent directional structure across trials \cite{sussillo2015neural}\cite{churchland2012neural}\cite{sanchez2011centeroutrlbmi}. The targets are chosen through a round robin process, with the radius between the palm and the target set to 8 cm, a setup that is consistent with prior center-out reaching studies. The observation space consists of the musculoskeletal state, which are the joint angles/velocities, the fiber lengths/velocities and the muscle activations at the last timestep, and the task information, that is, the reach error. The action space includes the muscle activations for the 32 muscles. Each action component $ a_i \in [0,1]$ scales the activation of one muscle-tendon unit. \\
+
+We formulate a trajectory-level reward function composed of a jerk error term, a muscle activation term, and an endpoint reach error term \cite{kalidindi2021rotational}:  \\
+%%
+% Shouldn't be the same format
+\begin{equation}
+\mathcal{L}
+=
+\sum_{t=0}^{T}
+\left(
+\underbrace{\|\dddot{\mathbf{p}}_t\|_2^2}_{\text{jerk penalty}} 
++\underbrace{\|\mathbf{p}_t - \mathbf{p}^{*}\|_2^2}_{\text{reach error}}
++\underbrace{\|\mathbf{a}_t\|_2^2}_{\text{muscle effort}}
+\right),
+\label{eq:ours_loss}
+\end{equation}\\
+where $T$ denotes the episode length, $t$ is the current timestep, $p_{t}$ is the position at timestep $t$, $\mathbf{p}^{*}$ is the target position, $\dddot{\mathbf{p}}_t$ is the jerk at timestep $t$ (the third time derivative of the position), and $\mathbf{a}_t$ refers to the muscle effort at timestep $t$. 
+
+Each episode consists of 20 ms control and 2 ms integration timesteps. An episode  amounts to a total reach simulation duration of 320 ms. At each onset of an episode, the arm is initialized to a fixed position with the hand placed on the table with an equal distance of 8 cm to each of the 8 targets (Fig.~\ref{fig:setup1b}). The continuous sensory feedback provided to the network's observation space is subjected to a delay of 20 ms. 
+
+\begin{figure}[H]
+    \centering
+
+    % 1a: Schematic full width
+    \begin{subfigure}[b]{1.1\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/schematic_png.png}
+        \caption{} 
+        \label{fig:setup1a}
+    \end{subfigure}
+
+    \vspace{0.5em}
+
+    % 1b: Reaches
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/final_figures/Figure 10.png}
+        \caption{} 
+        \label{fig:setup1b}
+    \end{subfigure}
+    \hfill
+    % 1c: Bell-shaped profile
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/final_figures/vel_meanstd_04_Up-left.png}
+        \caption{} 
+        \label{fig:setup1c}
+    \end{subfigure}
+    
+    \caption{\textbf{Center-out reaching setup and kinematics.} (a) At each timestep $t$, the policy maps the current state $x_t$ to muscle commands $u_t$, which act on the musculoskeletal environment (MyoSuite) to produce the next state $x_{t+1}$, (b) Reaching trajectories to multiple targets (8 cm), and (c) Bell-shaped velocity profile averaged over 100 episodes, where each episode corresponds to a full trial from movement onset to episode termination at a fixed duration of 320 ms, with standard deviation.}
+    \label{fig:setup}
+\end{figure}
+
+\textcolor{red}{TODO: improve presentation of Fig. 1a.  Also, have a bigger picture of the arm.  Make sure that the images and the text are pasted as SVG or PDF (i.e., raster graphics)}.
+
+\textcolor{red}{TODO: Fig.1B: orthographic projection to show 3D reaches?}
+
+\textcolor{red}{TODO: in Fig. 1c, in the y-axis, I would just write: Speed.  In the title, I would remove: Up-left.}
+
+\textcolor{red}{TODO: make sure how your format (a), (b), (c) in the figures is consistent thorughout the manuscript.  In the figure, they seem to be bolded, while they don't see to be bolded elsewhere. Furthermore, the font size should be the same throughout the manuscript, i.e., there should not be a bigger (a) in some figure, and a smaller one in another figure.}
+
+\subsection{Network description}
+We compared two neural network architectures, an MLP and an RNN (Long Short-Term Memory) \cite{sandbrink2023contrasting} \cite{aldarondo2024virtual}, to investigate whether recurrent connectivity facilitates the emergence of population-level dynamics or confers any functional advantage during movement generation. Both models were trained to map proprioceptive and task-related inputs to muscle activations required for goal-directed reaching. The feedforward model consisted of two fully connected hidden layers with 256 units each. The recurrent model incorporated a single recurrent layer of 256 units followed by one fully connected hidden layer with 256 units. Both models utilized the tanh activation function. Models were trained with deep RL \cite{almani2024musim} \cite{xiao2024reinforcement}, specifically with proximal policy optimization (PPO) \cite{schulman2017proximal} implemented in stable baselines3 \cite{raffin2021stablebaselines3}. Each agent received rewards based on the reward function outlined in Section~\ref{sec:environment}. \\ \\
+The hyperparameters for the deep RL training were selected using bayesian optimization with a Tree-Structured Parzen Estimator, as implemented in Optuna \cite{akiba2019optuna}. The search space included the learning rate, entropy regularization coefficient, PPO clipping range, batch size, epochs and network architecture. Each trial was trained for 2 million environment timesteps to ensure fair comparison across configurations. We conducted 40 trials using a fixed random seed during search and retained the best-performing configuration for the final evaluation.
+
+
+\subsection{Behavioral and kinematic validation of the trained policy}
+
+Before analyzing the artificial neural data, we validated that the trained agent produced physiological reaching movements \cite{flash1985coordination}\cite{morasso1981spatial}. Across all eight target directions, the agent achieved a success rate of 90\%, defined by the end-effector stabilizing within a 1 cm radius of the target center (Figure~\ref{fig:setup1b}). Furthermore, as shown in Figure~\ref{fig:setup1c}, the synthesized velocity profile exhibited the characteristic bell-shaped curve commonly observed in reaching movements. This evaluation step ensured that the policy had successfully learned the center-out reaching task and that subsequent neural and musculoskeletal representations reflected an optimal controller rather than unstable or partially learned behaviors.
+
+%These behavioral checks collectively confirm that the agent achieved optimal reaching motions. Establishing this level of behavioral competence is essential prior to analyzing the neural and musculoskeletal representations underlying movement generation.
+
+\subsection{Rotational Dynamics}
+\label{sec:rotationaldynamicsmeth}
+
+Neural population activity in the primary motor cortex (M1) has been shown to exhibit low-dimensional oscillatory structure during movement generation. These rotational patterns are believed to reflect underlying dynamical processes that coordinate muscle activity for voluntary movement \cite{churchland2012neural}\cite{kalidindi2021rotational}\cite{lillicrap2013preference}\cite{sussillo2015neural}. To analyze whether similar dynamics emerge in our trained networks, we applied jPCA \cite{churchland2012neural} \cite{michaels2016neural} \cite{lara2018population}, a dimensionality-reduction technique designed to extract the dominant rotational components of high-dimensional feature  activity. jPCA first centers and normalizes the population activity, computes its principal components, and then fits a first-order linear dynamical system \[\dot{x}(t) = Mx(t)\]
+where \textit{M} is constrained to be skew-symmetric so that its eigenvalues are purely imaginary and correspond to rotational modes. $x(t)$ is defined as the neural population at time t and $\dot{x}(t)$ is defined as its temporal derivative representing the rate of change of the population dynamics at time t.
+Applying this method to neural network activity at a population level allowed us to visualize and quantify whether our networks developed rotational dynamics analogous to those observed in biological M1 populations. The variance and smoothness of these rotations provide insight into how recurrent connectivity and sensory feedback shape emergent population structure.
+
+A key challenge in analyzing the rotational dynamics is quantifying their quality beyond their mere presence. While the variance explained by jPCA planes captures how strongly rotational components dominate the population activity, it does not distinguish between smooth, stable rotations, and irregular or dynamically inconsistent trajectories. 
+
+To address this limitation, we introduce a composite rotational quality metric that evaluates both the geometric and dynamical properties of trajectories in the jPCA subspace. This metric captures four complementary aspects of rotational dynamics: circularity, directional consitency, temporal smoothness, and tangentialiaty. \\
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/final_figures/Figure_2.pdf}    \caption{Comparison of rotational dynamics (jPCA) between recurrent (RNN) and feedforward (MLP) policies across multiple representational levels of the motor system. Panels (a) and (b) show neural rotational dynamics for the RNN and MLP policies, respectively. Panels (c) and (d) show muscle activity rotational dynamics for the RNN and MLP policies. Panels (e) and (f) show kinematic rotational dynamics for the RNN and MLP policies. Panels (g) and (h) show joint-level rotational dynamics for the RNN and MLP policies.}
+    \label{fig:rotationaldynamics}
+\end{figure}
+
+\paragraph{Circularity}
+The presence of rotation in jPCA is fundamentally characterized by the relationship between the
+neural state $x(t)$ and its temporal derivative $\dot{x}(t)$, where a rotational system
+produces vectors that are approximately orthogonal \cite{churchland2012neural, kalidindi2021rotational}. Our circularity term (aspect ratio) captures this geometric property by
+measuring how evenly variance is distributed within the jPCA plane. 
+
+\begin{equation}
+\text{Circularity}_{\text{avg}} = \frac{1}{P} \sum_{p=1}^{P} \frac{\lambda_{\min}^{(p)}}{\lambda_{\max}^{(p)}}
+\end{equation}
+where $\lambda_{\min}^{(p)}$ and $\lambda_{\max}^{(p)}$ are the eigenvalues of the covariance matrix
+for plane $p$. A value of 1 corresponds to a perfect circle, while values near 0 indicate
+line-like trajectories. 
+
+\paragraph{Directional Consistency}
+Consistent rotational direction is a hallmark of autonomous neural dynamics. While muscle activity
+can exhibit counter-rotating trajectories depending on movement direction, neural population
+activity in motor cortex maintains a unified rotational flow \cite{russo2018motor}. This distinction
+motivates our monotonicity metric, which measures whether trajectories rotate consistently in a
+single direction over time.
+
+\begin{equation}
+\text{Monotonicity} = \frac{1}{T} \sum_{t=1}^{T} \mathbb{I}\left( \operatorname{sign}(\omega_t) = s^* \right),
+\quad
+s^* = \operatorname{mode}\left( \{ \operatorname{sign}(\omega_t) \}_{t=1}^{T} \right)
+\end{equation}
+where $\omega_t$ is the instantaneous angular velocity and $s^*$ is the dominant direction of
+rotation. A value of 1 indicates no reversals. 
+
+
+\paragraph{Temporal Smoothness}
+The temporal evolution of neural trajectories reflects an internally controlled dynamical process.
+Prior work has shown that the brain modulates the speed of neural trajectories to control movement
+timing and rhythm \cite{wang2018flexible}. Our speed consistency term captures this principle by
+penalizing variability in angular velocity, such that smooth, uniformly evolving trajectories
+receive higher scores.
+
+\begin{equation}
+\text{Speed Consistency} = \frac{1}{1 + \mathrm{CV}(|\omega|)}, \quad
+\mathrm{CV}(|\omega|) = \frac{\sigma(|\omega|)}{\mu(|\omega|)}
+\end{equation}
+where $\mathrm{CV}$ is the coefficient of variation of the angular speed. A value of 1 corresponds
+to perfectly uniform motion. 
+
+\paragraph{Tangential Flow}
+A defining feature of a dynamical system is that its state evolves continuously along a trajectory
+in state space. In rotational systems, this corresponds to motion that is predominantly tangential
+to the current state vector, rather than radial expansion or contraction. This notion is closely
+related to the concept of trajectory tangling, where well-structured neural dynamics exhibit
+consistent, non-intersecting flow fields \cite{russo2018motor}. Our tangentiality term enforces this
+property by measuring the alignment between the velocity vector and the local rotational direction. 
+
+\begin{equation}
+\text{Tangentiality} = \frac{1}{T} \sum_{t=1}^{T} \left| \sin(\phi_t) \right|, \quad
+\sin(\phi_t) = \frac{\|\mathbf{X}_t \times \mathbf{V}_t\|}{\|\mathbf{X}_t\| \, \|\mathbf{V}_t\|}
+\end{equation}
+where $\phi_t$ is the angle between the state $\mathbf{X}_t$ and velocity $\mathbf{V}_t$. A value of
+1 indicates purely tangential (orthogonal) motion. 
+
+Together, these components allow the model rotation score to capture not only the presence of
+rotational structure, but also the quality of that structure, extending beyond traditional variance-based analyses of jPCA.
+
+\paragraph{Rotational Goodness-of-Fit}
+To rigorously evaluate whether the temporal evolution of the neural state is governed by autonomous rotational dynamics, we calculate the Rotational Goodness-of-Fit Ratio (RGR) \cite{michaels2016neural}. Following established jPCA methods \cite{churchland2012neural, kalidindi2021rotational}, this metric compares the ability of a strictly rotational system to predict the state's derivative against that of an unconstrained linear system.
+
+\begin{equation}
+\text{RGR} = \frac{R^2(M_{\text{skew}})}{R^2(M_{\text{full}})}
+\end{equation}
+where $R^2(M_{\text{skew}})$ is the coefficient of determination when fitting the neural state derivative $\dot{\mathbf{X}}$ using a constrained skew-symmetric matrix ($M_{\text{skew}} = -M_{\text{skew}}^T$), and $R^2(M_{\text{full}})$ is the corresponding fit using an unconstrained matrix $M_{\text{full}}$ \cite{kalidindi2021rotational}. A ratio close to 1 confirms that the predictable variance in the population's temporal evolution is overwhelmingly governed by purely rotational dynamics, rather than expansions or contractions \cite{churchland2012neural, michaels2016neural}.
+
+\subsection{Down-sampling the neural activity}
+The disparity in dimensionality between neural activity, muscle activity and sensory feedback representations could confound comparisons by favoring higher-dimensional signals. To control for this effect, we down-sampled the neural population activity to match the dimensionality of the sensory feedback and muscle representations. Specifically, neural units were randomly sub-sampled to match the dimensionality of the joint and fiber sensory feedback (152 dimensions) and the muscle activity (32 dimensions). Rotational dynamics and tangling analyses were then recomputed on these reduced representations, following the procedure of Kalidindi et al.~\cite{kalidindi2021rotational}. As shown in Fig.~3(a,b)~\ref{fig:rotationaldynamics}, robust rotational structure persists in the down-sampled neural activity across both dimensionality-matched conditions, indicating that the observed rotational dynamics are not an artifact of higher neural dimensionality.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/final_figures/Final_Figure_3.pdf}
+    \caption{Comparison of rotational dynamics across policy architectures and representational levels. Boxplots show the jPCA rotation score computed from population activity across 10 random seeds for recurrent (RNN) and feedforward (MLP) policies after 10 million training steps. (a) Rotation scores computed from the full-dimensional representations of neural activity, muscle activations, and joint kinematics. (b) Rotation scores after dimensionality matching (32 units) to control for differences in representation size. Asterisks denote statistically significant differences between architectures (paired t-test). RNN policies exhibit significantly stronger rotational structure in neural activity than MLP policies, while muscle and kinematic representations show no significant architectural differences. The persistence of the neural effect after dimensionality matching indicates that the observed difference is not explained by representation dimensionality. }
+    \label{fig:rotationaldynamics}
+\end{figure}
+
+\subsection{Comparison to Real Mouse Motor Cortex Data}
+\subsubsection{Behavioural Task and Electrophysiology}
+
+Empirical rodent data was recorded from the primary motor cortex during a single-pellet reaching task. Head-fixed mice executed forelimb reaching toward a fixed target location. Forelimb movement was recorded at 150 frames per second and 3D marker trajectories were tracked across reaching episodes. Extracellular neural recordings were obtained from M1 and sorted into single units.
+
+For every reach, video frames corresponding to reach onset, peak extension and reach termination were manually annotated. The video and electrophyisology time bases were aligned using an exact linear mapping to convert frame-defined intervals into electrophysiology time. Reaches were screened for tracking fidelity blind to neural activity, retaining 213 anatomically plausible reaches across 8 mice.
+\begin{newtext}
+The analyses below use the 6 mice with at least 8 retained reaches and simulated kinematics (one further mouse was excluded after quality review), for a total of 203 reaches. Units with fewer than one spike per reach on average were discarded.
+\end{newtext}
+
+\subsubsection{Musculoskeletal Simulation}
+To model the biomechanical plant, a generic mouse forelimb model was scaled to each animal in OpenSim. Inverse kinematics followed by static optimization were used to estimate 6 kinematic joint angles/velocities and the activation profiles of 21 forelimb muscles for every reach.
+\begin{newtext}
+The kinematic signal available to the networks is 18-dimensional: 6 joint angles, 6 joint angular velocities, and the 3D positions of the hand and elbow.
+\end{newtext}
+
+\subsubsection{Model Architectures}
+\begin{newtext}
+To compare artificial networks against the recorded M1 activity, we trained networks with supervised learning to produce the 21 OpenSim muscle activations of each reach. We evaluated five architectures, each with two hidden layers of 128 units and a sigmoid output: a gated recurrent unit network with a small MLP readout (GRU+MLP), a GRU with a linear readout (GRU+lin), a long short-term memory network with a linear readout (LSTM), a vanilla $\tanh$ recurrent network with a linear readout (vanilla RNN), and a feedforward multilayer perceptron with $\tanh$ units (MLP). The GRU+lin and LSTM variants control for the readout and for the type of gating, respectively. All networks were trained with a mean-squared-error loss using Adam (learning rate $10^{-3}$, halved on validation plateaus), gradient-norm clipping at 1.0 and early stopping on a held-out validation set, on a fixed split of the retained reaches (141 training, 34 validation, 35 test). Each architecture was trained from 20 independent random seeds.
+
+\paragraph{Input conditions.} Networks were run at a time step of 3.79\,ms (89 steps over the analysis window). We trained them under two input conditions that differ in how much of the muscle time course must be generated internally:
+\begin{itemize}
+    \item \textit{Delayed sensory feedback} (main condition): the only input is the recorded 18-dimensional kinematics delayed by $D$ ms, so the network must produce the muscle activations $D$ ms ahead of what it senses. We used $D = 50$\,ms as the main condition and $D = 25, 100, 150$\,ms to vary the delay. Feedback is open loop: the network receives the recorded movement, not the movement its own output would produce.
+    \item \textit{Cue only}: the input carries no timing information. It consists of the start and end posture of the reach, held constant, and a brief go cue delivered after a 76\,ms preparatory period \cite{sussillo2015neural}. The whole muscle time course must then be generated by the network's own dynamics, so only recurrent architectures were trained in this condition.
+\end{itemize}
+
+\paragraph{Untrained controls.} For every trained network we kept an untrained twin with the identical initial weights (same seed, no gradient steps). Comparing each trained network with its own initialisation isolates what training adds beyond what the input alone imposes on the hidden state.
+\end{newtext}
+
+\subsubsection{Preprocessing and Trajectory Alignment}
+\begin{newtext}
+Neural spike trains were binned at $10\text{ ms}$ over a fixed analysis window $[\text{reach onset}, \text{reach onset} + \frac{1}{3}\text{ s}]$, smoothed with a Gaussian kernel ($\sigma = 2$ bins, i.e. 20\,ms) and resampled to $50$ time points. Network hidden states (the last hidden layer) over the same window were resampled to 50 time points and range-normalised per unit, as were the muscle activations and kinematics. For each mouse, trajectories were averaged over that mouse's reaches, giving one population trajectory per mouse and per system (M1, muscles, kinematics, each network).
+\end{newtext}
+
+Fixing the analysis window to $[\text{reach onset}, \text{reach onset} + \frac{1}{3}\text{ s}]$ places all populations on an identical temporal scale. This alignment is critical for scale-dependent metrics such as Trajectory Tangling ($Q$), as evaluating populations across unequal physical durations introduces time-scale distortions that confound velocity calculations with reach-duration variability.
+
+\begin{newtext}
+\subsubsection{Trajectory Tangling}
+\label{sec:tanglingmeth}
+Trajectory tangling \cite{russo2018motor} measures whether similar population states are followed by dissimilar future states, which a smooth autonomous dynamical system cannot produce. For a trajectory $\mathbf{x}(t)$ projected onto its top 6 principal components,
+\begin{equation}
+Q(t) = \max_{t'} \frac{\|\dot{\mathbf{x}}_t - \dot{\mathbf{x}}_{t'}\|^2}{\|\mathbf{x}_t - \mathbf{x}_{t'}\|^2 + \varepsilon},
+\end{equation}
+where $\varepsilon$ is $0.1$ times the total variance of $\mathbf{x}$. We summarise each trajectory by the median of $Q(t)$ over time. As a null for M1, each unit's spike times were redrawn uniformly within each reach (100 shuffles), which preserves every unit's spike count but destroys temporal structure. The same definition is used for the reinforcement-learning policies in Section~\ref{sec:untangling}.
+
+\subsubsection{Output-Null Preparatory Activity}
+\label{sec:outputnullmeth}
+Activity before movement onset could, in principle, drive the muscles prematurely. Motor cortex avoids this by confining preparatory activity largely to output-null dimensions, which do not affect the muscles \cite{kaufman2014cortical}. We quantified this with the potent ratio. A ridge regression from movement-period activity to the muscle activations was fitted within the top 20 principal components of movement activity, and its top 4 output directions defined the output-potent subspace. The potent ratio is the fraction of preparatory-period variance that falls in this subspace divided by the corresponding fraction of movement-period variance. A ratio near 1 means preparation uses the output-potent dimensions as much as movement does; a ratio well below 1 means preparation is output-null. Following \cite{kaufman2014cortical, elsayed2016reorganization}, variance was computed across reach conditions, here three terciles of reach amplitude. The preparatory window was the 76\,ms before movement onset, matching the networks' preparatory period (a 300\,ms window was also tested for M1), and the M1 null was 50 within-epoch spike shuffles. Only the cue-only networks have a preparatory period, so the comparison uses them.
+
+\subsubsection{Statistics}
+The unit of analysis for networks is a trained network (one seed), whose value is the median over the 6 mice. Trained networks were compared with their own untrained initialisations with two-sided Wilcoxon signed-rank tests paired by seed, with Holm correction across the networks in each family. The output-null tests were specified before the 20-seed results were examined. Because only 6 mice are available, we also estimated the power to detect a network--M1 correlation across mice, given the measured split-half reliability of M1 tangling.
+\end{newtext}
+
+
+
+%% Results
+% Main results:
+% - neural population geometry are replicated in our ANN models but not observed in the muscle activity
+% - neural tangling in RNNs vs MLPs
+% - robustness to noise
+% 
+\section{Results}
+\subsection{Emergence of Rotational Dynamics}
+To investigate the dynamics underlying biologically realistic movement, we trained artificial neural networks using deep reinforcement learning to control a complex, 27 degrees-of-freedom. Myosuite musculoskeletal arm model \cite{caggiano2022myosuite} in a 3-dimensional center-out reaching task. Following training, we validated the behavioral and kinematic results of the reaches and confirmed that both RNN and MLP policies successfully learned the reaching task \cite{flash1985coordination}\cite{morasso1981spatial}.
+
+Having established an optimal and physiologically consistent controller, we applied jPCA to the hidden layers of both the recurrent and non-recurrent architectures. We found that the population activity of both the RNN and MLP exhibited strong, structured rotational dynamics across the different reaching conditions. This demonstrates that rotational geometries naturally emerge as low-dimensional strategies in both recurrent and purely feedforward architectures. While previous work has observed these rotational dynamics in simplified two-link planar arm models \cite{kalidindi2021rotational} or in highly complex arm models but performing different tasks such as cycling \cite{almani2024musim}, our results confirm that these dynamics scale to 3D point-to-point reaching tasks in realistic musculoskeletal bodies.
+
+To further characterize the representational transformations within the motor system, we investigated the rotational dynamics of the network's sensory inputs and motor outputs. When applying jPCA to the 32 muscle activations driving the movement, we found that they were absent. These findings are highly consistent with physiological recordings showing that EMG signals do not exhibit rotational dynamics during reaching \cite{kalidindi2021rotational} \cite{churchland2012neural}. In contrast, applying jPCA to the proprioceptive sensory feedback, comprising joint angles, joint velocities, fiber lengths and fiber velocities, revealed strong rotational dynamics. This is consistent with previous literature \cite{kalidindi2021rotational}
+
+To ensure that the observed rotational dynamics were not an artifact of the networks high dimensionality compared to the physical outputs and the sensory inputs, we performed down sampling. Neural units were randomly sub-sampled to match the dimensionality of the sensory feedback (152 dimensions) and the muscle activation space (32 dimensions). Following this dimensionality matching, the rotational dynamics of the neural activity weakened but remained strong and robust across conditions, proving that the rotations are not an artifact but rather a property of the networks dynamics. \\
+
+While both architectures exhibited rotational dynamics in their population level activity, a qualitative analysis of the jPCA trajectories as shown in  Fig.~2(a,b)~\ref{fig:rotationaldynamics} shows that RNN activity shows smoother rotations with consistent directionality across reaching conditions. In contrast, MLP trajectories exhibited less stable and more irregular dynamics. To quantify these differences, we evaluated the rotational quality metric described in the methodology section~\ref{sec:rotationaldynamicsmeth}. Across fixed random seeds (seeds 1-10), RNNs consistently achieved higher scores in monotonicity, speed consistency and tangentiality. Interestingly, the circularity was comparable between the two models. This result highlights an important distinction: although both architectures exhibit comparable explained variance, their underlying dynamics differ substantially. In particular, similar circularity and variance do not imply similar dynamics behavior. Instead, RNNs produce rotations that are more consistent, smooth, tangential, whereas MLP dynamics are weaker, noisier and less stable. \\
+
+These findings suggest that while continuous sensory feedback is sufficient enough to produce rotational dynamics, recurrent connectivity plays a crucial role in shaping the quality and consistency of these dynamics. Notably, the rotational dynamics produced by RNNs strongly resemble 
+those observed in motor cortical activity, which are characterized by smooth and directionally consistent rotations.
+
+    \subsection{Progression of Dynamics While Training}
+To understand how the different architectures developed their respective strategies, we tracked their evolutions throughout the training (see Figure \ref{fig:progressiontraining})
+
+\subsection{Neural Untangling}
+\label{sec:untangling}
+To understand why these rotational dynamics emerge as a strategy, we quantified trajectory tangling, which measures whether similar neural states lead to divergent future states \cite{russo2018motor}. Biological motor cortices are known to exhibit remarkably low tangling compared to muscle activity, reinforcing the theory that the motor cortex utilizes intrinsic memory to maintain a stable, autonomous dynamical system. Rather than acting as a purely input-driven function of sensory feedback, this low-tangling, in theory, allows the system to be more robust to noise.
+\begin{newtext}
+Section~\ref{sec:mouseresults} tests the same prediction against recorded mouse M1 activity.
+\end{newtext}
+
+
+\subsection{Noise Robustness}
+One hypothesis suggests that  \cite{russo2018motor} 
+
+In our experimental paradigm, "noise" specifically refers to proprioceptive noise introduced only during testing, after training on noise-free observations. Thus, the policy may experience motor-output variability during training, but it is not trained on corrupted proprioceptive feedback. The models 
+
+
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/final_figures/final_figure_4.pdf}
+    \caption{(a) Rotational Dynamics of RNN neural data downsampled to sensory feedback sample size of 152. (b) Rotational Dynamics of RNN neural data downsampled to muscle sample size of 32. (c) Evolution of Rotational Dynamics score vs Neural Tangling for RNN (d) Evolution of Rotational Dynamics score vs Neural Tangling for MLP }
+    \label{fig:progressiontraining}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/final_figures/Figure_5.pdf}
+    \caption{Low neural trajectory tangling in the recurrent architecture and increased robustness to proprioceptive noise. (a) Scatter plot comparing the trajectory tangling of the hidden neural state versus the tangling of the generated muscle activations (EMG) for the recurrent (RNN, blue circles) and feedforward (MLP, orange squares) policies. (b) Box plot quantifying the neural tangling for RNN and MLP hidden states. (c–f) The functional consequences of injecting continuous observation noise into the sensorimotor loop.}
+    \label{fig:rotationaldynamics}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/final_figures/mouse_figure.pdf}
+    \caption{Low neural trajectory tangling in the recurrent architecture and increased robustness to proprioceptive noise. (a) Scatter plot comparing the trajectory tangling of the hidden neural state versus the tangling of the generated muscle activations (EMG) for the recurrent (RNN, blue circles) and feedforward (MLP, orange squares) policies. (b) Box plot quantifying the neural tangling for RNN and MLP hidden states. (c–f) The functional consequences of injecting continuous observation noise into the sensorimotor loop.}
+    \label{fig:rotationaldynamics}
+\end{figure}
+
+\subsection{Comparison with Real Mouse Motor Cortex Data}
+\label{sec:mouseresults}
+\begin{newtext}
+The reinforcement-learning results above concern artificial networks only. To test whether their key property, low tangling in recurrent networks, reflects what motor cortex actually does, we compared networks trained on recorded mouse reaches with M1 activity recorded during the same reaches (Methods, Section~\ref{sec:tanglingmeth}).
+
+\subsubsection{M1 is far less tangled than the muscles and the sensory feedback}
+Reach-averaged M1 activity had a median tangling of 0.066 across the 6 mice (range 0.045--0.096), roughly ten times lower than the simulated muscle activations (0.68) and the joint kinematics that serve as sensory feedback (0.71) (Fig.~\ref{fig:mousetangling}a). M1 was less tangled than its own spike-time shuffle in all 6 mice, so the low tangling reflects the temporal structure of M1 activity rather than its firing rates. Evaluated point by point in time, M1 tangling was below muscle tangling at every time point in every mouse. This reproduces in mouse the separation reported for primate M1 \cite{russo2018motor}, and it parallels the reinforcement-learning result in Fig.~5a, where policy hidden states were less tangled than the muscle commands they produced. Notably, the kinematics are highly tangled even though proprioceptive feedback exhibits rotational structure (Section~\ref{sec:untangling}): rotation alone does not imply the smooth, untangled flow seen in M1.
+
+\subsubsection{Gated recurrent networks come closest to M1, and training brings them there}
+When the only input was sensory feedback delayed by 50\,ms, the trained networks fell in a consistent order (Fig.~\ref{fig:mousetangling}b): gated recurrent networks were least tangled (GRU+MLP 0.13, GRU+lin 0.14, LSTM 0.13), followed by the vanilla RNN (0.19) and the feedforward MLP (0.28). Training lowered tangling for every architecture, in 20 of 20 seeds against each network's own untrained initialisation (untrained: gated 0.31--0.32, vanilla RNN 0.44, MLP 0.44). The ordering is robust to analysis choices: across 108 combinations of M1 preprocessing and tangling parameters, GRU+MLP was significantly less tangled than the MLP and the LSTM less tangled than the vanilla RNN in all 108, the full ordering gated $<$ vanilla $<$ MLP held in 90, and the training effect was significant for every architecture in all 108. The absolute distance to M1 depends on preprocessing (the M1 smoothing width alone changes M1 tangling by a factor of two), so we interpret the ordering and the direction of the training effect rather than a fixed ratio. Fig.~\ref{fig:mousetangling}c shows how training turns tangled, input-like trajectories into smooth, separated arcs.
+
+Even the best feedback-driven networks remained about twice as tangled as M1. Only networks that had to generate the movement internally reached M1's level: in the cue-only condition, trained gated networks had a tangling of 0.05 (GRU+MLP 0.052, GRU+lin 0.051), against 0.066 for M1 and 2.3 for the same networks untrained. The vanilla RNN failed to learn the cue-only task (test $R^2$ 0.23 against 0.36 for GRU+MLP) and stayed highly tangled (1.47).
+
+\subsubsection{Training gives gated networks M1-like output-null preparation}
+M1 activity in the 76\,ms before movement onset was largely confined to output-null dimensions: the potent ratio was 0.29 (median over mice), against 0.94 for its spike shuffle, and was below the shuffle in 5 of 6 mice (6 of 6 with a 300\,ms preparatory window; Fig.~\ref{fig:outputnull}a). The cue-only networks acquired the same property through training (Fig.~\ref{fig:outputnull}b). In untrained gated networks, preparatory activity was not output-null (potent ratio 1.00 for the GRU, 1.85 for the LSTM). Training reduced the ratio to 0.26 for GRU+MLP (20 of 20 seeds, Holm-corrected $p = 1.3\times10^{-5}$), 0.39 for GRU+lin (19/20, $p = 0.0014$) and 0.74 for the LSTM (19/20, $p = 3.4\times10^{-5}$). The GRU+MLP value matches M1 (0.29) and lies within the range across mice for 17 of 20 seeds. This did not occur without gating or without a clean preparatory period. In the vanilla RNN, training instead increased the ratio (0.24 to 0.47). When delayed feedback was also present during preparation, training left the GRU networks' ratio unchanged (10/20 and 11/20 seeds lower, not significant). The match is at the level of the population signature rather than individual mice: trained networks were not reliably closer to each mouse's own M1 value than their initialisations (significant after correction only for the LSTM).
+
+\subsubsection{Recurrence matters more as sensory feedback is delayed}
+Varying the feedback delay from 25 to 150\,ms showed that the advantage of recurrence grows with the delay (Fig.~\ref{fig:mousetangling}d). The ratio of MLP to LSTM tangling increased from 1.5 at 25\,ms to 2.1 at 50\,ms, 3.1 at 100\,ms and 3.8 at 150\,ms, and the reduction in tangling that training produced in GRU+MLP networks grew from 38\% to 79\%. At 150\,ms the MLP and vanilla RNN were as tangled as the kinematics (0.90 and 0.77), while gated networks remained at 0.18--0.24. The longer a network must bridge the gap between what it senses and what it must produce, the more it depends on gated recurrent dynamics. Fit quality fell with delay for all architectures (GRU+MLP test $R^2$ from 0.52 at 25\,ms to 0.20 at 150\,ms), so longer delays do not make the networks more M1-like overall.
+
+\subsubsection{Limits of the comparison}
+Three features of the data limit what this comparison can show. First, the rotational metrics used for the reinforcement-learning policies (Section~\ref{sec:rotationaldynamicsmeth}) did not separate reach-averaged M1 from its own spike shuffle in any mouse, whereas tangling did in all six. We therefore use tangling and output-null preparation, not jPCA rotation, as the bridge to M1. Second, the comparison establishes a shared population signature, not a correspondence for individual mice or reaches. Across-mouse correlations between network and M1 tangling were not robust to analysis choices, and untrained networks correlated with M1 as well as trained ones, so the covariation is carried by the input rather than by learned dynamics. Canonical-correlation, representational-similarity and direct-fit analyses likewise never exceeded what the kinematics alone explained. Third, these null results are expected given the data. M1 tangling ranked the mice with a split-half reliability of 0.74, but this ranking tracked recording quality ($\rho = -0.83$ with population reliability), and with 6 mice even a perfect model would be detected with a power of only 0.49. Simulated kinematics for the remaining 8 recorded mice (pending 3D tracking) would raise this to about 0.9.
+
+\begin{figure}[H]
+    \centering
+    \IfFileExists{images/final_figures/mouse_tangling.pdf}{%
+        \includegraphics[width=1\textwidth]{images/final_figures/mouse_tangling.pdf}}{%
+        \fbox{\parbox{0.9\textwidth}{\centering\vspace{2em}\textcolor{red}{TODO: mouse\_tangling.pdf}\vspace{2em}}}}
+    \caption{\textbf{Tangling in mouse M1 and in networks trained on the same reaches.} (a) Tangling of reach-averaged M1 activity, the simulated muscle activations and the joint kinematics (sensory feedback); M1 is about ten times less tangled. (b) Tangling of networks receiving sensory feedback delayed by 50\,ms, trained (filled) and untrained (open), 20 seeds each, with M1 for reference. (c) Example reach-averaged trajectories (top two principal components) for two mice, untrained and trained. (d) Tangling as a function of the feedback delay; the advantage of gated recurrence grows with the delay.}
+    \label{fig:mousetangling}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \IfFileExists{images/final_figures/mouse_output_null.pdf}{%
+        \includegraphics[width=1\textwidth]{images/final_figures/mouse_output_null.pdf}}{%
+        \fbox{\parbox{0.9\textwidth}{\centering\vspace{2em}\textcolor{red}{TODO: mouse\_output\_null.pdf}\vspace{2em}}}}
+    \caption{\textbf{Output-null preparatory activity.} (a) Potent ratio of M1 preparatory activity in each mouse against its spike shuffle; values below 1 indicate that preparation avoids the dimensions that drive the muscles. (b) Potent ratio of cue-only networks before (light) and after (dark) training, paired by seed (20 seeds). Training makes gated networks' preparation output-null, reaching M1's level for GRU+MLP (horizontal line: M1 median; band: range across mice). Asterisks: Holm-corrected Wilcoxon signed-rank tests.}
+    \label{fig:outputnull}
+\end{figure}
+\end{newtext}
+
+
+% Discussion
+\section{Discussion}
+% Summary of results obtained
+A central and ongoing conversation in motor neuroscience centers on whether the motor cortex functions primarily as an autonomous dynamical pattern generator or as an optimal feedback controller that continuously integrates sensory feedback to guide movement. While the discovery of rotational population dynamics \\
+% How do those results address the topic (Interpretation)
+% Points that we want to drive
+
+    % Relation to biological motor control literature
+    % Realistic environment: MuJoCo + Myosuite
+Our findings substantiate the claim from Kalidindi et al. \cite{kalidindi2021rotational} that previous non-recurrent models did not show rotational dynamics because the sensory feedback heavily or solely relied on muscle recordings signals, which did not show any smooth rotational dynamics so it makes sense that they would not drive the neural rotational dynamics. Furthermore, our model sees  \\
+
+While many prior studies rely on simplified models, mainly the planar two-link arm described by Li and Todorov (2004) \cite{li2004ilqr}, our approach employs a more complex and physiologically accurate musculoskeletal model of the human arm (see Section~\ref{tab:myoarm_muscles}). \\
+
+Recent critiques have argued that rotational dynamics identified via jPCA may simply reflect traveling waves of sequential neural activation \cite{lebedev2019analysis} \cite{kuzmina2024travelling}. However, our results directly demonstrate that these rotations are not a trivial byproduct of sequential activation. When comparing recurrent and feedforward networks trained on the same reaching task, we found that the population of neurons in the recurrent network architecture autonomously converged to a rotational structure. If rotational dynamics were merely an artifact of traveling waves, both architectures would exhibit them equally. Instead, the consistency of recurrent networks producing these rotational dynamics proves that they specifically require intrinsic recurrence. Crucially, these rotational dynamics show significant functional benefits for motor control, specifically maximizing the network's robustness to noise. Networks with smoother rotational trajectories exhibit low neural tangling, less jerky motion and less effort. \\
+
+    % Architecture as an inductive bias
+The contrast between recurrent and feedforward policies ... \\
+By using hyperparameter optimization as outlined in the methodology, together with paired-seed t-tests, we reduce the likelihood that observed differences arise from suboptimal tuning or random seed effects rather than architectural factors.
+
+
+
+
+
+% Limitations and Direction
+% Mention Myosuite's limitations (same as cquiring musculoskeletal skills with curriculum based reinforcement learning)
+
+\\ \\
+% RL Limitations
+Reinforcement learning remains a relatively new approach in the study of neural activity in the motor cortical areas, especially within the context of biologically grounded models. Our work contributes to this space by demonstrating that deep reinforcement learning agents trained to perform physiologically realistic tasks in high-fidelity physics-based simulation environments can exhibit neural population dynamics similar to biological counterparts. By comparing recurrent and feedforward models, we show that using RL-based methods might be an easier way to uncover the biological importance of different architectures. \\
+We do acknowledge that although our simulation environment and arm model are highly sophisticated, they still remain an imperfect representations and simplification of \cite{chiappa2024acquiring} \cite{} %citations
+\\ \\
+
+
+
+% The current study’s findings suggest a promising avenue for improving brain–machine interface performance, particularly for individuals with motor impairments, by leveraging neural population dynamics during movement to enhance BMI encoding strategies \cite{pandarinath2015als}.
+% Future:
+% Grasping and Posture tasks in a more realistic environment
+
+
+
+% References
+\bibliographystyle{unsrt}
+\bibliography{sample}
+
+
+% Appendix (optional)
+\appendix
+\section{Appendix}
+Include supplementary material or derivations here.
+
+\section*{Appendix A: Hyperparameter Configuration}
+
+The training and evaluation of all reinforcement learning models were performed using the following hyperparameter settings derived from the PPO configurations used for the MLP and LSTM controllers.
+
+\subsection*{MLP Policy (MlpPolicy)}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{l l c}
+\hline
+\textbf{Parameter} & \textbf{Description} & \textbf{Value} \\
+\hline
+\texttt{learning\_rate} & Learning rate for the optimizer & $1.92\times10^{-4}$ \\
+\texttt{ent\_coef} & Entropy regularization coefficient & $5.32\times10^{-5}$ \\
+\texttt{clip\_range} & PPO clipping range & 0.114 \\
+\texttt{n\_steps} & Rollout horizon per PPO update & 512 \\
+\texttt{n\_epochs} & Number of optimization epochs per update & 20 \\
+\texttt{batch\_size} & Minibatch size for PPO updates & 128 \\
+\texttt{device} & Training device & CPU \\
+\texttt{net\_arch} & Policy/value network structure & \texttt{[256, 256]} \\
+\texttt{activation\_fn} & Activation function & \texttt{Tanh} \\
+\hline
+\end{tabular}
+\caption{MLP policy hyperparameters.}
+\end{table}
+
+\subsection*{LSTM Policy (MlpLstmPolicy)}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{l l c}
+\hline
+\textbf{Parameter} & \textbf{Description} & \textbf{Value} \\
+\hline
+\texttt{learning\_rate} & Learning rate for the optimizer & $2.03\times10^{-4}$ \\
+\texttt{ent\_coef} & Entropy regularization coefficient & $3.23\times10^{-5}$ \\
+\texttt{clip\_range} & PPO clipping range & 0.0538 \\
+\texttt{n\_steps} & Rollout horizon per PPO update & 256 \\
+\texttt{n\_epochs} & Number of optimization epochs per update & 20 \\
+\texttt{batch\_size} & Minibatch size for PPO updates & 256 \\
+\texttt{device} & Training device & CPU \\
+\texttt{net\_arch} & Policy/value network structure & \texttt{[128, 128]} \\
+\texttt{activation\_fn} & Activation function & \texttt{Tanh} \\
+\hline
+\end{tabular}
+\caption{LSTM policy hyperparameters.}
+\end{table}
+
+It is important to note that the MLP and LSTM controllers do not share identical hyperparameters. This is intentional: recurrent neural networks require different optimization settings than feedforward architectures due to the presence of temporal dependencies, hidden-state dynamics, and the increased sensitivity of recurrent updates to learning rates, batch structure, and clipping thresholds. As a result, each model was assigned hyperparameters appropriate for its architecture while keeping the overall PPO framework consistent across experiments.
+
+\section*{Appendix B: Reward Function}
+% Detailed with weights etc...
+
+\section*{Appendix C: Training Details}
+% Total timesteps or episodes trained
+% Optimizer
+% Learning rate schedule
+% Early stopping / convergence criteria
+% Hardware setup
+Both the feedforward and recurrent policies were trained for approximately \textbf{10 million timesteps}. Training was terminated once the agents demonstrated stable and accurate reaching behavior, as determined through visual inspection of trajectories and convergence of episode returns. \\
+
+Experiments were conducted on a workstation equipped with an AMD Ryzen 5 5600X CPU. MuJoCo simulations were executed on CPU, and PPO network updates were performed on CPU as well. In our case, GPU acceleration was not utilized due to the small size of the neural network. \\
+
+% Add training graph to the Appendix
+
+\section*{Appendix D: Environment Specifications}
+\label{sec:envspecs}
+
+\begin{table}[H]
+\centering
+\caption{Muscle groups used and excluded in the reduced MyoArm environment. The reduced model keeps only proximal and forearm muscles relevant for reaching.}
+\begin{tabular}{ll}
+\toprule
+\textbf{Kept (Reach Muscles)} & \textbf{Removed (Hand / Finger Muscles)} \\
+\midrule
+DELT1, DELT2, DELT3 & FDS5, FDS4, FDS3, FDS2 \\
+SUPSP, INFSP, SUBSC & FDP5, FDP4, FDP3, FDP2 \\
+TMIN, TMAJ & EDC5, EDC4, EDC3, EDC2 \\
+PECM1, PECM2, PECM3 & EDM, EIP \\
+LAT1, LAT2, LAT3 & EPL, EPB, FPL, APL, OP \\
+CORB & RI2, LU\_RB2, UI\_UB2 \\
+TRIlong, TRIlat, TRImed, ANC & RI3, LU\_RB3, UI\_UB3 \\
+SUP & RI4, LU\_RB4, UI\_UB4 \\
+BIClong, BICshort, BRA, BRD & RI5, LU\_RB5, UI\_UB5 \\
+ECRL, ECRB, ECU & \\
+FCR, FCU, PL & \\
+PT, PQ & \\
+\bottomrule
+\end{tabular}
+\label{tab:myoarm_muscles}
+\end{table}
+
+\section*{Appendix E: Code link}
+For reproducibility and more details, our code is available at \url{https://github.com/ElyasYassin/TrainingArm}.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{image.png}
+    \caption{Elements of composite rotational score while the training progresses}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{image1.png}
+    \caption{Elements of composite rotational score at the end of training}
+    \label{fig:placeholder}
+\end{figure}
+
+\end{document}
