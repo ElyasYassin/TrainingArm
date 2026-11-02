@@ -1,0 +1,47 @@
+merged trajectories: 8 mice, 409 reaches, systems ['m1_new', 'rnn', 'mlp', 'muscle', 'feedback']
+  all: 409 reaches over 8 mice
+  keep: 213 reaches over 8 mice
+
+per-mouse [all]:
+  M49: n= 23  M1 tang=    5,814  Muscle tang=   72,188  Feedback tang=  124,388
+  M56: n= 40  M1 tang=    4,972  Muscle tang=   73,680  Feedback tang=  105,932
+  M58: n= 26  M1 tang=    5,204  Muscle tang=   72,678  Feedback tang=  152,459
+  M59: n= 33  M1 tang=    6,520  Muscle tang=  208,844  Feedback tang=  139,562
+  M97: n=115  M1 tang=    4,292  Muscle tang=   95,335  Feedback tang=   80,950
+  M159: n= 43  M1 tang=   12,464  Muscle tang=   64,717  Feedback tang=  174,958
+  M164: n= 14  M1 tang=   10,000  Muscle tang=   52,805  Feedback tang=  132,121
+  M271: n=115  M1 tang=    8,748  Muscle tang=   82,732  Feedback tang=  122,145
+
+per-mouse [keep]:
+  M49: n= 14  M1 tang=    4,695  Muscle tang=   92,838  Feedback tang=  125,484
+  M56: n= 28  M1 tang=    4,688  Muscle tang=  124,276  Feedback tang=  163,473
+  M58: n= 22  M1 tang=    6,502  Muscle tang=  107,261  Feedback tang=  152,167
+  M59: n= 25  M1 tang=    4,816  Muscle tang=  123,535  Feedback tang=  140,434
+  M97: n= 24  M1 tang=    4,526  Muscle tang=  104,786  Feedback tang=  127,160
+  M159: n=  3  M1 tang=    3,746  Muscle tang=   61,952  Feedback tang=   82,565
+  M164: n=  7  M1 tang=    6,042  Muscle tang=   46,707  Feedback tang=  119,048
+  M271: n= 90  M1 tang=    7,802  Muscle tang=   82,472  Feedback tang=   91,200
+
+chunks [all, K=10]:
+  38 chunks
+
+chunks [keep, K=10]:
+  18 chunks
+
+chunks [all, K=5]:
+  79 chunks
+
+chunks [keep, K=5]:
+  39 chunks
+
+Wrote report_summary_signals.json: 500 correlations
+  all  : 49/250 significant at p<0.05 (20%, chance is 5%)
+  keep : 36/250 significant at p<0.05 (14%, chance is 5%)
+
+per-mouse medians, good reaches:
+  metric                  M1         RNN         MLP      Muscle    Feedback
+  Complex-eig          0.679       0.730       0.668       0.306       0.348
+  Antisymmetry         0.777       0.737       0.706       0.373       0.286
+  R2_skew              0.114       0.176       0.138       0.045       0.091
+  Tangling             4,756      23,554      59,318      98,812     126,322
+  Circulation          0.101       0.115       0.132       0.138       0.746

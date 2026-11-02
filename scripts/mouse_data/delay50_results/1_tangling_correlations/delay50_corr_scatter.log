@@ -1,0 +1,36 @@
+Delay 50: Pearson r across 6 mice, network vs M1, 20 seeds (mean r, seeds > 0, seeds p<.05; trained vs untrained r: Wilcoxon paired by seed)
+
+ Tangling
+   GRU+MLP      trained r +0.51 (18/20 >0,  4 sig)   untrained +0.56 ( 0 sig)   tr vs untr p 0.93
+   GRU+lin      trained r +0.47 (16/20 >0,  2 sig)   untrained +0.56 ( 0 sig)   tr vs untr p 0.96
+   LSTM         trained r +0.59 (20/20 >0,  2 sig)   untrained +0.56 ( 1 sig)   tr vs untr p 0.60
+   vanilla RNN  trained r +0.58 (18/20 >0,  4 sig)   untrained +0.67 ( 4 sig)   tr vs untr p 0.19
+   MLP          trained r +0.26 (20/20 >0,  0 sig)   untrained +0.76 ( 6 sig)   tr vs untr p 0.00
+
+ R2_skew
+   GRU+MLP      trained r -0.05 ( 5/20 >0,  1 sig)   untrained -0.34 ( 0 sig)   tr vs untr p 0.01
+   GRU+lin      trained r -0.20 ( 4/20 >0,  0 sig)   untrained -0.34 ( 0 sig)   tr vs untr p 0.16
+   LSTM         trained r -0.04 ( 8/20 >0,  0 sig)   untrained -0.26 ( 1 sig)   tr vs untr p 0.02
+   vanilla RNN  trained r -0.23 ( 2/20 >0,  0 sig)   untrained -0.06 ( 0 sig)   tr vs untr p 0.12
+   MLP          trained r -0.44 ( 0/20 >0,  0 sig)   untrained -0.10 ( 0 sig)   tr vs untr p 0.00
+
+ Complex-eig
+   GRU+MLP      trained r -0.29 ( 3/20 >0,  2 sig)   untrained -0.49 ( 0 sig)   tr vs untr p 0.08
+   GRU+lin      trained r -0.19 ( 3/20 >0,  0 sig)   untrained -0.49 ( 0 sig)   tr vs untr p 0.00
+   LSTM         trained r +0.38 (17/20 >0,  0 sig)   untrained -0.57 ( 0 sig)   tr vs untr p 0.00
+   vanilla RNN  trained r -0.45 ( 2/20 >0,  1 sig)   untrained -0.42 ( 0 sig)   tr vs untr p 0.96
+   MLP          trained r -0.69 ( 0/20 >0,  5 sig)   untrained -0.50 ( 2 sig)   tr vs untr p 0.01
+
+ Antisymmetry
+   GRU+MLP      trained r +0.30 (16/20 >0,  1 sig)   untrained -0.32 ( 3 sig)   tr vs untr p 0.00
+   GRU+lin      trained r +0.23 (17/20 >0,  0 sig)   untrained -0.32 ( 3 sig)   tr vs untr p 0.00
+   LSTM         trained r +0.60 (19/20 >0,  7 sig)   untrained -0.42 ( 1 sig)   tr vs untr p 0.00
+   vanilla RNN  trained r -0.08 ( 7/20 >0,  1 sig)   untrained -0.41 ( 1 sig)   tr vs untr p 0.01
+   MLP          trained r -0.22 ( 3/20 >0,  0 sig)   untrained -0.25 ( 0 sig)   tr vs untr p 0.90
+
+ Circulation
+   GRU+MLP      trained r -0.11 ( 9/20 >0,  0 sig)   untrained -0.58 ( 0 sig)   tr vs untr p 0.00
+   GRU+lin      trained r +0.23 (17/20 >0,  0 sig)   untrained -0.58 ( 0 sig)   tr vs untr p 0.00
+   LSTM         trained r -0.23 ( 2/20 >0,  0 sig)   untrained -0.64 ( 0 sig)   tr vs untr p 0.00
+   vanilla RNN  trained r +0.17 (15/20 >0,  0 sig)   untrained -0.63 ( 1 sig)   tr vs untr p 0.00
+   MLP          trained r +0.09 (13/20 >0,  0 sig)   untrained -0.49 ( 0 sig)   tr vs untr p 0.00

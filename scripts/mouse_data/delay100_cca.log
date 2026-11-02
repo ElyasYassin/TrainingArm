@@ -1,0 +1,15 @@
+   M1 cut|20|onset prepared
+   M1 cut|20|warp prepared
+   M1 cut|30|onset prepared
+   M1 cut|30|warp prepared
+   M1 cut|40|onset prepared
+   M1 cut|40|warp prepared
+   M1 pad|20|onset prepared
+   M1 pad|20|warp prepared
+   M1 pad|30|onset prepared
+   M1 pad|30|warp prepared
+   M1 pad|40|onset prepared
+   M1 pad|40|warp prepared
+kinematics done: cca_full +0.325  cca_resid +0.211  rsa +0.089  rsa_partial +0.010  plane +0.052
+   rnn|trained            (449s)  cca_full +0.340  cca_resid +0.217  rsa +0.040  rsa_partial -0.024  plane +0.004
+   rnn|untrained          (811s)  cca_full +0.245  cca_resid +0.209  rsa +0.052  rsa_partial -0.049  plane +0.010

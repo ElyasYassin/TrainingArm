@@ -1,0 +1,101 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+M1 per reach + split-half reliability ...
+
+   split-half Z +1.60; per mouse rho M49 +0.13 M56 +0.07 M58 +0.29 M59 -0.11 M97 +0.25 M271 +0.09
+
+   kin done
+
+   kin done
+
+   fb25only done
+
+   fb25only done
+
+   fb50only done
+
+   fb50only done
+
+   cue done
+
+   cue done
+
+
+
+M1 per-reach tangling reliability (unit split-half): Z +1.60
+
+M1 vs kinematics per-reach tangling: Z +0.02
+
+
+
+network                          mean Z vs M1       p  sig+  sig-  p vs untr  Z vs kin
+
+kin|trained|rnn                         +0.82   0.000   0/20   0/20      0.000     +1.71
+
+kin|trained|gru_linear                  +0.71   0.001   1/20   0/20      0.000     +0.71
+
+kin|trained|pure_rnn                    +0.75   0.000   2/20   0/20      0.000     -0.93
+
+kin|trained|mlp                         -1.07   0.000   0/20   0/20      0.000     +5.62
+
+kin|untrained|rnn                       -0.52   0.002   0/20   0/20                +4.75
+
+kin|untrained|pure_rnn                  -2.05   0.000   0/20  11/20                +6.53
+
+kin|untrained|mlp                       -3.12   0.000   0/20  20/20                +5.89
+
+fb25only|trained|rnn                    -1.78   0.000   0/20   8/20      0.000     +3.50
+
+fb25only|trained|gru_linear             -2.00   0.000   0/20   8/20      0.000     +3.36
+
+fb25only|trained|pure_rnn               -1.69   0.000   0/20   7/20      0.001     +3.57
+
+fb25only|trained|mlp                    -1.68   0.000   0/20   1/20      0.000     +4.83
+
+fb25only|untrained|rnn                  -1.09   0.000   0/20   0/20                +4.91
+
+fb25only|untrained|pure_rnn             -2.27   0.000   0/20  14/20                +5.50
+
+fb25only|untrained|mlp                  -2.54   0.000   0/20  20/20                +5.88
+
+fb50only|trained|rnn                    -1.58   0.000   0/20   2/20      0.002     +2.73
+
+fb50only|trained|gru_linear             -1.70   0.000   0/20   8/20      0.003     +2.48
+
+fb50only|trained|pure_rnn               -1.09   0.000   0/20   0/20      0.000     +3.35
+
+fb50only|trained|mlp                    -1.27   0.000   0/20   0/20      0.000     +4.91
+
+fb50only|untrained|rnn                  -1.12   0.000   0/20   0/20                +4.94
+
+fb50only|untrained|pure_rnn             -2.56   0.000   0/20  20/20                +5.25
+
+fb50only|untrained|mlp                  -2.83   0.000   0/20  20/20                +5.22
+
+cue|trained|rnn                         -0.03   0.908   0/20   1/20      0.841     +0.66
+
+cue|trained|gru_linear                  -0.43   0.127   1/20   1/20      0.202     +1.42
+
+cue|trained|pure_rnn                    -0.09   0.674   0/20   2/20      0.105     -0.39
+
+cue|untrained|rnn                       -0.04   0.873   1/20   2/20                -0.54
+
+cue|untrained|pure_rnn                  +0.46   0.032   1/20   0/20                -0.09
+
+
+
+wrote reach_tangling_corr.json
+
+

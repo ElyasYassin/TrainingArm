@@ -1,0 +1,24 @@
+=== 21:17:18 delay sweep finished
+=== 21:17:18 tangling_compare
+    exit 1
+=== 21:32:17 lstm_compare
+    exit 0
+=== 21:36:33 delay50_corr_scatter
+    exit 0
+=== 21:40:00 delay50_tangling_robust
+    exit 0
+=== 21:43:29 delay50_level_shape
+    exit 0
+=== 21:56:39 delay50_extremes
+    exit 0
+=== 21:57:02 within_mouse_split
+    exit 0
+=== 22:08:44 delay50_cca
+    exit 0
+=== 22:58:29 delay50_tangling
+    exit 1
+=== 22:58:31 training_toward_m1
+    exit 0
+=== 22:59:16 similarity_to_m1
+    exit 1
+=== 22:59:37 ALL DONE

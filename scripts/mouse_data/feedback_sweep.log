@@ -1,0 +1,17 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+M1 averages (fixed) and shuffles ...
+   kinematics                   eigscore=0.3 antisym=0.266 r2_skew=0.145 tangling=4.09e+04 r2_in=1 pr=3.77  shape real 0.774 shuf 0.577
+   kin|trained|rnn              eigscore=0.389 antisym=0.305 r2_skew=0.273 tangling=5.06e+04 r2_in=0.813 pr=4.16  shape real 0.675 shuf 0.520  fit 0.741
+   kin|trained|gru_linear       eigscore=0.319 antisym=0.239 r2_skew=0.189 tangling=1.58e+05 r2_in=0.785 pr=4.55  shape real 0.868 shuf 0.611  fit 0.727
+   kin|trained|pure_rnn         eigscore=0.294 antisym=0.182 r2_skew=0.093 tangling=3.3e+05 r2_in=0.702 pr=4.86  shape real 0.568 shuf 0.379  fit 0.729
+   kin|untrained|rnn            eigscore=0.643 antisym=0.584 r2_skew=0.424 tangling=1.04e+04 r2_in=0.882 pr=3.03  shape real 0.783 shuf 0.601
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   kin|untrained|pure_rnn       eigscore=0.356 antisym=0.325 r2_skew=0.281 tangling=3.82e+04 r2_in=0.91 pr=3.45  shape real 0.805 shuf 0.596
+   fb25|trained|rnn             eigscore=0.671 antisym=0.716 r2_skew=0.411 tangling=8.19e+03 r2_in=0.788 pr=3.76  shape real 0.809 shuf 0.582  fit 0.623

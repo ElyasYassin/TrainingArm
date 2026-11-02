@@ -1,0 +1,237 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+
+
+90 tests, Wilcoxon signed-rank paired by seed (n=20), Holm-corrected
+
+
+
+Tangling (Russo)   M1 0.0661   kinematics 0.709   muscles 0.676
+
+  kin-driven (0 ms) GRU+MLP      untrained    0.381        -> trained    0.375  x 0.97  p_holm 1.0e+00 n.s. no change
+
+  kin-driven (0 ms) GRU+lin      untrained    0.381        -> trained    0.525  x 1.41  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) vanilla RNN  untrained     0.55        -> trained    0.619  x 1.10  p_holm 3.5e-01 n.s. no change
+
+  kin-driven (0 ms) MLP          untrained    0.412        -> trained    0.236  x 0.58  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       GRU+MLP      untrained    0.302        -> trained      0.2  x 0.64  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       GRU+lin      untrained    0.302        -> trained    0.188  x 0.63  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       vanilla RNN  untrained    0.554        -> trained    0.232  x 0.42  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       MLP          untrained    0.688 (=kin) -> trained    0.316  x 0.47  p_holm 1.7e-04 ***  beyond input
+
+  delay 50 ms       GRU+MLP      untrained    0.308        -> trained     0.17  x 0.56  p_holm 1.7e-04 ***  beyond input
+
+  delay 50 ms       GRU+lin      untrained    0.308        -> trained    0.158  x 0.51  p_holm 1.7e-04 ***  beyond input
+
+  delay 50 ms       vanilla RNN  untrained    0.436        -> trained    0.223  x 0.48  p_holm 1.7e-04 ***  beyond input
+
+  delay 50 ms       MLP          untrained    0.469        -> trained    0.338  x 0.75  p_holm 1.7e-04 ***  beyond input
+
+  cue only          GRU+MLP      untrained     2.38        -> trained   0.0485  x 0.02  p_holm 1.7e-04 ***  beyond input
+
+  cue only          GRU+lin      untrained     2.38        -> trained   0.0331  x 0.01  p_holm 1.7e-04 ***  beyond input
+
+  cue only          vanilla RNN  untrained     1.26        -> trained    0.486  x 0.37  p_holm 1.7e-04 ***  toward input
+
+
+
+Net turns   M1 0.718   kinematics 0.821   muscles 0.51
+
+  kin-driven (0 ms) GRU+MLP      untrained    0.774 (=kin) -> trained    0.768  x 0.98  p_holm 1.0e+00 n.s. no change
+
+  kin-driven (0 ms) GRU+lin      untrained    0.774 (=kin) -> trained    0.757  x 0.97  p_holm 2.1e-01 n.s. no change
+
+  kin-driven (0 ms) vanilla RNN  untrained    0.786 (=kin) -> trained    0.769  x 0.98  p_holm 3.5e-01 n.s. no change
+
+  kin-driven (0 ms) MLP          untrained     0.77 (=kin) -> trained      0.7  x 0.90  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       GRU+MLP      untrained    0.944 (=kin) -> trained     0.79  x 0.84  p_holm 1.7e-04 ***  toward input
+
+  delay 25 ms       GRU+lin      untrained    0.944 (=kin) -> trained    0.821  x 0.88  p_holm 1.7e-04 ***  toward input
+
+  delay 25 ms       vanilla RNN  untrained    0.938 (=kin) -> trained     0.79  x 0.85  p_holm 1.7e-04 ***  toward input
+
+  delay 25 ms       MLP          untrained    0.918 (=kin) -> trained     0.78  x 0.85  p_holm 1.7e-04 ***  toward input
+
+  delay 50 ms       GRU+MLP      untrained    0.955 (=kin) -> trained    0.768  x 0.80  p_holm 1.7e-04 ***  toward input
+
+  delay 50 ms       GRU+lin      untrained    0.955 (=kin) -> trained    0.814  x 0.85  p_holm 1.7e-04 ***  toward input
+
+  delay 50 ms       vanilla RNN  untrained    0.955 (=kin) -> trained    0.827  x 0.87  p_holm 2.2e-04 ***  toward input
+
+  delay 50 ms       MLP          untrained    0.939 (=kin) -> trained    0.784  x 0.83  p_holm 1.7e-04 ***  toward input
+
+  cue only          GRU+MLP      untrained    0.644        -> trained    0.733  x 1.14  p_holm 1.7e-04 ***  toward input
+
+  cue only          GRU+lin      untrained    0.644        -> trained    0.716  x 1.11  p_holm 1.7e-04 ***  toward input
+
+  cue only          vanilla RNN  untrained    0.634        -> trained    0.764  x 1.20  p_holm 2.0e-03 **   toward input
+
+
+
+R²_skew   M1 0.709   kinematics 0.133   muscles 0.107
+
+  kin-driven (0 ms) GRU+MLP      untrained    0.459        -> trained    0.368  x 0.79  p_holm 2.2e-04 ***  toward input
+
+  kin-driven (0 ms) GRU+lin      untrained    0.459        -> trained    0.248  x 0.54  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) vanilla RNN  untrained    0.383        -> trained    0.143  x 0.35  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) MLP          untrained    0.315        -> trained    0.388  x 1.19  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       GRU+MLP      untrained    0.414        -> trained    0.383  x 0.92  p_holm 1.0e-01 n.s. no change
+
+  delay 25 ms       GRU+lin      untrained    0.414        -> trained    0.395  x 0.96  p_holm 9.1e-01 n.s. no change
+
+  delay 25 ms       vanilla RNN  untrained    0.288        -> trained    0.357  x 1.21  p_holm 6.3e-04 ***  beyond input
+
+  delay 25 ms       MLP          untrained    0.183        -> trained    0.209  x 1.13  p_holm 5.7e-03 **   beyond input
+
+  delay 50 ms       GRU+MLP      untrained    0.427        -> trained    0.485  x 1.13  p_holm 1.0e-03 **   beyond input
+
+  delay 50 ms       GRU+lin      untrained    0.427        -> trained    0.484  x 1.12  p_holm 1.2e-02 *    beyond input
+
+  delay 50 ms       vanilla RNN  untrained    0.372        -> trained    0.401  x 1.10  p_holm 3.5e-01 n.s. no change
+
+  delay 50 ms       MLP          untrained    0.269        -> trained    0.317  x 1.18  p_holm 8.5e-04 ***  beyond input
+
+  cue only          GRU+MLP      untrained    0.328        -> trained    0.418  x 1.23  p_holm 8.5e-04 ***  beyond input
+
+  cue only          GRU+lin      untrained    0.328        -> trained    0.506  x 1.57  p_holm 1.7e-04 ***  beyond input
+
+  cue only          vanilla RNN  untrained    0.361        -> trained    0.447  x 1.21  p_holm 3.3e-04 ***  beyond input
+
+
+
+Complex-eig   M1 0.855   kinematics 0.237   muscles 0.24
+
+  kin-driven (0 ms) GRU+MLP      untrained    0.559        -> trained    0.343  x 0.62  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) GRU+lin      untrained    0.559        -> trained    0.255  x 0.45  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) vanilla RNN  untrained    0.356        -> trained    0.223  x 0.59  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) MLP          untrained    0.466        -> trained    0.435  x 0.93  p_holm 3.1e-01 n.s. no change
+
+  delay 25 ms       GRU+MLP      untrained    0.738        -> trained    0.624  x 0.84  p_holm 1.7e-04 ***  toward input
+
+  delay 25 ms       GRU+lin      untrained    0.738        -> trained    0.594  x 0.81  p_holm 1.7e-04 ***  toward input
+
+  delay 25 ms       vanilla RNN  untrained    0.438        -> trained    0.575  x 1.37  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       MLP          untrained    0.518        -> trained    0.594  x 1.11  p_holm 8.5e-04 ***  beyond input
+
+  delay 50 ms       GRU+MLP      untrained    0.768        -> trained    0.753  x 0.98  p_holm 1.0e+00 n.s. no change
+
+  delay 50 ms       GRU+lin      untrained    0.768        -> trained    0.695  x 0.92  p_holm 1.7e-04 ***  toward input
+
+  delay 50 ms       vanilla RNN  untrained    0.605        -> trained     0.65  x 1.11  p_holm 9.5e-02 n.s. no change
+
+  delay 50 ms       MLP          untrained    0.636        -> trained    0.682  x 1.09  p_holm 1.0e-03 **   beyond input
+
+  cue only          GRU+MLP      untrained    0.323        -> trained    0.491  x 1.49  p_holm 1.0e-03 **   beyond input
+
+  cue only          GRU+lin      untrained    0.323        -> trained    0.509  x 1.58  p_holm 1.7e-04 ***  beyond input
+
+  cue only          vanilla RNN  untrained    0.178        -> trained    0.608  x 3.38  p_holm 1.7e-04 ***  beyond input
+
+
+
+Antisymmetry   M1 0.883   kinematics 0.204   muscles 0.27
+
+  kin-driven (0 ms) GRU+MLP      untrained    0.519        -> trained    0.364  x 0.67  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) GRU+lin      untrained    0.519        -> trained    0.305  x 0.56  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) vanilla RNN  untrained    0.341        -> trained    0.172  x 0.52  p_holm 1.7e-04 ***  toward input
+
+  kin-driven (0 ms) MLP          untrained    0.466        -> trained    0.366  x 0.78  p_holm 1.2e-02 *    toward input
+
+  delay 25 ms       GRU+MLP      untrained     0.62        -> trained    0.665  x 1.06  p_holm 2.2e-02 *    beyond input
+
+  delay 25 ms       GRU+lin      untrained     0.62        -> trained    0.638  x 1.04  p_holm 1.0e+00 n.s. no change
+
+  delay 25 ms       vanilla RNN  untrained    0.405        -> trained    0.617  x 1.55  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       MLP          untrained      0.5        -> trained    0.578  x 1.16  p_holm 2.2e-04 ***  beyond input
+
+  delay 50 ms       GRU+MLP      untrained    0.632        -> trained    0.795  x 1.24  p_holm 1.7e-04 ***  beyond input
+
+  delay 50 ms       GRU+lin      untrained    0.632        -> trained    0.751  x 1.21  p_holm 1.7e-04 ***  beyond input
+
+  delay 50 ms       vanilla RNN  untrained    0.562        -> trained    0.715  x 1.26  p_holm 3.3e-04 ***  beyond input
+
+  delay 50 ms       MLP          untrained    0.565        -> trained    0.738  x 1.32  p_holm 1.7e-04 ***  beyond input
+
+  cue only          GRU+MLP      untrained    0.499        -> trained    0.455  x 0.91  p_holm 1.0e+00 n.s. no change
+
+  cue only          GRU+lin      untrained    0.499        -> trained    0.522  x 1.05  p_holm 1.0e+00 n.s. no change
+
+  cue only          vanilla RNN  untrained    0.201 (=kin) -> trained    0.628  x 3.23  p_holm 1.7e-04 ***  beyond input
+
+
+
+Circulation   M1 0.0921   kinematics 0.105   muscles 0.067
+
+  kin-driven (0 ms) GRU+MLP      untrained   0.0991 (=kin) -> trained   0.0986  x 0.98  p_holm 1.0e+00 n.s. no change
+
+  kin-driven (0 ms) GRU+lin      untrained   0.0991 (=kin) -> trained   0.0971  x 0.97  p_holm 1.4e-01 n.s. no change
+
+  kin-driven (0 ms) vanilla RNN  untrained    0.101 (=kin) -> trained   0.0959  x 0.94  p_holm 1.2e-03 **   beyond input
+
+  kin-driven (0 ms) MLP          untrained    0.099 (=kin) -> trained   0.0901  x 0.90  p_holm 1.7e-04 ***  beyond input
+
+  delay 25 ms       GRU+MLP      untrained    0.115 (=kin) -> trained    0.102  x 0.88  p_holm 1.7e-04 ***  toward input
+
+  delay 25 ms       GRU+lin      untrained    0.115 (=kin) -> trained    0.105  x 0.92  p_holm 1.7e-04 ***  toward input
+
+  delay 25 ms       vanilla RNN  untrained    0.107 (=kin) -> trained    0.102  x 0.98  p_holm 7.4e-01 n.s. no change
+
+  delay 25 ms       MLP          untrained   0.0981 (=kin) -> trained    0.102  x 1.03  p_holm 1.9e-02 *    toward input
+
+  delay 50 ms       GRU+MLP      untrained    0.121 (=kin) -> trained   0.0987  x 0.81  p_holm 1.7e-04 ***  toward input
+
+  delay 50 ms       GRU+lin      untrained    0.121 (=kin) -> trained    0.105  x 0.87  p_holm 1.7e-04 ***  toward input
+
+  delay 50 ms       vanilla RNN  untrained    0.117 (=kin) -> trained    0.106  x 0.91  p_holm 4.8e-03 **   toward input
+
+  delay 50 ms       MLP          untrained    0.109 (=kin) -> trained    0.101  x 0.93  p_holm 1.7e-04 ***  beyond input
+
+  cue only          GRU+MLP      untrained   0.0793        -> trained   0.0939  x 1.18  p_holm 1.7e-04 ***  toward input
+
+  cue only          GRU+lin      untrained   0.0793        -> trained   0.0918  x 1.16  p_holm 1.7e-04 ***  toward input
+
+  cue only          vanilla RNN  untrained   0.0696        -> trained   0.0973  x 1.37  p_holm 8.5e-04 ***  toward input
+
+
+
+Verdict counts (condition x metric):
+
+  kin-driven (0 ms)  Tangling: 1b,0m,1t,2n  Net: 1b,0m,0t,3n  R²_skew: 1b,0m,3t,0n  Complex-eig: 0b,0m,3t,1n  Antisymmetry: 0b,0m,4t,0n  Circulation: 2b,0m,0t,2n
+
+  delay 25 ms        Tangling: 4b,0m,0t,0n  Net: 0b,0m,4t,0n  R²_skew: 2b,0m,0t,2n  Complex-eig: 2b,0m,2t,0n  Antisymmetry: 3b,0m,0t,1n  Circulation: 0b,0m,3t,1n
+
+  delay 50 ms        Tangling: 4b,0m,0t,0n  Net: 0b,0m,4t,0n  R²_skew: 3b,0m,0t,1n  Complex-eig: 1b,0m,1t,2n  Antisymmetry: 4b,0m,0t,0n  Circulation: 1b,0m,3t,0n
+
+  cue only           Tangling: 2b,0m,1t,0n  Net: 0b,0m,3t,0n  R²_skew: 3b,0m,0t,0n  Complex-eig: 3b,0m,0t,0n  Antisymmetry: 1b,0m,0t,2n  Circulation: 0b,0m,3t,0n
+
+saved metrics_vs_untrained.png/.svg
+
+

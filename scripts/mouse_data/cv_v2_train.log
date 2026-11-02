@@ -1,0 +1,801 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+v2 reaches: 213 over 8 mice {'49': 14, '56': 28, '58': 22, '59': 25, '97': 24, '159': 3, '164': 7, '271': 90} · 5 folds · seeds [42, 1, 7, 123, 2024] · cuda
+
+  kin      rnn        seed 42   fold 0  test R2 0.697  (14s)
+
+  kin      rnn        seed 42   fold 1  test R2 0.590  (11s)
+
+  kin      rnn        seed 42   fold 2  test R2 0.719  (11s)
+
+  kin      rnn        seed 42   fold 3  test R2 0.703  (14s)
+
+  kin      rnn        seed 42   fold 4  test R2 0.738  (12s)
+
+  kin      rnn        seed 1    fold 0  test R2 0.682  (10s)
+
+  kin      rnn        seed 1    fold 1  test R2 0.621  (10s)
+
+  kin      rnn        seed 1    fold 2  test R2 0.723  (16s)
+
+  kin      rnn        seed 1    fold 3  test R2 0.667  (11s)
+
+  kin      rnn        seed 1    fold 4  test R2 0.740  (11s)
+
+  kin      rnn        seed 7    fold 0  test R2 0.711  (12s)
+
+  kin      rnn        seed 7    fold 1  test R2 0.608  (19s)
+
+  kin      rnn        seed 7    fold 2  test R2 0.714  (16s)
+
+  kin      rnn        seed 7    fold 3  test R2 0.690  (16s)
+
+  kin      rnn        seed 7    fold 4  test R2 0.740  (15s)
+
+  kin      rnn        seed 123  fold 0  test R2 0.710  (13s)
+
+  kin      rnn        seed 123  fold 1  test R2 0.615  (23s)
+
+  kin      rnn        seed 123  fold 2  test R2 0.714  (20s)
+
+  kin      rnn        seed 123  fold 3  test R2 0.694  (16s)
+
+  kin      rnn        seed 123  fold 4  test R2 0.748  (17s)
+
+  kin      rnn        seed 2024 fold 0  test R2 0.687  (11s)
+
+  kin      rnn        seed 2024 fold 1  test R2 0.616  (11s)
+
+  kin      rnn        seed 2024 fold 2  test R2 0.721  (15s)
+
+  kin      rnn        seed 2024 fold 3  test R2 0.674  (11s)
+
+  kin      rnn        seed 2024 fold 4  test R2 0.734  (14s)
+
+  kin      gru_linear seed 42   fold 0  test R2 0.681  (8s)
+
+  kin      gru_linear seed 42   fold 1  test R2 0.593  (9s)
+
+  kin      gru_linear seed 42   fold 2  test R2 0.725  (12s)
+
+  kin      gru_linear seed 42   fold 3  test R2 0.692  (13s)
+
+  kin      gru_linear seed 42   fold 4  test R2 0.739  (13s)
+
+  kin      gru_linear seed 1    fold 0  test R2 0.711  (13s)
+
+  kin      gru_linear seed 1    fold 1  test R2 0.625  (10s)
+
+  kin      gru_linear seed 1    fold 2  test R2 0.718  (15s)
+
+  kin      gru_linear seed 1    fold 3  test R2 0.698  (17s)
+
+  kin      gru_linear seed 1    fold 4  test R2 0.722  (11s)
+
+  kin      gru_linear seed 7    fold 0  test R2 0.709  (13s)
+
+  kin      gru_linear seed 7    fold 1  test R2 0.614  (14s)
+
+  kin      gru_linear seed 7    fold 2  test R2 0.723  (16s)
+
+  kin      gru_linear seed 7    fold 3  test R2 0.700  (16s)
+
+  kin      gru_linear seed 7    fold 4  test R2 0.722  (12s)
+
+  kin      gru_linear seed 123  fold 0  test R2 0.698  (11s)
+
+  kin      gru_linear seed 123  fold 1  test R2 0.596  (11s)
+
+  kin      gru_linear seed 123  fold 2  test R2 0.714  (12s)
+
+  kin      gru_linear seed 123  fold 3  test R2 0.677  (13s)
+
+  kin      gru_linear seed 123  fold 4  test R2 0.739  (10s)
+
+  kin      gru_linear seed 2024 fold 0  test R2 0.693  (9s)
+
+  kin      gru_linear seed 2024 fold 1  test R2 0.601  (16s)
+
+  kin      gru_linear seed 2024 fold 2  test R2 0.724  (14s)
+
+  kin      gru_linear seed 2024 fold 3  test R2 0.688  (14s)
+
+  kin      gru_linear seed 2024 fold 4  test R2 0.742  (11s)
+
+  kin      pure_rnn   seed 42   fold 0  test R2 0.714  (17s)
+
+  kin      pure_rnn   seed 42   fold 1  test R2 0.588  (14s)
+
+  kin      pure_rnn   seed 42   fold 2  test R2 0.696  (24s)
+
+  kin      pure_rnn   seed 42   fold 3  test R2 0.695  (21s)
+
+  kin      pure_rnn   seed 42   fold 4  test R2 0.741  (21s)
+
+  kin      pure_rnn   seed 1    fold 0  test R2 0.673  (16s)
+
+  kin      pure_rnn   seed 1    fold 1  test R2 0.512  (19s)
+
+  kin      pure_rnn   seed 1    fold 2  test R2 0.701  (19s)
+
+  kin      pure_rnn   seed 1    fold 3  test R2 0.672  (21s)
+
+  kin      pure_rnn   seed 1    fold 4  test R2 0.712  (11s)
+
+  kin      pure_rnn   seed 7    fold 0  test R2 0.701  (15s)
+
+  kin      pure_rnn   seed 7    fold 1  test R2 0.587  (21s)
+
+  kin      pure_rnn   seed 7    fold 2  test R2 0.709  (21s)
+
+  kin      pure_rnn   seed 7    fold 3  test R2 0.649  (18s)
+
+  kin      pure_rnn   seed 7    fold 4  test R2 0.718  (23s)
+
+  kin      pure_rnn   seed 123  fold 0  test R2 0.679  (19s)
+
+  kin      pure_rnn   seed 123  fold 1  test R2 0.551  (24s)
+
+  kin      pure_rnn   seed 123  fold 2  test R2 0.668  (20s)
+
+  kin      pure_rnn   seed 123  fold 3  test R2 0.654  (31s)
+
+  kin      pure_rnn   seed 123  fold 4  test R2 0.662  (20s)
+
+  kin      pure_rnn   seed 2024 fold 0  test R2 0.698  (28s)
+
+  kin      pure_rnn   seed 2024 fold 1  test R2 0.597  (16s)
+
+  kin      pure_rnn   seed 2024 fold 2  test R2 0.710  (28s)
+
+  kin      pure_rnn   seed 2024 fold 3  test R2 0.681  (30s)
+
+  kin      pure_rnn   seed 2024 fold 4  test R2 0.725  (29s)
+
+  kin      mlp        seed 42   fold 0  test R2 0.646  (27s)
+
+  kin      mlp        seed 42   fold 1  test R2 0.554  (29s)
+
+  kin      mlp        seed 42   fold 2  test R2 0.651  (37s)
+
+  kin      mlp        seed 42   fold 3  test R2 0.621  (40s)
+
+  kin      mlp        seed 42   fold 4  test R2 0.687  (27s)
+
+  kin      mlp        seed 1    fold 0  test R2 0.647  (22s)
+
+  kin      mlp        seed 1    fold 1  test R2 0.549  (21s)
+
+  kin      mlp        seed 1    fold 2  test R2 0.659  (24s)
+
+  kin      mlp        seed 1    fold 3  test R2 0.633  (24s)
+
+  kin      mlp        seed 1    fold 4  test R2 0.676  (19s)
+
+  kin      mlp        seed 7    fold 0  test R2 0.652  (21s)
+
+  kin      mlp        seed 7    fold 1  test R2 0.562  (15s)
+
+  kin      mlp        seed 7    fold 2  test R2 0.646  (24s)
+
+  kin      mlp        seed 7    fold 3  test R2 0.618  (14s)
+
+  kin      mlp        seed 7    fold 4  test R2 0.687  (20s)
+
+  kin      mlp        seed 123  fold 0  test R2 0.649  (18s)
+
+  kin      mlp        seed 123  fold 1  test R2 0.574  (19s)
+
+  kin      mlp        seed 123  fold 2  test R2 0.638  (20s)
+
+  kin      mlp        seed 123  fold 3  test R2 0.627  (21s)
+
+  kin      mlp        seed 123  fold 4  test R2 0.693  (21s)
+
+  kin      mlp        seed 2024 fold 0  test R2 0.647  (19s)
+
+  kin      mlp        seed 2024 fold 1  test R2 0.564  (22s)
+
+  kin      mlp        seed 2024 fold 2  test R2 0.649  (21s)
+
+  kin      mlp        seed 2024 fold 3  test R2 0.621  (21s)
+
+  kin      mlp        seed 2024 fold 4  test R2 0.684  (21s)
+
+  fb25only rnn        seed 42   fold 0  test R2 0.528  (9s)
+
+  fb25only rnn        seed 42   fold 1  test R2 0.440  (11s)
+
+  fb25only rnn        seed 42   fold 2  test R2 0.535  (11s)
+
+  fb25only rnn        seed 42   fold 3  test R2 0.515  (11s)
+
+  fb25only rnn        seed 42   fold 4  test R2 0.554  (10s)
+
+  fb25only rnn        seed 1    fold 0  test R2 0.522  (11s)
+
+  fb25only rnn        seed 1    fold 1  test R2 0.462  (11s)
+
+  fb25only rnn        seed 1    fold 2  test R2 0.522  (13s)
+
+  fb25only rnn        seed 1    fold 3  test R2 0.494  (10s)
+
+  fb25only rnn        seed 1    fold 4  test R2 0.561  (11s)
+
+  fb25only rnn        seed 7    fold 0  test R2 0.528  (10s)
+
+  fb25only rnn        seed 7    fold 1  test R2 0.476  (10s)
+
+  fb25only rnn        seed 7    fold 2  test R2 0.533  (12s)
+
+  fb25only rnn        seed 7    fold 3  test R2 0.519  (12s)
+
+  fb25only rnn        seed 7    fold 4  test R2 0.564  (10s)
+
+  fb25only rnn        seed 123  fold 0  test R2 0.523  (10s)
+
+  fb25only rnn        seed 123  fold 1  test R2 0.457  (11s)
+
+  fb25only rnn        seed 123  fold 2  test R2 0.518  (12s)
+
+  fb25only rnn        seed 123  fold 3  test R2 0.513  (15s)
+
+  fb25only rnn        seed 123  fold 4  test R2 0.569  (11s)
+
+  fb25only rnn        seed 2024 fold 0  test R2 0.536  (11s)
+
+  fb25only rnn        seed 2024 fold 1  test R2 0.427  (12s)
+
+  fb25only rnn        seed 2024 fold 2  test R2 0.538  (15s)
+
+  fb25only rnn        seed 2024 fold 3  test R2 0.500  (11s)
+
+  fb25only rnn        seed 2024 fold 4  test R2 0.567  (12s)
+
+  fb25only gru_linear seed 42   fold 0  test R2 0.519  (9s)
+
+  fb25only gru_linear seed 42   fold 1  test R2 0.445  (8s)
+
+  fb25only gru_linear seed 42   fold 2  test R2 0.539  (8s)
+
+  fb25only gru_linear seed 42   fold 3  test R2 0.502  (8s)
+
+  fb25only gru_linear seed 42   fold 4  test R2 0.555  (8s)
+
+  fb25only gru_linear seed 1    fold 0  test R2 0.538  (7s)
+
+  fb25only gru_linear seed 1    fold 1  test R2 0.461  (7s)
+
+  fb25only gru_linear seed 1    fold 2  test R2 0.541  (9s)
+
+  fb25only gru_linear seed 1    fold 3  test R2 0.502  (10s)
+
+  fb25only gru_linear seed 1    fold 4  test R2 0.554  (8s)
+
+  fb25only gru_linear seed 7    fold 0  test R2 0.523  (8s)
+
+  fb25only gru_linear seed 7    fold 1  test R2 0.455  (7s)
+
+  fb25only gru_linear seed 7    fold 2  test R2 0.536  (8s)
+
+  fb25only gru_linear seed 7    fold 3  test R2 0.504  (8s)
+
+  fb25only gru_linear seed 7    fold 4  test R2 0.553  (8s)
+
+  fb25only gru_linear seed 123  fold 0  test R2 0.523  (6s)
+
+  fb25only gru_linear seed 123  fold 1  test R2 0.458  (7s)
+
+  fb25only gru_linear seed 123  fold 2  test R2 0.532  (8s)
+
+  fb25only gru_linear seed 123  fold 3  test R2 0.517  (11s)
+
+  fb25only gru_linear seed 123  fold 4  test R2 0.560  (8s)
+
+  fb25only gru_linear seed 2024 fold 0  test R2 0.529  (11s)
+
+  fb25only gru_linear seed 2024 fold 1  test R2 0.438  (9s)
+
+  fb25only gru_linear seed 2024 fold 2  test R2 0.530  (13s)
+
+  fb25only gru_linear seed 2024 fold 3  test R2 0.503  (10s)
+
+  fb25only gru_linear seed 2024 fold 4  test R2 0.543  (9s)
+
+  fb25only pure_rnn   seed 42   fold 0  test R2 0.514  (9s)
+
+  fb25only pure_rnn   seed 42   fold 1  test R2 0.442  (14s)
+
+  fb25only pure_rnn   seed 42   fold 2  test R2 0.536  (11s)
+
+  fb25only pure_rnn   seed 42   fold 3  test R2 0.489  (10s)
+
+  fb25only pure_rnn   seed 42   fold 4  test R2 0.551  (13s)
+
+  fb25only pure_rnn   seed 1    fold 0  test R2 0.523  (13s)
+
+  fb25only pure_rnn   seed 1    fold 1  test R2 0.441  (16s)
+
+  fb25only pure_rnn   seed 1    fold 2  test R2 0.546  (16s)
+
+  fb25only pure_rnn   seed 1    fold 3  test R2 0.497  (10s)
+
+  fb25only pure_rnn   seed 1    fold 4  test R2 0.533  (13s)
+
+  fb25only pure_rnn   seed 7    fold 0  test R2 0.504  (15s)
+
+  fb25only pure_rnn   seed 7    fold 1  test R2 0.438  (15s)
+
+  fb25only pure_rnn   seed 7    fold 2  test R2 0.534  (22s)
+
+  fb25only pure_rnn   seed 7    fold 3  test R2 0.501  (11s)
+
+  fb25only pure_rnn   seed 7    fold 4  test R2 0.525  (15s)
+
+  fb25only pure_rnn   seed 123  fold 0  test R2 0.506  (9s)
+
+  fb25only pure_rnn   seed 123  fold 1  test R2 0.452  (13s)
+
+  fb25only pure_rnn   seed 123  fold 2  test R2 0.531  (11s)
+
+  fb25only pure_rnn   seed 123  fold 3  test R2 0.471  (23s)
+
+  fb25only pure_rnn   seed 123  fold 4  test R2 0.523  (17s)
+
+  fb25only pure_rnn   seed 2024 fold 0  test R2 0.504  (12s)
+
+  fb25only pure_rnn   seed 2024 fold 1  test R2 0.450  (10s)
+
+  fb25only pure_rnn   seed 2024 fold 2  test R2 0.536  (24s)
+
+  fb25only pure_rnn   seed 2024 fold 3  test R2 0.492  (21s)
+
+  fb25only pure_rnn   seed 2024 fold 4  test R2 0.520  (13s)
+
+  fb25only mlp        seed 42   fold 0  test R2 0.513  (13s)
+
+  fb25only mlp        seed 42   fold 1  test R2 0.453  (17s)
+
+  fb25only mlp        seed 42   fold 2  test R2 0.534  (20s)
+
+  fb25only mlp        seed 42   fold 3  test R2 0.511  (22s)
+
+  fb25only mlp        seed 42   fold 4  test R2 0.530  (21s)
+
+  fb25only mlp        seed 1    fold 0  test R2 0.525  (17s)
+
+  fb25only mlp        seed 1    fold 1  test R2 0.444  (19s)
+
+  fb25only mlp        seed 1    fold 2  test R2 0.527  (17s)
+
+  fb25only mlp        seed 1    fold 3  test R2 0.492  (10s)
+
+  fb25only mlp        seed 1    fold 4  test R2 0.531  (17s)
+
+  fb25only mlp        seed 7    fold 0  test R2 0.526  (19s)
+
+  fb25only mlp        seed 7    fold 1  test R2 0.451  (15s)
+
+  fb25only mlp        seed 7    fold 2  test R2 0.527  (21s)
+
+  fb25only mlp        seed 7    fold 3  test R2 0.502  (14s)
+
+  fb25only mlp        seed 7    fold 4  test R2 0.538  (21s)
+
+  fb25only mlp        seed 123  fold 0  test R2 0.518  (13s)
+
+  fb25only mlp        seed 123  fold 1  test R2 0.447  (13s)
+
+  fb25only mlp        seed 123  fold 2  test R2 0.535  (21s)
+
+  fb25only mlp        seed 123  fold 3  test R2 0.503  (20s)
+
+  fb25only mlp        seed 123  fold 4  test R2 0.541  (21s)
+
+  fb25only mlp        seed 2024 fold 0  test R2 0.515  (15s)
+
+  fb25only mlp        seed 2024 fold 1  test R2 0.460  (16s)
+
+  fb25only mlp        seed 2024 fold 2  test R2 0.528  (21s)
+
+  fb25only mlp        seed 2024 fold 3  test R2 0.508  (21s)
+
+  fb25only mlp        seed 2024 fold 4  test R2 0.527  (14s)
+
+  fb50only rnn        seed 42   fold 0  test R2 0.413  (9s)
+
+  fb50only rnn        seed 42   fold 1  test R2 0.333  (11s)
+
+  fb50only rnn        seed 42   fold 2  test R2 0.409  (9s)
+
+  fb50only rnn        seed 42   fold 3  test R2 0.387  (9s)
+
+  fb50only rnn        seed 42   fold 4  test R2 0.449  (11s)
+
+  fb50only rnn        seed 1    fold 0  test R2 0.421  (8s)
+
+  fb50only rnn        seed 1    fold 1  test R2 0.346  (9s)
+
+  fb50only rnn        seed 1    fold 2  test R2 0.428  (11s)
+
+  fb50only rnn        seed 1    fold 3  test R2 0.401  (10s)
+
+  fb50only rnn        seed 1    fold 4  test R2 0.425  (8s)
+
+  fb50only rnn        seed 7    fold 0  test R2 0.413  (10s)
+
+  fb50only rnn        seed 7    fold 1  test R2 0.346  (9s)
+
+  fb50only rnn        seed 7    fold 2  test R2 0.413  (11s)
+
+  fb50only rnn        seed 7    fold 3  test R2 0.383  (12s)
+
+  fb50only rnn        seed 7    fold 4  test R2 0.448  (11s)
+
+  fb50only rnn        seed 123  fold 0  test R2 0.410  (10s)
+
+  fb50only rnn        seed 123  fold 1  test R2 0.347  (10s)
+
+  fb50only rnn        seed 123  fold 2  test R2 0.411  (12s)
+
+  fb50only rnn        seed 123  fold 3  test R2 0.381  (11s)
+
+  fb50only rnn        seed 123  fold 4  test R2 0.448  (11s)
+
+  fb50only rnn        seed 2024 fold 0  test R2 0.398  (11s)
+
+  fb50only rnn        seed 2024 fold 1  test R2 0.322  (12s)
+
+  fb50only rnn        seed 2024 fold 2  test R2 0.381  (9s)
+
+  fb50only rnn        seed 2024 fold 3  test R2 0.392  (12s)
+
+  fb50only rnn        seed 2024 fold 4  test R2 0.432  (12s)
+
+  fb50only gru_linear seed 42   fold 0  test R2 0.397  (7s)
+
+  fb50only gru_linear seed 42   fold 1  test R2 0.361  (8s)
+
+  fb50only gru_linear seed 42   fold 2  test R2 0.392  (8s)
+
+  fb50only gru_linear seed 42   fold 3  test R2 0.397  (9s)
+
+  fb50only gru_linear seed 42   fold 4  test R2 0.439  (8s)
+
+  fb50only gru_linear seed 1    fold 0  test R2 0.411  (8s)
+
+  fb50only gru_linear seed 1    fold 1  test R2 0.362  (9s)
+
+  fb50only gru_linear seed 1    fold 2  test R2 0.413  (9s)
+
+  fb50only gru_linear seed 1    fold 3  test R2 0.393  (9s)
+
+  fb50only gru_linear seed 1    fold 4  test R2 0.432  (10s)
+
+  fb50only gru_linear seed 7    fold 0  test R2 0.420  (9s)
+
+  fb50only gru_linear seed 7    fold 1  test R2 0.352  (9s)
+
+  fb50only gru_linear seed 7    fold 2  test R2 0.425  (9s)
+
+  fb50only gru_linear seed 7    fold 3  test R2 0.412  (10s)
+
+  fb50only gru_linear seed 7    fold 4  test R2 0.450  (9s)
+
+  fb50only gru_linear seed 123  fold 0  test R2 0.403  (7s)
+
+  fb50only gru_linear seed 123  fold 1  test R2 0.348  (7s)
+
+  fb50only gru_linear seed 123  fold 2  test R2 0.414  (9s)
+
+  fb50only gru_linear seed 123  fold 3  test R2 0.400  (7s)
+
+  fb50only gru_linear seed 123  fold 4  test R2 0.434  (8s)
+
+  fb50only gru_linear seed 2024 fold 0  test R2 0.428  (8s)
+
+  fb50only gru_linear seed 2024 fold 1  test R2 0.349  (8s)
+
+  fb50only gru_linear seed 2024 fold 2  test R2 0.399  (10s)
+
+  fb50only gru_linear seed 2024 fold 3  test R2 0.389  (9s)
+
+  fb50only gru_linear seed 2024 fold 4  test R2 0.435  (9s)
+
+  fb50only pure_rnn   seed 42   fold 0  test R2 0.396  (10s)
+
+  fb50only pure_rnn   seed 42   fold 1  test R2 0.332  (10s)
+
+  fb50only pure_rnn   seed 42   fold 2  test R2 0.392  (11s)
+
+  fb50only pure_rnn   seed 42   fold 3  test R2 0.383  (15s)
+
+  fb50only pure_rnn   seed 42   fold 4  test R2 0.427  (10s)
+
+  fb50only pure_rnn   seed 1    fold 0  test R2 0.392  (16s)
+
+  fb50only pure_rnn   seed 1    fold 1  test R2 0.341  (11s)
+
+  fb50only pure_rnn   seed 1    fold 2  test R2 0.407  (17s)
+
+  fb50only pure_rnn   seed 1    fold 3  test R2 0.373  (15s)
+
+  fb50only pure_rnn   seed 1    fold 4  test R2 0.420  (9s)
+
+  fb50only pure_rnn   seed 7    fold 0  test R2 0.376  (9s)
+
+  fb50only pure_rnn   seed 7    fold 1  test R2 0.333  (12s)
+
+  fb50only pure_rnn   seed 7    fold 2  test R2 0.409  (17s)
+
+  fb50only pure_rnn   seed 7    fold 3  test R2 0.378  (12s)
+
+  fb50only pure_rnn   seed 7    fold 4  test R2 0.411  (12s)
+
+  fb50only pure_rnn   seed 123  fold 0  test R2 0.382  (12s)
+
+  fb50only pure_rnn   seed 123  fold 1  test R2 0.334  (13s)
+
+  fb50only pure_rnn   seed 123  fold 2  test R2 0.398  (14s)
+
+  fb50only pure_rnn   seed 123  fold 3  test R2 0.367  (20s)
+
+  fb50only pure_rnn   seed 123  fold 4  test R2 0.419  (14s)
+
+  fb50only pure_rnn   seed 2024 fold 0  test R2 0.377  (10s)
+
+  fb50only pure_rnn   seed 2024 fold 1  test R2 0.300  (16s)
+
+  fb50only pure_rnn   seed 2024 fold 2  test R2 0.399  (20s)
+
+  fb50only pure_rnn   seed 2024 fold 3  test R2 0.378  (10s)
+
+  fb50only pure_rnn   seed 2024 fold 4  test R2 0.409  (12s)
+
+  fb50only mlp        seed 42   fold 0  test R2 0.405  (14s)
+
+  fb50only mlp        seed 42   fold 1  test R2 0.338  (17s)
+
+  fb50only mlp        seed 42   fold 2  test R2 0.403  (20s)
+
+  fb50only mlp        seed 42   fold 3  test R2 0.393  (15s)
+
+  fb50only mlp        seed 42   fold 4  test R2 0.425  (15s)
+
+  fb50only mlp        seed 1    fold 0  test R2 0.403  (19s)
+
+  fb50only mlp        seed 1    fold 1  test R2 0.323  (17s)
+
+  fb50only mlp        seed 1    fold 2  test R2 0.389  (11s)
+
+  fb50only mlp        seed 1    fold 3  test R2 0.385  (21s)
+
+  fb50only mlp        seed 1    fold 4  test R2 0.424  (18s)
+
+  fb50only mlp        seed 7    fold 0  test R2 0.414  (17s)
+
+  fb50only mlp        seed 7    fold 1  test R2 0.335  (17s)
+
+  fb50only mlp        seed 7    fold 2  test R2 0.392  (11s)
+
+  fb50only mlp        seed 7    fold 3  test R2 0.391  (13s)
+
+  fb50only mlp        seed 7    fold 4  test R2 0.432  (14s)
+
+  fb50only mlp        seed 123  fold 0  test R2 0.406  (19s)
+
+  fb50only mlp        seed 123  fold 1  test R2 0.337  (15s)
+
+  fb50only mlp        seed 123  fold 2  test R2 0.401  (17s)
+
+  fb50only mlp        seed 123  fold 3  test R2 0.392  (17s)
+
+  fb50only mlp        seed 123  fold 4  test R2 0.425  (12s)
+
+  fb50only mlp        seed 2024 fold 0  test R2 0.410  (12s)
+
+  fb50only mlp        seed 2024 fold 1  test R2 0.331  (19s)
+
+  fb50only mlp        seed 2024 fold 2  test R2 0.390  (17s)
+
+  fb50only mlp        seed 2024 fold 3  test R2 0.381  (14s)
+
+  fb50only mlp        seed 2024 fold 4  test R2 0.420  (12s)
+
+  cue      rnn        seed 42   fold 0  test R2 0.377  (11s)
+
+  cue      rnn        seed 42   fold 1  test R2 0.310  (15s)
+
+  cue      rnn        seed 42   fold 2  test R2 0.411  (13s)
+
+  cue      rnn        seed 42   fold 3  test R2 0.317  (11s)
+
+  cue      rnn        seed 42   fold 4  test R2 0.407  (13s)
+
+  cue      rnn        seed 1    fold 0  test R2 0.351  (12s)
+
+  cue      rnn        seed 1    fold 1  test R2 0.370  (11s)
+
+  cue      rnn        seed 1    fold 2  test R2 0.389  (17s)
+
+  cue      rnn        seed 1    fold 3  test R2 0.334  (12s)
+
+  cue      rnn        seed 1    fold 4  test R2 0.395  (13s)
+
+  cue      rnn        seed 7    fold 0  test R2 0.339  (10s)
+
+  cue      rnn        seed 7    fold 1  test R2 0.325  (11s)
+
+  cue      rnn        seed 7    fold 2  test R2 0.389  (11s)
+
+  cue      rnn        seed 7    fold 3  test R2 0.383  (17s)
+
+  cue      rnn        seed 7    fold 4  test R2 0.429  (12s)
+
+  cue      rnn        seed 123  fold 0  test R2 0.361  (11s)
+
+  cue      rnn        seed 123  fold 1  test R2 0.348  (11s)
+
+  cue      rnn        seed 123  fold 2  test R2 0.426  (14s)
+
+  cue      rnn        seed 123  fold 3  test R2 0.380  (16s)
+
+  cue      rnn        seed 123  fold 4  test R2 0.417  (15s)
+
+  cue      rnn        seed 2024 fold 0  test R2 0.362  (12s)
+
+  cue      rnn        seed 2024 fold 1  test R2 0.351  (15s)
+
+  cue      rnn        seed 2024 fold 2  test R2 0.428  (18s)
+
+  cue      rnn        seed 2024 fold 3  test R2 0.381  (14s)
+
+  cue      rnn        seed 2024 fold 4  test R2 0.367  (13s)
+
+  cue      gru_linear seed 42   fold 0  test R2 0.330  (10s)
+
+  cue      gru_linear seed 42   fold 1  test R2 0.035  (8s)
+
+  cue      gru_linear seed 42   fold 2  test R2 0.438  (13s)
+
+  cue      gru_linear seed 42   fold 3  test R2 0.366  (13s)
+
+  cue      gru_linear seed 42   fold 4  test R2 0.398  (8s)
+
+  cue      gru_linear seed 1    fold 0  test R2 0.321  (9s)
+
+  cue      gru_linear seed 1    fold 1  test R2 0.345  (7s)
+
+  cue      gru_linear seed 1    fold 2  test R2 0.444  (11s)
+
+  cue      gru_linear seed 1    fold 3  test R2 0.382  (11s)
+
+  cue      gru_linear seed 1    fold 4  test R2 0.423  (10s)
+
+  cue      gru_linear seed 7    fold 0  test R2 0.307  (9s)
+
+  cue      gru_linear seed 7    fold 1  test R2 0.299  (9s)
+
+  cue      gru_linear seed 7    fold 2  test R2 0.399  (13s)
+
+  cue      gru_linear seed 7    fold 3  test R2 0.381  (9s)
+
+  cue      gru_linear seed 7    fold 4  test R2 0.424  (11s)
+
+  cue      gru_linear seed 123  fold 0  test R2 0.307  (11s)
+
+  cue      gru_linear seed 123  fold 1  test R2 0.354  (10s)
+
+  cue      gru_linear seed 123  fold 2  test R2 0.379  (10s)
+
+  cue      gru_linear seed 123  fold 3  test R2 0.403  (11s)
+
+  cue      gru_linear seed 123  fold 4  test R2 0.440  (13s)
+
+  cue      gru_linear seed 2024 fold 0  test R2 0.363  (8s)
+
+  cue      gru_linear seed 2024 fold 1  test R2 0.319  (8s)
+
+  cue      gru_linear seed 2024 fold 2  test R2 0.399  (10s)
+
+  cue      gru_linear seed 2024 fold 3  test R2 0.372  (8s)
+
+  cue      gru_linear seed 2024 fold 4  test R2 0.423  (11s)
+
+  cue      pure_rnn   seed 42   fold 0  test R2 0.353  (13s)
+
+  cue      pure_rnn   seed 42   fold 1  test R2 0.258  (9s)
+
+  cue      pure_rnn   seed 42   fold 2  test R2 0.392  (19s)
+
+  cue      pure_rnn   seed 42   fold 3  test R2 0.172  (11s)
+
+  cue      pure_rnn   seed 42   fold 4  test R2 0.315  (13s)
+
+  cue      pure_rnn   seed 1    fold 0  test R2 0.287  (9s)
+
+  cue      pure_rnn   seed 1    fold 1  test R2 0.343  (10s)
+
+  cue      pure_rnn   seed 1    fold 2  test R2 0.375  (27s)
+
+  cue      pure_rnn   seed 1    fold 3  test R2 0.041  (6s)
+
+  cue      pure_rnn   seed 1    fold 4  test R2 0.377  (22s)
+
+  cue      pure_rnn   seed 7    fold 0  test R2 0.307  (15s)
+
+  cue      pure_rnn   seed 7    fold 1  test R2 0.046  (14s)
+
+  cue      pure_rnn   seed 7    fold 2  test R2 0.320  (14s)
+
+  cue      pure_rnn   seed 7    fold 3  test R2 0.320  (23s)
+
+  cue      pure_rnn   seed 7    fold 4  test R2 0.377  (17s)
+
+  cue      pure_rnn   seed 123  fold 0  test R2 0.261  (14s)
+
+  cue      pure_rnn   seed 123  fold 1  test R2 0.318  (14s)
+
+  cue      pure_rnn   seed 123  fold 2  test R2 0.370  (17s)
+
+  cue      pure_rnn   seed 123  fold 3  test R2 0.333  (16s)
+
+  cue      pure_rnn   seed 123  fold 4  test R2 0.382  (13s)
+
+  cue      pure_rnn   seed 2024 fold 0  test R2 0.066  (5s)
+
+  cue      pure_rnn   seed 2024 fold 1  test R2 -0.037  (14s)
+
+  cue      pure_rnn   seed 2024 fold 2  test R2 0.385  (17s)
+
+  cue      pure_rnn   seed 2024 fold 3  test R2 0.310  (17s)
+
+  cue      pure_rnn   seed 2024 fold 4  test R2 0.284  (20s)
+
+
+
+held-out test R2 (mean over seeds x folds):
+
+  kin      rnn        0.690 ± 0.045  (n=25)
+
+  kin      gru_linear 0.690 ± 0.046  (n=25)
+
+  kin      pure_rnn   0.668 ± 0.057  (n=25)
+
+  kin      mlp        0.633 ± 0.042  (n=25)
+
+  fb25only rnn        0.516 ± 0.038  (n=25)
+
+  fb25only gru_linear 0.514 ± 0.036  (n=25)
+
+  fb25only pure_rnn   0.502 ± 0.034  (n=25)
+
+  fb25only mlp        0.508 ± 0.031  (n=25)
+
+  fb50only rnn        0.397 ± 0.035  (n=25)
+
+  fb50only gru_linear 0.402 ± 0.029  (n=25)
+
+  fb50only pure_rnn   0.381 ± 0.031  (n=25)
+
+  fb50only mlp        0.390 ± 0.032  (n=25)
+
+  cue      rnn        0.374 ± 0.034  (n=25)
+
+  cue      gru_linear 0.362 ± 0.080  (n=25)
+
+  cue      pure_rnn   0.278 ± 0.120  (n=25)
+
+

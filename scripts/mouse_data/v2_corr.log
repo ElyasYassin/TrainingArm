@@ -1,0 +1,62 @@
+wrote traj_v2.pkl (409 reaches)
+8 mice: M49(14), M56(28), M58(22), M59(25), M97(24), M159(3), M164(7), M271(90)
+
+==========================================================================
+1. simple correlation (per-system best-8, as originally run)
+==========================================================================
+  metric        model         v1 r       p        v2 r       p
+  Complex-eig   RNN          +0.60   0.117       +0.12   0.770   
+  Complex-eig   GRUlin       -0.04   0.926       -0.05   0.912   
+  Complex-eig   pureRNN      +0.00   0.991       +0.41   0.312   
+  Complex-eig   MLP          +0.36   0.375       +0.54   0.169   
+
+  Antisymmetry  RNN          +0.13   0.759       -0.34   0.415   
+  Antisymmetry  GRUlin       -0.31   0.452       +0.02   0.970   
+  Antisymmetry  pureRNN      -0.46   0.253       +0.53   0.180   
+  Antisymmetry  MLP          +0.10   0.809       +0.05   0.900   
+
+  R2_skew       RNN          +0.00   0.994       +0.18   0.668   
+  R2_skew       GRUlin       -0.01   0.981       +0.00   0.993   
+  R2_skew       pureRNN      +0.05   0.909       +0.51   0.194   
+  R2_skew       MLP          +0.04   0.916       -0.01   0.990   
+
+  Tangling      RNN          +0.03   0.949       +0.90   0.002*  
+  Tangling      GRUlin       +0.15   0.721       +0.05   0.909   
+  Tangling      pureRNN      +0.29   0.492       +0.10   0.820   
+  Tangling      MLP          +0.25   0.549       +0.85   0.008*  
+
+  Circulation   RNN          +0.63   0.092       +0.37   0.366   
+  Circulation   GRUlin       +0.27   0.525       +0.57   0.136   
+  Circulation   pureRNN      +0.63   0.094       +0.35   0.392   
+  Circulation   MLP          +0.11   0.799       +0.56   0.152   
+
+==========================================================================
+2. matched reaches — same trials for every system, 10 draws
+==========================================================================
+  metric        model      v1 median r         v1 range  v2 median r         v2 range
+  Complex-eig   RNN              -0.24  [-0.62,+0.61]        +0.15  [-0.74,+0.47]
+  Complex-eig   GRUlin           +0.19  [-0.72,+0.67]        +0.05  [-0.62,+0.38]
+  Complex-eig   pureRNN          -0.15  [-0.66,+0.35]        -0.06  [-0.47,+0.43]
+  Complex-eig   MLP              +0.33  [-0.51,+0.71]        +0.17  [-0.32,+0.59]
+
+  Antisymmetry  RNN              -0.42  [-0.63,+0.30]        -0.24  [-0.63,+0.53]
+  Antisymmetry  GRUlin           -0.20  [-0.64,+0.55]        +0.07  [-0.39,+0.63]
+  Antisymmetry  pureRNN          -0.13  [-0.59,+0.30]        -0.21  [-0.58,+0.19]
+  Antisymmetry  MLP              +0.02  [-0.65,+0.42]        -0.05  [-0.37,+0.40]
+
+  R2_skew       RNN              -0.34  [-0.52,+0.36]        +0.12  [-0.27,+0.66]
+  R2_skew       GRUlin           -0.13  [-0.25,+0.65]        +0.49  [-0.03,+0.74]
+  R2_skew       pureRNN          +0.06  [-0.46,+0.80]        +0.55  [+0.13,+0.95]
+  R2_skew       MLP              +0.16  [-0.23,+0.59]        +0.26  [-0.16,+0.46]
+
+  Tangling      RNN              -0.09  [-0.53,+0.46]        -0.03  [-0.62,+0.43]
+  Tangling      GRUlin           +0.22  [-0.39,+0.61]        +0.20  [-0.28,+0.60]
+  Tangling      pureRNN          +0.08  [-0.38,+0.70]        +0.47  [-0.17,+0.89]
+  Tangling      MLP              +0.10  [-0.28,+0.60]        +0.04  [-0.39,+0.62]
+
+  Circulation   RNN              +0.44  [-0.06,+0.70]        +0.04  [-0.28,+0.57]
+  Circulation   GRUlin           -0.08  [-0.67,+0.54]        +0.57  [+0.19,+0.87]
+  Circulation   pureRNN          -0.07  [-0.31,+0.45]        +0.61  [-0.17,+0.82]
+  Circulation   MLP              -0.33  [-0.85,+0.07]        +0.51  [-0.11,+0.93]
+
+Wrote v2_correlation.json

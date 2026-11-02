@@ -1,0 +1,62 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+built (6s)
+muscles done (1854s)
+hand done (3465s)
+
+===== target: muscles   (lag > 0 = system leads)
+   M1 shuffled-reach null: peak R2 0.016  asym +0.015
+   system                       peak lag  peak R2    asym   asym per mouse
+   kinematics                          0    0.376  +0.027   +0.05 +0.04 -0.04 -0.03 +0.03 +0.02
+   M1                                 50    0.071  +0.051   +0.66 +0.08 +0.04 +0.02 +0.06 -0.01
+   d50|rnn|trained                   -15    0.463  -0.113   -0.09 -0.16 -0.10 -0.08 -0.17 -0.12
+   d50|rnn|untrained                 -60    0.408  -0.217   -0.21 -0.27 -0.22 -0.17 -0.24 -0.19
+   d50|gru_linear|trained            -10    0.487  -0.081   -0.05 -0.09 -0.07 -0.06 -0.14 -0.11
+   d50|gru_linear|untrained          -60    0.408  -0.217   -0.21 -0.27 -0.22 -0.17 -0.24 -0.19
+   d50|lstm|trained                  -10    0.474  -0.121   -0.08 -0.15 -0.12 -0.12 -0.19 -0.12
+   d50|lstm|untrained                -60    0.395  -0.215   -0.21 -0.28 -0.24 -0.17 -0.25 -0.18
+   d50|pure_rnn|trained              -20    0.457  -0.121   -0.12 -0.16 -0.12 -0.11 -0.19 -0.11
+   d50|pure_rnn|untrained            -55    0.357  -0.191   -0.21 -0.24 -0.18 -0.15 -0.21 -0.17
+   d50|mlp|trained                   -15    0.471  -0.155   -0.14 -0.17 -0.17 -0.10 -0.20 -0.13
+   d50|mlp|untrained                 -50    0.392  -0.211   -0.22 -0.23 -0.22 -0.15 -0.21 -0.16
+   d100|rnn|trained                  -75    0.392  -0.082   -0.03 -0.13 -0.06 -0.05 -0.13 -0.08
+   d100|rnn|untrained               -110    0.405  -0.119   -0.10 -0.18 -0.09 -0.06 -0.18 -0.13
+   d100|gru_linear|trained           -45    0.406  -0.072   -0.02 -0.13 -0.06 -0.04 -0.15 -0.09
+   d100|gru_linear|untrained        -110    0.405  -0.119   -0.10 -0.18 -0.09 -0.06 -0.18 -0.13
+   d100|lstm|trained                 -70    0.408  -0.085   -0.04 -0.14 -0.08 -0.09 -0.15 -0.08
+   d100|lstm|untrained              -110    0.387  -0.115   -0.11 -0.20 -0.09 -0.05 -0.19 -0.12
+   d100|pure_rnn|trained             -80    0.370  -0.102   -0.07 -0.16 -0.08 -0.08 -0.19 -0.12
+   d100|pure_rnn|untrained          -100    0.354  -0.118   -0.12 -0.17 -0.06 -0.04 -0.17 -0.11
+   d100|mlp|trained                  -85    0.445  -0.157   -0.15 -0.25 -0.16 -0.11 -0.23 -0.13
+   d100|mlp|untrained               -100    0.389  -0.135   -0.14 -0.19 -0.10 -0.05 -0.18 -0.13
+
+===== target: hand   (lag > 0 = system leads)
+   M1 shuffled-reach null: peak R2 0.199  asym +0.066
+   system                       peak lag  peak R2    asym   asym per mouse
+   kinematics                          0    0.984  -0.018   +0.06 -0.01 -0.08 -0.04 -0.02 -0.00
+   M1                                 70    0.306  +0.151   +0.82 +0.26 +0.15 +0.15 +0.13 -0.10
+   d50|rnn|trained                   -50    0.851  -0.145   -0.04 -0.15 -0.14 -0.11 -0.21 -0.16
+   d50|rnn|untrained                 -60    0.976  -0.482   -0.32 -0.42 -0.51 -0.46 -0.51 -0.54
+   d50|gru_linear|trained            -30    0.826  -0.086   +0.00 -0.10 -0.07 -0.06 -0.14 -0.14
+   d50|gru_linear|untrained          -60    0.976  -0.482   -0.32 -0.42 -0.51 -0.46 -0.51 -0.54
+   d50|lstm|trained                  -30    0.830  -0.171   -0.10 -0.17 -0.16 -0.15 -0.25 -0.18
+   d50|lstm|untrained                -60    0.974  -0.468   -0.31 -0.40 -0.53 -0.45 -0.51 -0.52
+   d50|pure_rnn|trained              -40    0.809  -0.162   -0.09 -0.17 -0.14 -0.15 -0.23 -0.21
+   d50|pure_rnn|untrained            -50    0.954  -0.489   -0.32 -0.44 -0.49 -0.49 -0.51 -0.55
+   d50|mlp|trained                   -50    0.899  -0.201   -0.07 -0.16 -0.22 -0.19 -0.27 -0.23
+   d50|mlp|untrained                 -50    0.959  -0.484   -0.33 -0.44 -0.53 -0.46 -0.50 -0.52
+   d100|rnn|trained                  -90    0.808  -0.093   -0.01 -0.09 -0.14 -0.09 -0.09 -0.08
+   d100|rnn|untrained               -110    0.968  -0.097   +0.01 -0.10 -0.10 -0.08 -0.25 -0.30
+   d100|gru_linear|trained           -85    0.770  -0.059   -0.00 -0.07 -0.08 -0.04 -0.10 -0.04
+   d100|gru_linear|untrained        -110    0.968  -0.097   +0.01 -0.10 -0.10 -0.08 -0.25 -0.30
+   d100|lstm|trained                 -95    0.794  -0.133   -0.04 -0.13 -0.13 -0.12 -0.17 -0.10
+   d100|lstm|untrained              -110    0.967  -0.094   +0.03 -0.10 -0.08 -0.08 -0.22 -0.26
+   d100|pure_rnn|trained             -75    0.788  -0.109   -0.04 -0.12 -0.10 -0.10 -0.23 -0.13
+   d100|pure_rnn|untrained          -100    0.946  -0.109   +0.01 -0.12 -0.09 -0.10 -0.25 -0.31
+   d100|mlp|trained                 -100    0.896  -0.174   -0.05 -0.18 -0.16 -0.14 -0.31 -0.19
+   d100|mlp|untrained               -100    0.954  -0.150   -0.01 -0.14 -0.15 -0.13 -0.27 -0.34

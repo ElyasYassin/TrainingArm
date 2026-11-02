@@ -1,0 +1,46 @@
+8 mice, kept reaches: M49=14, M56=28, M58=22, M59=25, M97=24, M159=3, M164=7, M271=90
+8 conditions per mouse, 10 random draws, identical reaches across all 5 systems
+
+  draw 1/10: 8 mice
+  draw 2/10: 8 mice
+  draw 3/10: 8 mice
+  draw 4/10: 8 mice
+  draw 5/10: 8 mice
+  draw 6/10: 8 mice
+  draw 7/10: 8 mice
+  draw 8/10: 8 mice
+  draw 9/10: 8 mice
+  draw 10/10: 8 mice
+
+==================================================================================
+M1 vs each architecture, SAME reaches on both sides
+median Pearson r over 10 draws, with the range, and how often p<0.05
+==================================================================================
+  metric        model      median r             range   p<0.05  median p
+  Complex-eig   RNN           -0.24   [-0.62, +0.61]      0/10     0.358
+  Complex-eig   GRUlin        +0.19   [-0.72, +0.67]      1/10     0.233
+  Complex-eig   pureRNN       -0.15   [-0.66, +0.35]      0/10     0.434
+  Complex-eig   MLP           +0.33   [-0.51, +0.71]      1/10     0.272
+
+  Antisymmetry  RNN           -0.42   [-0.63, +0.30]      0/10     0.301
+  Antisymmetry  GRUlin        -0.20   [-0.64, +0.55]      0/10     0.530
+  Antisymmetry  pureRNN       -0.13   [-0.59, +0.30]      0/10     0.493
+  Antisymmetry  MLP           +0.02   [-0.65, +0.42]      0/10     0.609
+
+  R2_skew       RNN           -0.34   [-0.52, +0.36]      0/10     0.387
+  R2_skew       GRUlin        -0.13   [-0.25, +0.65]      0/10     0.690
+  R2_skew       pureRNN       +0.06   [-0.46, +0.80]      1/10     0.315
+  R2_skew       MLP           +0.16   [-0.23, +0.59]      0/10     0.686
+
+  Tangling      RNN           -0.09   [-0.53, +0.46]      0/10     0.618
+  Tangling      GRUlin        +0.22   [-0.39, +0.61]      0/10     0.423
+  Tangling      pureRNN       +0.08   [-0.38, +0.70]      0/10     0.697
+  Tangling      MLP           +0.10   [-0.28, +0.60]      0/10     0.775
+
+  Circulation   RNN           +0.44   [-0.06, +0.70]      0/10     0.275
+  Circulation   GRUlin        -0.08   [-0.67, +0.54]      0/10     0.464
+  Circulation   pureRNN       -0.07   [-0.31, +0.45]      0/10     0.699
+  Circulation   MLP           -0.33   [-0.85, +0.07]      2/10     0.427
+
+5 of 200 draw-level tests significant (2%; chance is 5%)
+Wrote matched_reach_correlation.json

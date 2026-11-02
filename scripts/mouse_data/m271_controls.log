@@ -1,0 +1,66 @@
+==========================================================================
+1. FIT QUALITY — rank of M271 before and after partialling out r2_full
+==========================================================================
+  m1_new Complex-eig    rank 1/8 -> 4/8   (metric vs r2_full r=+0.69)
+  m1_new Antisymmetry   rank 2/8 -> 5/8   (metric vs r2_full r=+0.72)
+  m1_new R2_skew        rank 1/8 -> 6/8   (metric vs r2_full r=+0.99)
+  m1_new Circulation    rank 1/8 -> 2/8   (metric vs r2_full r=+0.82)
+  m1_new Tangling       rank 1/8 -> 1/8   (metric vs r2_full r=-0.51)
+  rnn    Complex-eig    rank 1/8 -> 4/8   (metric vs r2_full r=+0.80)
+  rnn    Antisymmetry   rank 2/8 -> 5/8   (metric vs r2_full r=+0.84)
+  rnn    R2_skew        rank 1/8 -> 7/8   (metric vs r2_full r=+0.98)
+  rnn    Circulation    rank 1/8 -> 2/8   (metric vs r2_full r=+0.48)
+  rnn    Tangling       rank 4/8 -> 4/8   (metric vs r2_full r=+0.08)
+  mlp    Complex-eig    rank 1/8 -> 1/8   (metric vs r2_full r=+0.64)
+  mlp    Antisymmetry   rank 1/8 -> 1/8   (metric vs r2_full r=+0.81)
+  mlp    R2_skew        rank 3/8 -> 1/8   (metric vs r2_full r=+0.97)
+  mlp    Circulation    rank 8/8 -> 8/8   (metric vs r2_full r=-0.22)
+  mlp    Tangling       rank 2/8 -> 2/8   (metric vs r2_full r=-0.26)
+
+  M1 r2_full by mouse: M49 0.123, M56 0.216, M58 0.146, M59 0.184, M97 0.324, M159 0.307, M164 0.114, M271 0.058
+
+  kept reaches: M49 14, M56 28, M58 22, M59 25, M97 24, M159 3, M164 7, M271 90
+
+==========================================================================
+2. REACH COUNT — M271 subsampled 90 -> 22 reaches, 40 draws
+==========================================================================
+   10/40 draws
+   20/40 draws
+   30/40 draws
+   40/40 draws
+
+  system  metric          full rank   subsampled rank  in top 2
+  m1_new  Complex-eig          1/8         4.0 [2-5]       40%
+  m1_new  Antisymmetry         2/8         4.0 [3-5]       25%
+  m1_new  R2_skew              1/8         2.5 [1-3]       50%
+  m1_new  Circulation          1/8         2.0 [1-4]       62%
+  m1_new  Tangling             1/8         1.0 [1-1]       95%
+  rnn     Complex-eig          1/8         3.0 [1-6]       48%
+  rnn     Antisymmetry         2/8         5.0 [2-7]       30%
+  rnn     R2_skew              1/8         3.0 [2-4]       28%
+  rnn     Circulation          1/8         4.0 [2-5]       40%
+  rnn     Tangling             4/8         4.0 [3-5]       20%
+  mlp     Complex-eig          1/8         2.0 [1-2]       88%
+  mlp     Antisymmetry         1/8         2.0 [1-3]       65%
+  mlp     R2_skew              3/8         3.0 [1-3]       32%
+  mlp     Circulation          8/8         5.0 [3-6]       12%
+  mlp     Tangling             2/8         4.0 [3-5]       12%
+
+==========================================================================
+3. UNIT COUNT — every mouse's M1 subsampled to 48 units, 25 draws
+==========================================================================
+  units: M49 181, M56 160, M58 82, M59 265, M97 126, M159 97, M164 48, M271 48
+   5/25 draws
+   10/25 draws
+   15/25 draws
+   20/25 draws
+   25/25 draws
+
+  metric          full rank   unit-matched rank  in top 2
+  Complex-eig          1/8           3.0 [2-6]       36%
+  Antisymmetry         2/8           4.0 [2-6]       28%
+  R2_skew              1/8           3.0 [2-5]       32%
+  Circulation          1/8           4.0 [2-6]       32%
+  Tangling             1/8           3.0 [2-5]       48%
+
+Wrote m271_controls.json

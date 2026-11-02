@@ -1,0 +1,140 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+409 reaches, analysed 203, 3 seeds, cuda
+  cue      rnn        seed 42   fold 0  59s
+  cue      rnn        seed 42   fold 1  46s
+  cue      rnn        seed 42   fold 2  50s
+  cue      rnn        seed 42   fold 3  32s
+  cue      rnn        seed 42   fold 4  63s
+  cue      rnn        seed 1    fold 0  43s
+  cue      rnn        seed 1    fold 1  42s
+  cue      rnn        seed 1    fold 2  37s
+  cue      rnn        seed 1    fold 3  39s
+  cue      rnn        seed 1    fold 4  44s
+  cue      rnn        seed 7    fold 0  40s
+  cue      rnn        seed 7    fold 1  38s
+  cue      rnn        seed 7    fold 2  29s
+  cue      rnn        seed 7    fold 3  20s
+  cue      rnn        seed 7    fold 4  22s
+  cue      gru_linear seed 42   fold 0  25s
+  cue      gru_linear seed 42   fold 1  22s
+  cue      gru_linear seed 42   fold 2  19s
+  cue      gru_linear seed 42   fold 3  18s
+  cue      gru_linear seed 42   fold 4  20s
+  cue      gru_linear seed 1    fold 0  17s
+  cue      gru_linear seed 1    fold 1  18s
+  cue      gru_linear seed 1    fold 2  15s
+  cue      gru_linear seed 1    fold 3  26s
+  cue      gru_linear seed 1    fold 4  21s
+  cue      gru_linear seed 7    fold 0  16s
+  cue      gru_linear seed 7    fold 1  15s
+  cue      gru_linear seed 7    fold 2  20s
+  cue      gru_linear seed 7    fold 3  22s
+  cue      gru_linear seed 7    fold 4  22s
+  cue      pure_rnn   seed 42   fold 0  36s
+  cue      pure_rnn   seed 42   fold 1  24s
+  cue      pure_rnn   seed 42   fold 2  31s
+  cue      pure_rnn   seed 42   fold 3  20s
+  cue      pure_rnn   seed 42   fold 4  32s
+  cue      pure_rnn   seed 1    fold 0  31s
+  cue      pure_rnn   seed 1    fold 1  38s
+  cue      pure_rnn   seed 1    fold 2  43s
+  cue      pure_rnn   seed 1    fold 3  24s
+  cue      pure_rnn   seed 1    fold 4  28s
+  cue      pure_rnn   seed 7    fold 0  32s
+  cue      pure_rnn   seed 7    fold 1  29s
+  cue      pure_rnn   seed 7    fold 2  20s
+  cue      pure_rnn   seed 7    fold 3  34s
+  cue      pure_rnn   seed 7    fold 4  28s
+wrote cv_tangling_avgs.pkl: 54 averaged trajectories
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+409 reaches, analysed 203, 3 seeds, cuda
+  kin      rnn        seed 42   fold 0  24s
+  kin      rnn        seed 42   fold 1  36s
+  kin      rnn        seed 42   fold 2  23s
+  kin      rnn        seed 42   fold 3  21s
+  kin      rnn        seed 42   fold 4  40s
+  kin      rnn        seed 1    fold 0  23s
+  kin      rnn        seed 1    fold 1  27s
+  kin      rnn        seed 1    fold 2  22s
+  kin      rnn        seed 1    fold 3  27s
+  kin      rnn        seed 1    fold 4  20s
+  kin      rnn        seed 7    fold 0  33s
+  kin      rnn        seed 7    fold 1  27s
+  kin      rnn        seed 7    fold 2  25s
+  kin      rnn        seed 7    fold 3  32s
+  kin      rnn        seed 7    fold 4  32s
+  kin      gru_linear seed 42   fold 0  22s
+  kin      gru_linear seed 42   fold 1  22s
+  kin      gru_linear seed 42   fold 2  17s
+  kin      gru_linear seed 42   fold 3  19s
+  kin      gru_linear seed 42   fold 4  19s
+  kin      gru_linear seed 1    fold 0  26s
+  kin      gru_linear seed 1    fold 1  16s
+  kin      gru_linear seed 1    fold 2  20s
+  kin      gru_linear seed 1    fold 3  23s
+  kin      gru_linear seed 1    fold 4  17s
+  kin      gru_linear seed 7    fold 0  18s
+  kin      gru_linear seed 7    fold 1  21s
+  kin      gru_linear seed 7    fold 2  20s
+  kin      gru_linear seed 7    fold 3  21s
+  kin      gru_linear seed 7    fold 4  32s
+  kin      pure_rnn   seed 42   fold 0  24s
+  kin      pure_rnn   seed 42   fold 1  21s
+  kin      pure_rnn   seed 42   fold 2  26s
+  kin      pure_rnn   seed 42   fold 3  18s
+  kin      pure_rnn   seed 42   fold 4  34s
+  kin      pure_rnn   seed 1    fold 0  28s
+  kin      pure_rnn   seed 1    fold 1  37s
+  kin      pure_rnn   seed 1    fold 2  48s
+  kin      pure_rnn   seed 1    fold 3  41s
+  kin      pure_rnn   seed 1    fold 4  30s
+  kin      pure_rnn   seed 7    fold 0  32s
+  kin      pure_rnn   seed 7    fold 1  24s
+  kin      pure_rnn   seed 7    fold 2  26s
+  kin      pure_rnn   seed 7    fold 3  32s
+  kin      pure_rnn   seed 7    fold 4  16s
+  kin      mlp        seed 42   fold 0  20s
+  kin      mlp        seed 42   fold 1  22s
+  kin      mlp        seed 42   fold 2  35s
+  kin      mlp        seed 42   fold 3  39s
+  kin      mlp        seed 42   fold 4  39s
+  kin      mlp        seed 1    fold 0  34s
+  kin      mlp        seed 1    fold 1  40s
+  kin      mlp        seed 1    fold 2  31s
+  kin      mlp        seed 1    fold 3  41s
+  kin      mlp        seed 1    fold 4  39s
+  kin      mlp        seed 7    fold 0  39s
+  kin      mlp        seed 7    fold 1  40s
+  kin      mlp        seed 7    fold 2  33s
+  kin      mlp        seed 7    fold 3  39s
+  kin      mlp        seed 7    fold 4  39s
+wrote cv_tangling_avgs.pkl: 126 averaged trajectories
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+409 reaches, analysed 203, 3 seeds, cuda
+  fb25only rnn        seed 42   fold 0  18s
+  fb25only rnn        seed 42   fold 1  18s
+  fb25only rnn        seed 42   fold 2  16s
+  fb25only rnn        seed 42   fold 3  16s
+  fb25only rnn        seed 42   fold 4  20s
+  fb25only rnn        seed 1    fold 0  18s
+  fb25only rnn        seed 1    fold 1  19s
+  fb25only rnn        seed 1    fold 2  22s
+ERROR conda.cli.main_run:execute(49): `conda run python -u cv_tangling.py --conds fb25only` failed. (See above for error)

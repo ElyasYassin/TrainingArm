@@ -1,0 +1,66 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+A  fit
+B  duration
+   454s
+C  capacity
+   gru_linear w128: test R2 0.407  sf Z +0.76  (556s)
+   gru_linear w32: test R2 0.390  sf Z +0.22  (635s)
+   gru_linear w512: test R2 0.403  sf Z +0.59  (1383s)
+   gru_linear w128_600ep: test R2 0.351  sf Z +0.16  (1566s)
+   lstm w128: test R2 0.381  sf Z +0.05  (1673s)
+   lstm w32: test R2 0.356  sf Z -0.52  (1747s)
+   lstm w512: test R2 0.393  sf Z +0.84  (2536s)
+   lstm w128_600ep: test R2 0.305  sf Z +0.07  (2737s)
+   mlp w128: test R2 0.389  sf Z -0.16  (2856s)
+   mlp w32: test R2 0.373  sf Z -0.74  (2963s)
+   mlp w512: test R2 0.399  sf Z +0.30  (3646s)
+   mlp w128_600ep: test R2 0.387  sf Z -0.17  (3801s)
+
+A  fit of the 20 strict delay-50 nets (median over seeds)
+   arch        train    val   test   held-out succ / fail      train succ / fail
+   GRU+MLP     0.514  0.411  0.406   0.487 / 0.361 (n 26/43)   0.494 / 0.526
+   GRU+lin     0.500  0.407  0.405   0.487 / 0.358 (n 26/43)   0.477 / 0.514
+   LSTM        0.488  0.370  0.379   0.462 / 0.322 (n 26/43)   0.465 / 0.503
+   vanilla RNN  0.489  0.391  0.391   0.473 / 0.344 (n 26/43)   0.460 / 0.506
+   MLP         0.484  0.403  0.390   0.485 / 0.341 (n 26/43)   0.459 / 0.498
+
+B  log tangling, failure - success
+   unmatched M1 Stouffer: Z +2.54 p 0.011
+   duration-matched, caliper 60 ms:
+     M49: 3 pairs, dur fail 367 / succ 360 ms  M1 +0.15 p 0.485   kin +0.22  musc -0.62  nets(mean) -0.09
+     M56: 5 pairs, dur fail 560 / succ 533 ms  M1 +0.10 p 0.413   kin +0.07  musc -0.33  nets(mean) -0.11
+     M58: 3 pairs, dur fail 507 / succ 520 ms  M1 -0.06 p 0.770   kin -0.01  musc -0.06  nets(mean) +0.05
+     M59: 4 pairs, dur fail 403 / succ 413 ms  M1 +0.27 p 0.619   kin -0.10  musc -0.10  nets(mean) +0.14
+     M271: 15 pairs, dur fail 373 / succ 367 ms  M1 +0.47 p 0.178   kin -0.19  musc +0.40  nets(mean) +0.16
+     M1 Stouffer Z +1.37 p 0.170 over 5 mice
+   duration-matched, caliper 100 ms:
+     M49: 3 pairs, dur fail 367 / succ 360 ms  M1 +0.15 p 0.495   kin +0.22  musc -0.62  nets(mean) -0.09
+     M56: 6 pairs, dur fail 487 / succ 493 ms  M1 +0.04 p 0.948   kin +0.20  musc -0.15  nets(mean) -0.07
+     M58: 3 pairs, dur fail 507 / succ 520 ms  M1 -0.06 p 0.760   kin -0.01  musc -0.06  nets(mean) +0.05
+     M59: 4 pairs, dur fail 403 / succ 413 ms  M1 +0.27 p 0.621   kin -0.10  musc -0.10  nets(mean) +0.14
+     M271: 19 pairs, dur fail 353 / succ 353 ms  M1 +0.33 p 0.291   kin -0.21  musc +0.40  nets(mean) -0.05
+     M1 Stouffer Z +0.89 p 0.373 over 5 mice
+   duration split, short - long (positive = short reaches more tangled):
+     all        M1 M49 +0.14  M56 +0.17  M58 +0.24  M59 +0.24  M97 +0.72  M271 +0.07   Stouffer Z +2.53 p 0.011   kin Z +0.25
+     failures   M1 M56 +0.15  M58 -0.07  M59 -0.17  M97 +0.72  M271 -0.19   Stouffer Z +0.50 p 0.618   kin Z +1.13
+     successes  M1 M49 -0.09  M56 +0.18  M59 -0.33  M271 -0.30   Stouffer Z -1.03 p 0.303   kin Z -0.60
+
+C  capacity / training length (median over 5 seeds)
+   gru_linear|w128        train 0.521 test 0.407  fail-succ Stouffer Z +0.76 (sig seeds 0/5)
+   gru_linear|w32         train 0.486 test 0.390  fail-succ Stouffer Z +0.22 (sig seeds 0/5)  best ep 232
+   gru_linear|w512        train 0.528 test 0.403  fail-succ Stouffer Z +0.59 (sig seeds 0/5)  best ep 42
+   gru_linear|w128_600ep  train 0.649 test 0.351  fail-succ Stouffer Z +0.16 (sig seeds 0/5)  best ep 88
+   lstm|w128              train 0.496 test 0.381  fail-succ Stouffer Z +0.05 (sig seeds 0/5)
+   lstm|w32               train 0.469 test 0.356  fail-succ Stouffer Z -0.52 (sig seeds 0/5)  best ep 199
+   lstm|w512              train 0.535 test 0.393  fail-succ Stouffer Z +0.84 (sig seeds 0/5)  best ep 46
+   lstm|w128_600ep        train 0.670 test 0.305  fail-succ Stouffer Z +0.07 (sig seeds 0/5)  best ep 79
+   mlp|w128               train 0.479 test 0.389  fail-succ Stouffer Z -0.16 (sig seeds 0/5)
+   mlp|w32                train 0.411 test 0.373  fail-succ Stouffer Z -0.74 (sig seeds 0/5)  best ep 593
+   mlp|w512               train 0.532 test 0.399  fail-succ Stouffer Z +0.30 (sig seeds 0/5)  best ep 228
+   mlp|w128_600ep         train 0.488 test 0.387  fail-succ Stouffer Z -0.17 (sig seeds 0/5)  best ep 397

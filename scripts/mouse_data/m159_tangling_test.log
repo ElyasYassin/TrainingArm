@@ -1,0 +1,2452 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+M159: 3 reaches; others: M49 (14), M56 (28), M58 (22), M59 (25), M97 (24), M164 (7), M271 (90)
+   M49: 81 units kept
+   M56: 102 units kept
+   M58: 53 units kept
+   M59: 110 units kept
+   M97: 61 units kept
+   M159: 46 units kept
+   M164: 31 units kept
+   M271: 33 units kept
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+
+==========================================================================================
+M159 (3 reaches) vs random 3-reach samples of the other mice
+==========================================================================================
+  tangling    M159 0.1231  null median 0.1097 [95%: 0.06846, 0.2009]  (63.7th pct)  p(more) = 0.3628 [k=3627, N=10000]  beats 2/7 mice
+              per mouse p: M49 0.004  M56 0.044  M58 0.443  M59 0.157  M97 0.340  M164 0.857  M271 0.696
+              M159 vs its own spike shuffle: shuffle median 0.1417, p(real is signal) = 0.2228
+  circulation M159 0.0878  null median 0.08551 [95%: 0.02996, 0.1193]  (60.5th pct)  p(less) = 0.6047 [k=6047, N=10000]  beats 0/7 mice
+              per mouse p: M49 0.463  M56 0.336  M58 0.699  M59 0.702  M97 0.782  M164 0.754  M271 0.520
+              M159 vs its own spike shuffle: shuffle median 0.08575, p(real is signal) = 0.4805
+
+wrote m159_tangling_test.json

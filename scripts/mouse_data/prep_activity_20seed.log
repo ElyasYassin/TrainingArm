@@ -1,0 +1,48 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+M1 prep76ms done (200s)
+M1 prep300ms done (398s)
+   cue|rnn|trained done (457s)
+   cue|rnn|untrained done (512s)
+   cue|gru_linear|trained done (566s)
+   cue|gru_linear|untrained done (621s)
+   cue|pure_rnn|trained done (675s)
+   cue|pure_rnn|untrained done (729s)
+   cue|lstm|trained done (784s)
+   cue|lstm|untrained done (840s)
+   cue_fb50|rnn|trained done (894s)
+   cue_fb50|rnn|untrained done (949s)
+   cue_fb50|gru_linear|trained done (1004s)
+   cue_fb50|gru_linear|untrained done (1059s)
+   cue_fb50|pure_rnn|trained done (1114s)
+   cue_fb50|pure_rnn|untrained done (1169s)
+
+M1 (median over mice) vs its spike shuffle; per-mouse outside 95% band (side)
+   prep76ms   align_rel     M1 0.272  shuffle 0.319  per mouse ..>.><  0.24 0.18 0.57 0.23 0.49 0.31
+   prep76ms   potent_ratio  M1 0.285  shuffle 0.939  per mouse <<<<.<  0.30 0.18 0.51 0.27 1.03 0.23
+   prep76ms   prep_mod      M1 0.326  shuffle 0.448  per mouse <<.<<<  0.31 0.24 0.42 0.36 0.34 0.27
+   prep300ms  align_rel     M1 0.402  shuffle 0.399  per mouse <..>.<  0.18 0.25 0.58 0.68 0.37 0.43
+   prep300ms  potent_ratio  M1 0.334  shuffle 0.870  per mouse <<<<<<  0.24 0.27 0.38 0.35 0.73 0.32
+   prep300ms  prep_mod      M1 0.713  shuffle 0.869  per mouse .<...<  0.72 0.64 0.71 0.81 0.92 0.70
+
+NETWORKS (median over seeds of median over mice)
+   cue|rnn|trained                 align_rel 0.106  potent_ratio 0.261  prep_mod 0.965
+   cue|rnn|untrained               align_rel 0.211  potent_ratio 0.996  prep_mod 47.337
+   cue|gru_linear|trained          align_rel 0.104  potent_ratio 0.390  prep_mod 1.058
+   cue|gru_linear|untrained        align_rel 0.206  potent_ratio 0.996  prep_mod 47.337
+   cue|pure_rnn|trained            align_rel 0.812  potent_ratio 0.467  prep_mod 0.803
+   cue|pure_rnn|untrained          align_rel 0.149  potent_ratio 0.243  prep_mod 24.628
+   cue|lstm|trained                align_rel 0.425  potent_ratio 0.740  prep_mod 1.077
+   cue|lstm|untrained              align_rel 0.227  potent_ratio 1.852  prep_mod 52.755
+   cue_fb50|rnn|trained            align_rel 0.345  potent_ratio 0.425  prep_mod 0.656
+   cue_fb50|rnn|untrained          align_rel 0.080  potent_ratio 0.447  prep_mod 0.367
+   cue_fb50|gru_linear|trained     align_rel 0.349  potent_ratio 0.422  prep_mod 0.760
+   cue_fb50|gru_linear|untrained   align_rel 0.080  potent_ratio 0.447  prep_mod 0.367
+   cue_fb50|pure_rnn|trained       align_rel 0.623  potent_ratio 0.487  prep_mod 0.621
+   cue_fb50|pure_rnn|untrained     align_rel 0.084  potent_ratio 0.234  prep_mod 0.284
+

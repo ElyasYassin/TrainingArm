@@ -1,0 +1,67 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+   M49: shuffles built
+   M56: shuffles built
+   M58: shuffles built
+   M59: shuffles built
+   M97: shuffles built
+   M271: shuffles built
+   delay 50 nets done
+   delay 100 nets done
+built (120s)
+metrics (156s)
+
+SCREEN: M1 vs its spike shuffle (pass = outside 95% band, same side, >= 5/6 mice)
+   tangling  PASS  6/6 M1 < shuffle   M1 0.066  shuffle 0.130
+   lds_r2    fail  0/6 M1 > shuffle   M1 0.831  shuffle 0.791
+   pr        PASS  6/6 M1 < shuffle   M1 3.144  shuffle 5.984
+   seq       fail  2/6 M1 > shuffle   M1 1.666  shuffle 1.635
+   curv      fail  2/6 M1 < shuffle   M1 0.756  shuffle 0.938
+   diverg    fail  2/6 M1 < shuffle   M1 1.550  shuffle 1.606
+   ci_frac   PASS  6/6 M1 > shuffle   M1 0.320  shuffle 0.177
+
+LEVELS (median over mice; nets median over seeds)
+   system                      tangling    lds_r2        pr       seq      curv    diverg   ci_frac
+   M1                             0.066     0.831     3.144     1.666     0.756     1.550     0.320
+   M1 shuffle                     0.130     0.791     5.984     1.635     0.938     1.606     0.177
+   kinematics                     0.709     0.285     2.173     1.269     0.768     8.150     0.415
+   muscles                        0.676     0.597     3.337     1.378     1.788     4.733     0.745
+   d50 GRU+MLP trained            0.124     0.653     2.675     1.681     0.471     2.101     0.866
+   d50 GRU+MLP untrained          0.314     0.642     2.565     1.603     0.466     3.767     0.881
+   d50 GRU+lin trained            0.135     0.675     2.799     1.747     0.371     2.269     0.863
+   d50 GRU+lin untrained          0.314     0.642     2.565     1.603     0.466     3.767     0.881
+   d50 LSTM trained               0.128     0.713     2.387     1.656     0.485     2.205     0.899
+   d50 LSTM untrained             0.319     0.666     2.680     1.626     0.445     3.669     0.879
+   d50 vanilla RNN trained        0.198     0.500     3.066     1.687     0.568     2.461     0.819
+   d50 vanilla RNN untrained      0.421     0.617     2.474     1.500     0.570     4.064     0.853
+   d50 MLP trained                0.280     0.382     2.860     1.605     0.446     2.331     0.846
+   d50 MLP untrained              0.449     0.442     2.663     1.556     0.369     4.225     0.858
+   d100 GRU+MLP trained           0.130     0.647     2.750     1.733     0.369     2.536     0.908
+   d100 GRU+MLP untrained         0.418     0.675     2.764     1.526     0.367     4.291     0.889
+   d100 GRU+lin trained           0.104     0.743     3.126     1.756     0.335     2.644     0.897
+   d100 GRU+lin untrained         0.418     0.675     2.764     1.526     0.367     4.291     0.889
+   d100 LSTM trained              0.102     0.618     2.448     1.638     0.330     2.866     0.936
+   d100 LSTM untrained            0.396     0.665     2.813     1.525     0.380     4.304     0.891
+   d100 vanilla RNN trained       0.222     0.543     3.329     1.809     0.590     4.440     0.842
+   d100 vanilla RNN untrained     0.810     0.565     2.706     1.424     0.412     4.901     0.858
+   d100 MLP trained               0.303     0.489     3.413     1.558     0.251     2.668     0.879
+   d100 MLP untrained             0.772     0.455     2.816     1.480     0.310     4.894     0.862
+
+DISTANCE TO M1 (median over mice), trained vs untrained, seeds closer after training /5
+   d50 GRU+MLP           tangling 0.69/1.57 (5)  lds_r2 0.21/0.18 (3)  pr 0.13/0.14 (3)  seq 0.03/0.11 (4)  curv 0.45/0.28 (0)  diverg 0.29/0.87 (5)  ci_frac 0.52/0.57 (5)
+   d50 GRU+lin           tangling 0.76/1.57 (5)  lds_r2 0.15/0.18 (3)  pr 0.11/0.14 (3)  seq 0.06/0.11 (5)  curv 0.69/0.28 (0)  diverg 0.34/0.87 (5)  ci_frac 0.52/0.57 (5)
+   d50 LSTM              tangling 0.74/1.55 (5)  lds_r2 0.15/0.15 (4)  pr 0.21/0.13 (1)  seq 0.06/0.10 (5)  curv 0.29/0.38 (1)  diverg 0.37/0.89 (5)  ci_frac 0.55/0.57 (4)
+   d50 vanilla RNN       tangling 1.16/1.87 (5)  lds_r2 0.33/0.21 (0)  pr 0.10/0.17 (5)  seq 0.06/0.21 (5)  curv 0.24/0.24 (4)  diverg 0.44/1.03 (5)  ci_frac 0.47/0.57 (5)
+   d50 MLP               tangling 1.63/1.93 (5)  lds_r2 0.47/0.37 (0)  pr 0.18/0.16 (1)  seq 0.13/0.15 (3)  curv 0.49/0.46 (2)  diverg 0.39/0.96 (5)  ci_frac 0.53/0.56 (5)
+   kinematics            tangling 2.36  lds_r2 0.54  pr 0.34  seq 0.43  curv 0.21  diverg 1.60  ci_frac 0.30
+   muscles               tangling 2.35  lds_r2 0.26  pr 0.17  seq 0.32  curv 0.90  diverg 1.14  ci_frac 0.43
+   d100 GRU+MLP          tangling 0.73/1.71 (5)  lds_r2 0.18/0.17 (3)  pr 0.14/0.14 (3)  seq 0.09/0.15 (4)  curv 0.75/0.52 (1)  diverg 0.54/1.03 (5)  ci_frac 0.59/0.58 (2)
+   d100 GRU+lin          tangling 0.50/1.71 (5)  lds_r2 0.14/0.17 (5)  pr 0.12/0.14 (2)  seq 0.08/0.15 (5)  curv 0.80/0.52 (0)  diverg 0.48/1.03 (5)  ci_frac 0.57/0.58 (5)
+   d100 LSTM             tangling 0.43/1.75 (5)  lds_r2 0.22/0.19 (2)  pr 0.22/0.15 (2)  seq 0.05/0.16 (5)  curv 0.82/0.59 (0)  diverg 0.70/0.99 (5)  ci_frac 0.59/0.58 (2)
+   d100 vanilla RNN      tangling 1.30/2.53 (5)  lds_r2 0.28/0.27 (1)  pr 0.12/0.12 (4)  seq 0.12/0.27 (5)  curv 0.27/0.44 (4)  diverg 1.02/1.17 (5)  ci_frac 0.51/0.57 (5)
+   d100 MLP              tangling 1.56/2.44 (5)  lds_r2 0.35/0.39 (4)  pr 0.09/0.12 (4)  seq 0.16/0.23 (5)  curv 1.10/0.86 (1)  diverg 0.54/1.13 (5)  ci_frac 0.54/0.57 (4)

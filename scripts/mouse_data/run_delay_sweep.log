@@ -1,0 +1,1214 @@
+=== 18:00:29 retrain_strict finished
+=== 18:00:29 arch_cue_train.py --n-seeds 20 --delay-ms 150 --no-cue --archs rnn,gru_linear,pure_rnn,mlp,lstm
+fb150only: 18 inputs (kinematics delayed 150 ms = 40 steps), 21 muscles, prep 20 + 89 steps · train 141 / val 34 / test 35 · cuda
+
+      rnn seed 42 ep  50  val 0.01764  best 0.01759  (4s)
+      rnn seed 42 ep 100  val 0.01803  best 0.01743  (6s)
+      rnn seed 42 ep 150  val 0.01808  best 0.01743  (8s)
+  rnn         seed    42  val 0.01743  test 0.01721  test R2 0.216  (10s)
+      rnn seed 1 ep  50  val 0.01801  best 0.01801  (2s)
+      rnn seed 1 ep 100  val 0.01769  best 0.01748  (4s)
+      rnn seed 1 ep 150  val 0.01805  best 0.01748  (6s)
+  rnn         seed     1  val 0.01748  test 0.01757  test R2 0.199  (7s)
+      rnn seed 7 ep  50  val 0.01797  best 0.01796  (2s)
+      rnn seed 7 ep 100  val 0.01741  best 0.01741  (4s)
+      rnn seed 7 ep 150  val 0.01778  best 0.01741  (6s)
+      rnn seed 7 ep 200  val 0.01802  best 0.01741  (8s)
+  rnn         seed     7  val 0.01741  test 0.01750  test R2 0.203  (8s)
+      rnn seed 123 ep  50  val 0.01877  best 0.01877  (2s)
+      rnn seed 123 ep 100  val 0.01818  best 0.01814  (4s)
+      rnn seed 123 ep 150  val 0.01791  best 0.01780  (6s)
+      rnn seed 123 ep 200  val 0.01791  best 0.01767  (8s)
+      rnn seed 123 ep 250  val 0.01809  best 0.01767  (10s)
+  rnn         seed   123  val 0.01767  test 0.01820  test R2 0.171  (11s)
+      rnn seed 2024 ep  50  val 0.01870  best 0.01870  (2s)
+      rnn seed 2024 ep 100  val 0.01832  best 0.01800  (4s)
+      rnn seed 2024 ep 150  val 0.01804  best 0.01795  (6s)
+      rnn seed 2024 ep 200  val 0.01826  best 0.01787  (8s)
+      rnn seed 2024 ep 250  val 0.01828  best 0.01787  (9s)
+  rnn         seed  2024  val 0.01787  test 0.01757  test R2 0.199  (10s)
+      rnn seed 3 ep  50  val 0.01911  best 0.01869  (2s)
+      rnn seed 3 ep 100  val 0.01811  best 0.01801  (4s)
+      rnn seed 3 ep 150  val 0.01770  best 0.01765  (6s)
+      rnn seed 3 ep 200  val 0.01811  best 0.01765  (8s)
+  rnn         seed     3  val 0.01765  test 0.01779  test R2 0.189  (9s)
+      rnn seed 11 ep  50  val 0.01768  best 0.01760  (2s)
+      rnn seed 11 ep 100  val 0.01754  best 0.01740  (4s)
+      rnn seed 11 ep 150  val 0.01793  best 0.01740  (6s)
+  rnn         seed    11  val 0.01740  test 0.01749  test R2 0.203  (7s)
+      rnn seed 17 ep  50  val 0.01880  best 0.01880  (2s)
+      rnn seed 17 ep 100  val 0.01862  best 0.01849  (4s)
+      rnn seed 17 ep 150  val 0.01817  best 0.01785  (6s)
+      rnn seed 17 ep 200  val 0.01825  best 0.01785  (7s)
+  rnn         seed    17  val 0.01785  test 0.01777  test R2 0.190  (9s)
+      rnn seed 23 ep  50  val 0.01928  best 0.01918  (2s)
+      rnn seed 23 ep 100  val 0.01867  best 0.01849  (4s)
+      rnn seed 23 ep 150  val 0.01784  best 0.01775  (6s)
+      rnn seed 23 ep 200  val 0.01771  best 0.01758  (8s)
+      rnn seed 23 ep 250  val 0.01831  best 0.01758  (9s)
+  rnn         seed    23  val 0.01758  test 0.01755  test R2 0.200  (10s)
+      rnn seed 31 ep  50  val 0.01891  best 0.01886  (2s)
+      rnn seed 31 ep 100  val 0.01788  best 0.01787  (4s)
+      rnn seed 31 ep 150  val 0.01831  best 0.01769  (6s)
+      rnn seed 31 ep 200  val 0.01845  best 0.01769  (8s)
+  rnn         seed    31  val 0.01769  test 0.01737  test R2 0.208  (8s)
+      rnn seed 47 ep  50  val 0.01801  best 0.01800  (2s)
+      rnn seed 47 ep 100  val 0.01734  best 0.01732  (4s)
+      rnn seed 47 ep 150  val 0.01773  best 0.01732  (6s)
+  rnn         seed    47  val 0.01732  test 0.01753  test R2 0.201  (7s)
+      rnn seed 59 ep  50  val 0.01881  best 0.01874  (2s)
+      rnn seed 59 ep 100  val 0.01787  best 0.01749  (4s)
+      rnn seed 59 ep 150  val 0.01751  best 0.01743  (6s)
+      rnn seed 59 ep 200  val 0.01772  best 0.01743  (8s)
+  rnn         seed    59  val 0.01743  test 0.01726  test R2 0.214  (8s)
+      rnn seed 67 ep  50  val 0.01812  best 0.01807  (2s)
+      rnn seed 67 ep 100  val 0.01780  best 0.01751  (4s)
+      rnn seed 67 ep 150  val 0.01806  best 0.01751  (6s)
+  rnn         seed    67  val 0.01751  test 0.01759  test R2 0.199  (7s)
+      rnn seed 71 ep  50  val 0.01843  best 0.01822  (2s)
+      rnn seed 71 ep 100  val 0.01773  best 0.01760  (4s)
+      rnn seed 71 ep 150  val 0.01792  best 0.01750  (6s)
+      rnn seed 71 ep 200  val 0.01787  best 0.01750  (8s)
+  rnn         seed    71  val 0.01750  test 0.01775  test R2 0.191  (8s)
+      rnn seed 89 ep  50  val 0.01829  best 0.01814  (2s)
+      rnn seed 89 ep 100  val 0.01744  best 0.01731  (4s)
+      rnn seed 89 ep 150  val 0.01774  best 0.01718  (6s)
+      rnn seed 89 ep 200  val 0.01776  best 0.01718  (8s)
+  rnn         seed    89  val 0.01718  test 0.01719  test R2 0.217  (8s)
+      rnn seed 97 ep  50  val 0.01900  best 0.01878  (2s)
+      rnn seed 97 ep 100  val 0.01775  best 0.01760  (4s)
+      rnn seed 97 ep 150  val 0.01766  best 0.01757  (6s)
+      rnn seed 97 ep 200  val 0.01779  best 0.01757  (8s)
+  rnn         seed    97  val 0.01757  test 0.01778  test R2 0.190  (8s)
+      rnn seed 101 ep  50  val 0.01874  best 0.01868  (2s)
+      rnn seed 101 ep 100  val 0.01803  best 0.01793  (4s)
+      rnn seed 101 ep 150  val 0.01747  best 0.01747  (6s)
+      rnn seed 101 ep 200  val 0.01744  best 0.01722  (8s)
+      rnn seed 101 ep 250  val 0.01756  best 0.01715  (10s)
+      rnn seed 101 ep 300  val 0.01761  best 0.01715  (11s)
+  rnn         seed   101  val 0.01715  test 0.01810  test R2 0.175  (12s)
+      rnn seed 211 ep  50  val 0.01904  best 0.01896  (2s)
+      rnn seed 211 ep 100  val 0.01847  best 0.01844  (4s)
+      rnn seed 211 ep 150  val 0.01829  best 0.01827  (6s)
+      rnn seed 211 ep 200  val 0.01808  best 0.01797  (8s)
+      rnn seed 211 ep 250  val 0.01804  best 0.01781  (10s)
+      rnn seed 211 ep 300  val 0.01795  best 0.01781  (11s)
+  rnn         seed   211  val 0.01781  test 0.01793  test R2 0.183  (13s)
+      rnn seed 307 ep  50  val 0.01784  best 0.01784  (2s)
+      rnn seed 307 ep 100  val 0.01767  best 0.01724  (4s)
+      rnn seed 307 ep 150  val 0.01774  best 0.01724  (6s)
+  rnn         seed   307  val 0.01724  test 0.01733  test R2 0.210  (7s)
+      rnn seed 401 ep  50  val 0.01891  best 0.01886  (2s)
+      rnn seed 401 ep 100  val 0.01861  best 0.01853  (4s)
+      rnn seed 401 ep 150  val 0.01803  best 0.01803  (6s)
+      rnn seed 401 ep 200  val 0.01771  best 0.01766  (8s)
+      rnn seed 401 ep 250  val 0.01802  best 0.01765  (9s)
+      rnn seed 401 ep 300  val 0.01827  best 0.01765  (11s)
+  rnn         seed   401  val 0.01765  test 0.01768  test R2 0.194  (12s)
+      gru_linear seed 42 ep  50  val 0.01753  best 0.01753  (2s)
+      gru_linear seed 42 ep 100  val 0.01768  best 0.01737  (3s)
+      gru_linear seed 42 ep 150  val 0.01786  best 0.01737  (5s)
+  gru_linear  seed    42  val 0.01737  test 0.01744  test R2 0.205  (6s)
+      gru_linear seed 1 ep  50  val 0.01772  best 0.01772  (2s)
+      gru_linear seed 1 ep 100  val 0.01752  best 0.01724  (3s)
+      gru_linear seed 1 ep 150  val 0.01758  best 0.01724  (5s)
+  gru_linear  seed     1  val 0.01724  test 0.01744  test R2 0.205  (6s)
+      gru_linear seed 7 ep  50  val 0.01782  best 0.01780  (2s)
+      gru_linear seed 7 ep 100  val 0.01804  best 0.01762  (3s)
+      gru_linear seed 7 ep 150  val 0.01830  best 0.01762  (5s)
+  gru_linear  seed     7  val 0.01762  test 0.01766  test R2 0.195  (6s)
+      gru_linear seed 123 ep  50  val 0.01798  best 0.01789  (2s)
+      gru_linear seed 123 ep 100  val 0.01774  best 0.01754  (3s)
+      gru_linear seed 123 ep 150  val 0.01817  best 0.01754  (5s)
+  gru_linear  seed   123  val 0.01754  test 0.01767  test R2 0.195  (6s)
+      gru_linear seed 2024 ep  50  val 0.01858  best 0.01854  (2s)
+      gru_linear seed 2024 ep 100  val 0.01779  best 0.01767  (3s)
+      gru_linear seed 2024 ep 150  val 0.01782  best 0.01767  (5s)
+  gru_linear  seed  2024  val 0.01767  test 0.01760  test R2 0.198  (6s)
+      gru_linear seed 3 ep  50  val 0.02040  best 0.01849  (2s)
+      gru_linear seed 3 ep 100  val 0.02020  best 0.01849  (3s)
+  gru_linear  seed     3  val 0.01849  test 0.01854  test R2 0.155  (4s)
+      gru_linear seed 11 ep  50  val 0.01801  best 0.01793  (2s)
+      gru_linear seed 11 ep 100  val 0.01792  best 0.01764  (3s)
+      gru_linear seed 11 ep 150  val 0.01822  best 0.01764  (5s)
+  gru_linear  seed    11  val 0.01764  test 0.01760  test R2 0.198  (6s)
+      gru_linear seed 17 ep  50  val 0.01809  best 0.01809  (2s)
+      gru_linear seed 17 ep 100  val 0.01780  best 0.01751  (3s)
+      gru_linear seed 17 ep 150  val 0.01806  best 0.01751  (5s)
+  gru_linear  seed    17  val 0.01751  test 0.01753  test R2 0.201  (6s)
+      gru_linear seed 23 ep  50  val 0.01791  best 0.01779  (2s)
+      gru_linear seed 23 ep 100  val 0.01773  best 0.01764  (3s)
+      gru_linear seed 23 ep 150  val 0.01812  best 0.01764  (5s)
+  gru_linear  seed    23  val 0.01764  test 0.01787  test R2 0.185  (6s)
+      gru_linear seed 31 ep  50  val 0.01783  best 0.01783  (2s)
+      gru_linear seed 31 ep 100  val 0.01808  best 0.01771  (4s)
+      gru_linear seed 31 ep 150  val 0.01820  best 0.01770  (6s)
+      gru_linear seed 31 ep 200  val 0.01861  best 0.01770  (7s)
+  gru_linear  seed    31  val 0.01770  test 0.01768  test R2 0.194  (8s)
+      gru_linear seed 47 ep  50  val 0.01762  best 0.01756  (2s)
+      gru_linear seed 47 ep 100  val 0.01773  best 0.01742  (4s)
+      gru_linear seed 47 ep 150  val 0.01815  best 0.01742  (5s)
+  gru_linear  seed    47  val 0.01742  test 0.01764  test R2 0.196  (6s)
+      gru_linear seed 59 ep  50  val 0.01792  best 0.01784  (2s)
+      gru_linear seed 59 ep 100  val 0.01795  best 0.01742  (3s)
+      gru_linear seed 59 ep 150  val 0.01788  best 0.01742  (5s)
+  gru_linear  seed    59  val 0.01742  test 0.01742  test R2 0.206  (6s)
+      gru_linear seed 67 ep  50  val 0.01785  best 0.01785  (2s)
+      gru_linear seed 67 ep 100  val 0.01745  best 0.01731  (4s)
+      gru_linear seed 67 ep 150  val 0.01769  best 0.01728  (6s)
+      gru_linear seed 67 ep 200  val 0.01800  best 0.01728  (7s)
+  gru_linear  seed    67  val 0.01728  test 0.01739  test R2 0.208  (7s)
+      gru_linear seed 71 ep  50  val 0.01803  best 0.01803  (2s)
+      gru_linear seed 71 ep 100  val 0.01749  best 0.01742  (4s)
+      gru_linear seed 71 ep 150  val 0.01781  best 0.01742  (6s)
+  gru_linear  seed    71  val 0.01742  test 0.01769  test R2 0.194  (7s)
+      gru_linear seed 89 ep  50  val 0.01815  best 0.01799  (2s)
+      gru_linear seed 89 ep 100  val 0.01750  best 0.01742  (4s)
+      gru_linear seed 89 ep 150  val 0.01783  best 0.01739  (6s)
+      gru_linear seed 89 ep 200  val 0.01829  best 0.01739  (7s)
+  gru_linear  seed    89  val 0.01739  test 0.01730  test R2 0.211  (8s)
+      gru_linear seed 97 ep  50  val 0.02029  best 0.01847  (2s)
+      gru_linear seed 97 ep 100  val 0.01947  best 0.01847  (3s)
+  gru_linear  seed    97  val 0.01847  test 0.01849  test R2 0.157  (5s)
+      gru_linear seed 101 ep  50  val 0.01800  best 0.01787  (2s)
+      gru_linear seed 101 ep 100  val 0.01746  best 0.01733  (3s)
+      gru_linear seed 101 ep 150  val 0.01800  best 0.01733  (5s)
+  gru_linear  seed   101  val 0.01733  test 0.01770  test R2 0.193  (7s)
+      gru_linear seed 211 ep  50  val 0.01797  best 0.01790  (2s)
+      gru_linear seed 211 ep 100  val 0.01782  best 0.01762  (4s)
+      gru_linear seed 211 ep 150  val 0.01834  best 0.01762  (6s)
+  gru_linear  seed   211  val 0.01762  test 0.01768  test R2 0.194  (7s)
+      gru_linear seed 307 ep  50  val 0.01784  best 0.01775  (2s)
+      gru_linear seed 307 ep 100  val 0.01791  best 0.01733  (4s)
+      gru_linear seed 307 ep 150  val 0.01818  best 0.01733  (5s)
+  gru_linear  seed   307  val 0.01733  test 0.01737  test R2 0.208  (6s)
+      gru_linear seed 401 ep  50  val 0.02007  best 0.01861  (2s)
+      gru_linear seed 401 ep 100  val 0.01894  best 0.01861  (4s)
+      gru_linear seed 401 ep 150  val 0.01813  best 0.01788  (6s)
+      gru_linear seed 401 ep 200  val 0.01834  best 0.01786  (8s)
+      gru_linear seed 401 ep 250  val 0.01870  best 0.01786  (10s)
+  gru_linear  seed   401  val 0.01786  test 0.01768  test R2 0.194  (10s)
+      pure_rnn seed 42 ep  50  val 0.01941  best 0.01937  (2s)
+      pure_rnn seed 42 ep 100  val 0.02033  best 0.01922  (4s)
+      pure_rnn seed 42 ep 150  val 0.01992  best 0.01922  (5s)
+  pure_rnn    seed    42  val 0.01922  test 0.01886  test R2 0.140  (7s)
+      pure_rnn seed 1 ep  50  val 0.02045  best 0.01938  (2s)
+      pure_rnn seed 1 ep 100  val 0.02095  best 0.01891  (3s)
+      pure_rnn seed 1 ep 150  val 0.01833  best 0.01833  (5s)
+      pure_rnn seed 1 ep 200  val 0.01826  best 0.01824  (6s)
+      pure_rnn seed 1 ep 250  val 0.01822  best 0.01815  (8s)
+      pure_rnn seed 1 ep 300  val 0.01832  best 0.01815  (10s)
+  pure_rnn    seed     1  val 0.01815  test 0.01815  test R2 0.173  (11s)
+      pure_rnn seed 7 ep  50  val 0.01964  best 0.01952  (2s)
+      pure_rnn seed 7 ep 100  val 0.01958  best 0.01922  (3s)
+      pure_rnn seed 7 ep 150  val 0.01874  best 0.01874  (5s)
+      pure_rnn seed 7 ep 200  val 0.01862  best 0.01861  (7s)
+      pure_rnn seed 7 ep 250  val 0.01906  best 0.01850  (8s)
+      pure_rnn seed 7 ep 300  val 0.01867  best 0.01850  (10s)
+      pure_rnn seed 7 ep 350  val 0.01869  best 0.01841  (11s)
+      pure_rnn seed 7 ep 400  val 0.01856  best 0.01824  (13s)
+      pure_rnn seed 7 ep 450  val 0.01856  best 0.01819  (14s)
+      pure_rnn seed 7 ep 500  val 0.01856  best 0.01819  (16s)
+  pure_rnn    seed     7  val 0.01819  test 0.01758  test R2 0.199  (17s)
+      pure_rnn seed 123 ep  50  val 0.01958  best 0.01957  (2s)
+      pure_rnn seed 123 ep 100  val 0.01909  best 0.01909  (3s)
+      pure_rnn seed 123 ep 150  val 0.01873  best 0.01864  (5s)
+      pure_rnn seed 123 ep 200  val 0.01866  best 0.01840  (7s)
+      pure_rnn seed 123 ep 250  val 0.01860  best 0.01839  (9s)
+      pure_rnn seed 123 ep 300  val 0.01824  best 0.01794  (10s)
+      pure_rnn seed 123 ep 350  val 0.01883  best 0.01794  (12s)
+  pure_rnn    seed   123  val 0.01794  test 0.01778  test R2 0.190  (13s)
+      pure_rnn seed 2024 ep  50  val 0.01982  best 0.01958  (2s)
+      pure_rnn seed 2024 ep 100  val 0.01927  best 0.01918  (4s)
+      pure_rnn seed 2024 ep 150  val 0.01909  best 0.01897  (6s)
+      pure_rnn seed 2024 ep 200  val 0.01848  best 0.01841  (7s)
+      pure_rnn seed 2024 ep 250  val 0.01820  best 0.01808  (9s)
+      pure_rnn seed 2024 ep 300  val 0.02114  best 0.01805  (11s)
+      pure_rnn seed 2024 ep 350  val 0.01863  best 0.01805  (13s)
+  pure_rnn    seed  2024  val 0.01805  test 0.01806  test R2 0.177  (13s)
+      pure_rnn seed 3 ep  50  val 0.02122  best 0.01987  (2s)
+      pure_rnn seed 3 ep 100  val 0.01980  best 0.01978  (4s)
+      pure_rnn seed 3 ep 150  val 0.01937  best 0.01923  (6s)
+      pure_rnn seed 3 ep 200  val 0.01885  best 0.01884  (7s)
+      pure_rnn seed 3 ep 250  val 0.01895  best 0.01873  (9s)
+      pure_rnn seed 3 ep 300  val 0.01861  best 0.01861  (11s)
+      pure_rnn seed 3 ep 350  val 0.01838  best 0.01838  (12s)
+      pure_rnn seed 3 ep 400  val 0.01829  best 0.01823  (14s)
+      pure_rnn seed 3 ep 450  val 0.01829  best 0.01813  (16s)
+      pure_rnn seed 3 ep 500  val 0.01800  best 0.01800  (18s)
+      pure_rnn seed 3 ep 550  val 0.01822  best 0.01793  (19s)
+      pure_rnn seed 3 ep 600  val 0.01793  best 0.01787  (21s)
+  pure_rnn    seed     3  val 0.01787  test 0.01730  test R2 0.212  (21s)
+      pure_rnn seed 11 ep  50  val 0.01966  best 0.01953  (2s)
+      pure_rnn seed 11 ep 100  val 0.01877  best 0.01877  (4s)
+      pure_rnn seed 11 ep 150  val 0.01876  best 0.01842  (6s)
+      pure_rnn seed 11 ep 200  val 0.01834  best 0.01807  (8s)
+      pure_rnn seed 11 ep 250  val 0.01838  best 0.01807  (10s)
+  pure_rnn    seed    11  val 0.01807  test 0.01802  test R2 0.179  (10s)
+      pure_rnn seed 17 ep  50  val 0.01962  best 0.01959  (2s)
+      pure_rnn seed 17 ep 100  val 0.01916  best 0.01904  (4s)
+      pure_rnn seed 17 ep 150  val 0.01846  best 0.01846  (5s)
+      pure_rnn seed 17 ep 200  val 0.01837  best 0.01824  (7s)
+      pure_rnn seed 17 ep 250  val 0.01826  best 0.01816  (8s)
+      pure_rnn seed 17 ep 300  val 0.01833  best 0.01813  (10s)
+      pure_rnn seed 17 ep 350  val 0.01832  best 0.01813  (12s)
+  pure_rnn    seed    17  val 0.01813  test 0.01800  test R2 0.180  (13s)
+      pure_rnn seed 23 ep  50  val 0.01940  best 0.01940  (2s)
+      pure_rnn seed 23 ep 100  val 0.02161  best 0.01837  (4s)
+      pure_rnn seed 23 ep 150  val 0.01852  best 0.01837  (6s)
+      pure_rnn seed 23 ep 200  val 0.01857  best 0.01830  (7s)
+      pure_rnn seed 23 ep 250  val 0.01883  best 0.01830  (9s)
+  pure_rnn    seed    23  val 0.01830  test 0.01815  test R2 0.173  (9s)
+      pure_rnn seed 31 ep  50  val 0.01950  best 0.01950  (2s)
+      pure_rnn seed 31 ep 100  val 0.01972  best 0.01922  (3s)
+      pure_rnn seed 31 ep 150  val 0.01869  best 0.01869  (5s)
+      pure_rnn seed 31 ep 200  val 0.01874  best 0.01837  (6s)
+      pure_rnn seed 31 ep 250  val 0.01829  best 0.01822  (8s)
+      pure_rnn seed 31 ep 300  val 0.01809  best 0.01804  (9s)
+      pure_rnn seed 31 ep 350  val 0.01830  best 0.01802  (11s)
+      pure_rnn seed 31 ep 400  val 0.01805  best 0.01802  (12s)
+      pure_rnn seed 31 ep 450  val 0.01805  best 0.01800  (14s)
+      pure_rnn seed 31 ep 500  val 0.01808  best 0.01800  (15s)
+  pure_rnn    seed    31  val 0.01800  test 0.01790  test R2 0.184  (16s)
+      pure_rnn seed 47 ep  50  val 0.01931  best 0.01931  (2s)
+      pure_rnn seed 47 ep 100  val 0.01863  best 0.01848  (3s)
+      pure_rnn seed 47 ep 150  val 0.01837  best 0.01817  (5s)
+      pure_rnn seed 47 ep 200  val 0.01837  best 0.01814  (6s)
+      pure_rnn seed 47 ep 250  val 0.01811  best 0.01805  (8s)
+      pure_rnn seed 47 ep 300  val 0.01833  best 0.01794  (9s)
+      pure_rnn seed 47 ep 350  val 0.01844  best 0.01794  (11s)
+  pure_rnn    seed    47  val 0.01794  test 0.01770  test R2 0.193  (11s)
+      pure_rnn seed 59 ep  50  val 0.01974  best 0.01944  (2s)
+      pure_rnn seed 59 ep 100  val 0.01914  best 0.01899  (3s)
+      pure_rnn seed 59 ep 150  val 0.01899  best 0.01845  (5s)
+      pure_rnn seed 59 ep 200  val 0.01880  best 0.01845  (6s)
+      pure_rnn seed 59 ep 250  val 0.01863  best 0.01835  (8s)
+      pure_rnn seed 59 ep 300  val 0.01860  best 0.01822  (9s)
+      pure_rnn seed 59 ep 350  val 0.01872  best 0.01822  (10s)
+  pure_rnn    seed    59  val 0.01822  test 0.01812  test R2 0.174  (12s)
+      pure_rnn seed 67 ep  50  val 0.01940  best 0.01939  (2s)
+      pure_rnn seed 67 ep 100  val 0.01920  best 0.01914  (3s)
+      pure_rnn seed 67 ep 150  val 0.01906  best 0.01906  (5s)
+      pure_rnn seed 67 ep 200  val 0.01864  best 0.01860  (6s)
+      pure_rnn seed 67 ep 250  val 0.01873  best 0.01823  (8s)
+      pure_rnn seed 67 ep 300  val 0.01823  best 0.01822  (9s)
+      pure_rnn seed 67 ep 350  val 0.01818  best 0.01813  (11s)
+      pure_rnn seed 67 ep 400  val 0.01817  best 0.01808  (12s)
+      pure_rnn seed 67 ep 450  val 0.01827  best 0.01808  (14s)
+  pure_rnn    seed    67  val 0.01808  test 0.01795  test R2 0.182  (14s)
+      pure_rnn seed 71 ep  50  val 0.01957  best 0.01946  (2s)
+      pure_rnn seed 71 ep 100  val 0.01914  best 0.01914  (3s)
+      pure_rnn seed 71 ep 150  val 0.01871  best 0.01871  (5s)
+      pure_rnn seed 71 ep 200  val 0.01879  best 0.01841  (6s)
+      pure_rnn seed 71 ep 250  val 0.01875  best 0.01841  (7s)
+  pure_rnn    seed    71  val 0.01841  test 0.01820  test R2 0.171  (8s)
+      pure_rnn seed 89 ep  50  val 0.01956  best 0.01945  (2s)
+      pure_rnn seed 89 ep 100  val 0.01917  best 0.01909  (3s)
+      pure_rnn seed 89 ep 150  val 0.01892  best 0.01877  (5s)
+      pure_rnn seed 89 ep 200  val 0.01952  best 0.01855  (6s)
+      pure_rnn seed 89 ep 250  val 0.01878  best 0.01855  (7s)
+  pure_rnn    seed    89  val 0.01855  test 0.01795  test R2 0.182  (8s)
+      pure_rnn seed 97 ep  50  val 0.01944  best 0.01944  (2s)
+      pure_rnn seed 97 ep 100  val 0.01931  best 0.01925  (3s)
+      pure_rnn seed 97 ep 150  val 0.02130  best 0.01888  (5s)
+      pure_rnn seed 97 ep 200  val 0.01843  best 0.01842  (6s)
+      pure_rnn seed 97 ep 250  val 0.01823  best 0.01823  (8s)
+      pure_rnn seed 97 ep 300  val 0.01852  best 0.01823  (9s)
+      pure_rnn seed 97 ep 350  val 0.01872  best 0.01823  (11s)
+  pure_rnn    seed    97  val 0.01823  test 0.01808  test R2 0.176  (11s)
+      pure_rnn seed 101 ep  50  val 0.01969  best 0.01961  (2s)
+      pure_rnn seed 101 ep 100  val 0.01931  best 0.01924  (3s)
+      pure_rnn seed 101 ep 150  val 0.01920  best 0.01920  (5s)
+      pure_rnn seed 101 ep 200  val 0.01870  best 0.01870  (6s)
+      pure_rnn seed 101 ep 250  val 0.01840  best 0.01835  (8s)
+      pure_rnn seed 101 ep 300  val 0.01816  best 0.01814  (9s)
+      pure_rnn seed 101 ep 350  val 0.01822  best 0.01810  (10s)
+      pure_rnn seed 101 ep 400  val 0.01837  best 0.01810  (12s)
+  pure_rnn    seed   101  val 0.01810  test 0.01759  test R2 0.198  (13s)
+      pure_rnn seed 211 ep  50  val 0.01949  best 0.01924  (2s)
+      pure_rnn seed 211 ep 100  val 0.01873  best 0.01873  (3s)
+      pure_rnn seed 211 ep 150  val 0.01865  best 0.01816  (5s)
+      pure_rnn seed 211 ep 200  val 0.01836  best 0.01804  (6s)
+      pure_rnn seed 211 ep 250  val 0.01818  best 0.01801  (8s)
+      pure_rnn seed 211 ep 300  val 0.01798  best 0.01789  (9s)
+      pure_rnn seed 211 ep 350  val 0.01790  best 0.01788  (11s)
+      pure_rnn seed 211 ep 400  val 0.01790  best 0.01788  (12s)
+      pure_rnn seed 211 ep 450  val 0.01791  best 0.01785  (13s)
+      pure_rnn seed 211 ep 500  val 0.01787  best 0.01784  (15s)
+      pure_rnn seed 211 ep 550  val 0.01790  best 0.01784  (16s)
+  pure_rnn    seed   211  val 0.01784  test 0.01839  test R2 0.162  (17s)
+      pure_rnn seed 307 ep  50  val 0.02005  best 0.01960  (2s)
+      pure_rnn seed 307 ep 100  val 0.01924  best 0.01913  (3s)
+      pure_rnn seed 307 ep 150  val 0.01873  best 0.01847  (5s)
+      pure_rnn seed 307 ep 200  val 0.01841  best 0.01841  (6s)
+      pure_rnn seed 307 ep 250  val 0.02137  best 0.01837  (8s)
+      pure_rnn seed 307 ep 300  val 0.02166  best 0.01837  (9s)
+  pure_rnn    seed   307  val 0.01837  test 0.01813  test R2 0.174  (9s)
+      pure_rnn seed 401 ep  50  val 0.02079  best 0.01955  (2s)
+      pure_rnn seed 401 ep 100  val 0.01901  best 0.01894  (3s)
+      pure_rnn seed 401 ep 150  val 0.01860  best 0.01858  (5s)
+      pure_rnn seed 401 ep 200  val 0.01884  best 0.01833  (7s)
+      pure_rnn seed 401 ep 250  val 0.01854  best 0.01833  (9s)
+  pure_rnn    seed   401  val 0.01833  test 0.01814  test R2 0.173  (10s)
+      mlp seed 42 ep  50  val 0.01991  best 0.01991  (2s)
+      mlp seed 42 ep 100  val 0.01917  best 0.01916  (3s)
+      mlp seed 42 ep 150  val 0.01888  best 0.01885  (5s)
+      mlp seed 42 ep 200  val 0.01880  best 0.01877  (6s)
+      mlp seed 42 ep 250  val 0.01877  best 0.01872  (8s)
+      mlp seed 42 ep 300  val 0.01877  best 0.01870  (9s)
+      mlp seed 42 ep 350  val 0.01874  best 0.01870  (11s)
+  mlp         seed    42  val 0.01870  test 0.01788  test R2 0.185  (11s)
+      mlp seed 1 ep  50  val 0.01995  best 0.01995  (2s)
+      mlp seed 1 ep 100  val 0.01918  best 0.01918  (3s)
+      mlp seed 1 ep 150  val 0.01893  best 0.01893  (5s)
+      mlp seed 1 ep 200  val 0.01892  best 0.01887  (6s)
+      mlp seed 1 ep 250  val 0.01890  best 0.01884  (8s)
+      mlp seed 1 ep 300  val 0.01893  best 0.01884  (9s)
+  mlp         seed     1  val 0.01884  test 0.01786  test R2 0.186  (10s)
+      mlp seed 7 ep  50  val 0.02002  best 0.02002  (1s)
+      mlp seed 7 ep 100  val 0.01917  best 0.01917  (3s)
+      mlp seed 7 ep 150  val 0.01898  best 0.01883  (4s)
+      mlp seed 7 ep 200  val 0.01877  best 0.01873  (6s)
+      mlp seed 7 ep 250  val 0.01873  best 0.01867  (7s)
+      mlp seed 7 ep 300  val 0.01864  best 0.01860  (9s)
+      mlp seed 7 ep 350  val 0.01871  best 0.01860  (10s)
+  mlp         seed     7  val 0.01860  test 0.01792  test R2 0.183  (11s)
+      mlp seed 123 ep  50  val 0.01986  best 0.01985  (2s)
+      mlp seed 123 ep 100  val 0.01923  best 0.01917  (3s)
+      mlp seed 123 ep 150  val 0.01904  best 0.01892  (5s)
+      mlp seed 123 ep 200  val 0.01896  best 0.01885  (6s)
+      mlp seed 123 ep 250  val 0.01891  best 0.01881  (8s)
+      mlp seed 123 ep 300  val 0.01887  best 0.01878  (9s)
+      mlp seed 123 ep 350  val 0.01882  best 0.01878  (11s)
+      mlp seed 123 ep 400  val 0.01882  best 0.01877  (12s)
+      mlp seed 123 ep 450  val 0.01882  best 0.01877  (13s)
+  mlp         seed   123  val 0.01877  test 0.01795  test R2 0.182  (14s)
+      mlp seed 2024 ep  50  val 0.01998  best 0.01998  (2s)
+      mlp seed 2024 ep 100  val 0.01918  best 0.01918  (3s)
+      mlp seed 2024 ep 150  val 0.01892  best 0.01891  (5s)
+      mlp seed 2024 ep 200  val 0.01875  best 0.01875  (6s)
+      mlp seed 2024 ep 250  val 0.01876  best 0.01867  (8s)
+      mlp seed 2024 ep 300  val 0.01872  best 0.01864  (10s)
+      mlp seed 2024 ep 350  val 0.01864  best 0.01862  (11s)
+      mlp seed 2024 ep 400  val 0.01866  best 0.01862  (12s)
+  mlp         seed  2024  val 0.01862  test 0.01795  test R2 0.182  (12s)
+      mlp seed 3 ep  50  val 0.01992  best 0.01992  (1s)
+      mlp seed 3 ep 100  val 0.01921  best 0.01918  (3s)
+      mlp seed 3 ep 150  val 0.01895  best 0.01895  (4s)
+      mlp seed 3 ep 200  val 0.01887  best 0.01881  (5s)
+      mlp seed 3 ep 250  val 0.01882  best 0.01871  (7s)
+      mlp seed 3 ep 300  val 0.01874  best 0.01871  (8s)
+      mlp seed 3 ep 350  val 0.01875  best 0.01871  (9s)
+  mlp         seed     3  val 0.01871  test 0.01793  test R2 0.183  (11s)
+      mlp seed 11 ep  50  val 0.01993  best 0.01993  (2s)
+      mlp seed 11 ep 100  val 0.01926  best 0.01925  (3s)
+      mlp seed 11 ep 150  val 0.01892  best 0.01891  (4s)
+      mlp seed 11 ep 200  val 0.01878  best 0.01873  (6s)
+      mlp seed 11 ep 250  val 0.01867  best 0.01866  (7s)
+      mlp seed 11 ep 300  val 0.01870  best 0.01866  (8s)
+      mlp seed 11 ep 350  val 0.01878  best 0.01865  (9s)
+      mlp seed 11 ep 400  val 0.01875  best 0.01865  (11s)
+  mlp         seed    11  val 0.01865  test 0.01787  test R2 0.186  (11s)
+      mlp seed 17 ep  50  val 0.02007  best 0.02007  (1s)
+      mlp seed 17 ep 100  val 0.01934  best 0.01934  (3s)
+      mlp seed 17 ep 150  val 0.01903  best 0.01898  (4s)
+      mlp seed 17 ep 200  val 0.01899  best 0.01893  (6s)
+      mlp seed 17 ep 250  val 0.01895  best 0.01886  (7s)
+      mlp seed 17 ep 300  val 0.01893  best 0.01886  (8s)
+  mlp         seed    17  val 0.01886  test 0.01788  test R2 0.185  (9s)
+      mlp seed 23 ep  50  val 0.02000  best 0.02000  (1s)
+      mlp seed 23 ep 100  val 0.01931  best 0.01921  (3s)
+      mlp seed 23 ep 150  val 0.01893  best 0.01891  (4s)
+      mlp seed 23 ep 200  val 0.01876  best 0.01876  (6s)
+      mlp seed 23 ep 250  val 0.01879  best 0.01873  (7s)
+      mlp seed 23 ep 300  val 0.01874  best 0.01872  (8s)
+      mlp seed 23 ep 350  val 0.01875  best 0.01872  (10s)
+  mlp         seed    23  val 0.01872  test 0.01806  test R2 0.177  (10s)
+      mlp seed 31 ep  50  val 0.01995  best 0.01995  (2s)
+      mlp seed 31 ep 100  val 0.01923  best 0.01918  (3s)
+      mlp seed 31 ep 150  val 0.01891  best 0.01889  (5s)
+      mlp seed 31 ep 200  val 0.01886  best 0.01878  (6s)
+      mlp seed 31 ep 250  val 0.01883  best 0.01874  (8s)
+      mlp seed 31 ep 300  val 0.01878  best 0.01872  (9s)
+      mlp seed 31 ep 350  val 0.01879  best 0.01872  (10s)
+  mlp         seed    31  val 0.01872  test 0.01797  test R2 0.181  (11s)
+      mlp seed 47 ep  50  val 0.01987  best 0.01987  (1s)
+      mlp seed 47 ep 100  val 0.01908  best 0.01908  (3s)
+      mlp seed 47 ep 150  val 0.01886  best 0.01885  (4s)
+      mlp seed 47 ep 200  val 0.01884  best 0.01875  (5s)
+      mlp seed 47 ep 250  val 0.01880  best 0.01870  (7s)
+      mlp seed 47 ep 300  val 0.01880  best 0.01869  (8s)
+      mlp seed 47 ep 350  val 0.01877  best 0.01869  (9s)
+  mlp         seed    47  val 0.01869  test 0.01784  test R2 0.187  (9s)
+      mlp seed 59 ep  50  val 0.01988  best 0.01986  (1s)
+      mlp seed 59 ep 100  val 0.01928  best 0.01924  (3s)
+      mlp seed 59 ep 150  val 0.01910  best 0.01896  (4s)
+      mlp seed 59 ep 200  val 0.01894  best 0.01892  (5s)
+      mlp seed 59 ep 250  val 0.01896  best 0.01886  (7s)
+      mlp seed 59 ep 300  val 0.01894  best 0.01885  (8s)
+      mlp seed 59 ep 350  val 0.01890  best 0.01885  (9s)
+      mlp seed 59 ep 400  val 0.01888  best 0.01885  (11s)
+  mlp         seed    59  val 0.01885  test 0.01793  test R2 0.183  (12s)
+      mlp seed 67 ep  50  val 0.01990  best 0.01987  (1s)
+      mlp seed 67 ep 100  val 0.01926  best 0.01925  (3s)
+      mlp seed 67 ep 150  val 0.01899  best 0.01899  (4s)
+      mlp seed 67 ep 200  val 0.01894  best 0.01889  (5s)
+      mlp seed 67 ep 250  val 0.01893  best 0.01886  (7s)
+      mlp seed 67 ep 300  val 0.01892  best 0.01885  (8s)
+      mlp seed 67 ep 350  val 0.01895  best 0.01885  (9s)
+  mlp         seed    67  val 0.01885  test 0.01780  test R2 0.189  (9s)
+      mlp seed 71 ep  50  val 0.01989  best 0.01989  (1s)
+      mlp seed 71 ep 100  val 0.01924  best 0.01922  (3s)
+      mlp seed 71 ep 150  val 0.01901  best 0.01896  (4s)
+      mlp seed 71 ep 200  val 0.01895  best 0.01891  (5s)
+      mlp seed 71 ep 250  val 0.01896  best 0.01883  (7s)
+      mlp seed 71 ep 300  val 0.01884  best 0.01881  (8s)
+      mlp seed 71 ep 350  val 0.01889  best 0.01881  (9s)
+  mlp         seed    71  val 0.01881  test 0.01800  test R2 0.180  (10s)
+      mlp seed 89 ep  50  val 0.01989  best 0.01989  (1s)
+      mlp seed 89 ep 100  val 0.01910  best 0.01910  (3s)
+      mlp seed 89 ep 150  val 0.01893  best 0.01884  (4s)
+      mlp seed 89 ep 200  val 0.01883  best 0.01876  (6s)
+      mlp seed 89 ep 250  val 0.01876  best 0.01872  (7s)
+      mlp seed 89 ep 300  val 0.01873  best 0.01869  (8s)
+      mlp seed 89 ep 350  val 0.01875  best 0.01869  (9s)
+  mlp         seed    89  val 0.01869  test 0.01786  test R2 0.186  (10s)
+      mlp seed 97 ep  50  val 0.01999  best 0.01999  (1s)
+      mlp seed 97 ep 100  val 0.01932  best 0.01929  (3s)
+      mlp seed 97 ep 150  val 0.01903  best 0.01899  (4s)
+      mlp seed 97 ep 200  val 0.01890  best 0.01882  (5s)
+      mlp seed 97 ep 250  val 0.01875  best 0.01875  (7s)
+      mlp seed 97 ep 300  val 0.01879  best 0.01870  (8s)
+      mlp seed 97 ep 350  val 0.01877  best 0.01870  (9s)
+      mlp seed 97 ep 400  val 0.01875  best 0.01869  (11s)
+      mlp seed 97 ep 450  val 0.01876  best 0.01869  (12s)
+  mlp         seed    97  val 0.01869  test 0.01794  test R2 0.183  (12s)
+      mlp seed 101 ep  50  val 0.01994  best 0.01994  (1s)
+      mlp seed 101 ep 100  val 0.01910  best 0.01908  (3s)
+      mlp seed 101 ep 150  val 0.01888  best 0.01884  (4s)
+      mlp seed 101 ep 200  val 0.01885  best 0.01877  (5s)
+      mlp seed 101 ep 250  val 0.01880  best 0.01872  (7s)
+      mlp seed 101 ep 300  val 0.01880  best 0.01872  (8s)
+  mlp         seed   101  val 0.01872  test 0.01792  test R2 0.183  (9s)
+      mlp seed 211 ep  50  val 0.01988  best 0.01988  (1s)
+      mlp seed 211 ep 100  val 0.01912  best 0.01910  (3s)
+      mlp seed 211 ep 150  val 0.01890  best 0.01886  (4s)
+      mlp seed 211 ep 200  val 0.01888  best 0.01879  (5s)
+      mlp seed 211 ep 250  val 0.01882  best 0.01877  (7s)
+      mlp seed 211 ep 300  val 0.01882  best 0.01876  (8s)
+      mlp seed 211 ep 350  val 0.01889  best 0.01876  (9s)
+  mlp         seed   211  val 0.01876  test 0.01781  test R2 0.188  (9s)
+      mlp seed 307 ep  50  val 0.01997  best 0.01997  (1s)
+      mlp seed 307 ep 100  val 0.01931  best 0.01929  (3s)
+      mlp seed 307 ep 150  val 0.01908  best 0.01898  (4s)
+      mlp seed 307 ep 200  val 0.01892  best 0.01892  (5s)
+      mlp seed 307 ep 250  val 0.01895  best 0.01882  (6s)
+      mlp seed 307 ep 300  val 0.01886  best 0.01882  (8s)
+  mlp         seed   307  val 0.01882  test 0.01792  test R2 0.183  (8s)
+      mlp seed 401 ep  50  val 0.01988  best 0.01988  (1s)
+      mlp seed 401 ep 100  val 0.01928  best 0.01926  (3s)
+      mlp seed 401 ep 150  val 0.01903  best 0.01900  (4s)
+      mlp seed 401 ep 200  val 0.01898  best 0.01890  (6s)
+      mlp seed 401 ep 250  val 0.01900  best 0.01885  (7s)
+      mlp seed 401 ep 300  val 0.01892  best 0.01885  (8s)
+      mlp seed 401 ep 350  val 0.01895  best 0.01884  (10s)
+      mlp seed 401 ep 400  val 0.01895  best 0.01884  (11s)
+  mlp         seed   401  val 0.01884  test 0.01795  test R2 0.182  (11s)
+      lstm seed 42 ep  50  val 0.01884  best 0.01884  (2s)
+      lstm seed 42 ep 100  val 0.01765  best 0.01740  (4s)
+      lstm seed 42 ep 150  val 0.01794  best 0.01740  (6s)
+  lstm        seed    42  val 0.01740  test 0.01750  test R2 0.202  (7s)
+      lstm seed 1 ep  50  val 0.01897  best 0.01893  (2s)
+      lstm seed 1 ep 100  val 0.01805  best 0.01787  (4s)
+      lstm seed 1 ep 150  val 0.01809  best 0.01774  (5s)
+      lstm seed 1 ep 200  val 0.01834  best 0.01774  (7s)
+  lstm        seed     1  val 0.01774  test 0.01732  test R2 0.211  (7s)
+      lstm seed 7 ep  50  val 0.01866  best 0.01866  (2s)
+      lstm seed 7 ep 100  val 0.01778  best 0.01767  (4s)
+      lstm seed 7 ep 150  val 0.01834  best 0.01767  (6s)
+  lstm        seed     7  val 0.01767  test 0.01760  test R2 0.198  (7s)
+      lstm seed 123 ep  50  val 0.01873  best 0.01863  (2s)
+      lstm seed 123 ep 100  val 0.01759  best 0.01754  (4s)
+      lstm seed 123 ep 150  val 0.01822  best 0.01754  (5s)
+  lstm        seed   123  val 0.01754  test 0.01757  test R2 0.199  (7s)
+      lstm seed 2024 ep  50  val 0.01892  best 0.01884  (2s)
+      lstm seed 2024 ep 100  val 0.01778  best 0.01776  (4s)
+      lstm seed 2024 ep 150  val 0.01813  best 0.01776  (5s)
+  lstm        seed  2024  val 0.01776  test 0.01763  test R2 0.196  (6s)
+      lstm seed 3 ep  50  val 0.01836  best 0.01836  (2s)
+      lstm seed 3 ep 100  val 0.01798  best 0.01754  (4s)
+      lstm seed 3 ep 150  val 0.01809  best 0.01754  (5s)
+  lstm        seed     3  val 0.01754  test 0.01775  test R2 0.191  (7s)
+      lstm seed 11 ep  50  val 0.01867  best 0.01867  (2s)
+      lstm seed 11 ep 100  val 0.01748  best 0.01739  (4s)
+      lstm seed 11 ep 150  val 0.01780  best 0.01735  (6s)
+      lstm seed 11 ep 200  val 0.01859  best 0.01735  (7s)
+  lstm        seed    11  val 0.01735  test 0.01726  test R2 0.213  (8s)
+      lstm seed 17 ep  50  val 0.01919  best 0.01917  (2s)
+      lstm seed 17 ep 100  val 0.01804  best 0.01797  (4s)
+      lstm seed 17 ep 150  val 0.01789  best 0.01776  (6s)
+      lstm seed 17 ep 200  val 0.01827  best 0.01776  (7s)
+  lstm        seed    17  val 0.01776  test 0.01773  test R2 0.192  (9s)
+      lstm seed 23 ep  50  val 0.01854  best 0.01854  (2s)
+      lstm seed 23 ep 100  val 0.01797  best 0.01764  (4s)
+      lstm seed 23 ep 150  val 0.01815  best 0.01761  (5s)
+      lstm seed 23 ep 200  val 0.01869  best 0.01761  (7s)
+  lstm        seed    23  val 0.01761  test 0.01766  test R2 0.195  (8s)
+      lstm seed 31 ep  50  val 0.01825  best 0.01808  (2s)
+      lstm seed 31 ep 100  val 0.01778  best 0.01770  (4s)
+      lstm seed 31 ep 150  val 0.01844  best 0.01770  (5s)
+  lstm        seed    31  val 0.01770  test 0.01751  test R2 0.202  (6s)
+      lstm seed 47 ep  50  val 0.01848  best 0.01847  (2s)
+      lstm seed 47 ep 100  val 0.01789  best 0.01757  (4s)
+      lstm seed 47 ep 150  val 0.01801  best 0.01757  (5s)
+  lstm        seed    47  val 0.01757  test 0.01739  test R2 0.207  (6s)
+      lstm seed 59 ep  50  val 0.01889  best 0.01889  (2s)
+      lstm seed 59 ep 100  val 0.01797  best 0.01750  (4s)
+      lstm seed 59 ep 150  val 0.01818  best 0.01750  (5s)
+  lstm        seed    59  val 0.01750  test 0.01755  test R2 0.200  (7s)
+      lstm seed 67 ep  50  val 0.01823  best 0.01823  (2s)
+      lstm seed 67 ep 100  val 0.01790  best 0.01769  (4s)
+      lstm seed 67 ep 150  val 0.01849  best 0.01769  (5s)
+  lstm        seed    67  val 0.01769  test 0.01750  test R2 0.202  (6s)
+      lstm seed 71 ep  50  val 0.01882  best 0.01881  (2s)
+      lstm seed 71 ep 100  val 0.01799  best 0.01776  (4s)
+      lstm seed 71 ep 150  val 0.01827  best 0.01776  (5s)
+  lstm        seed    71  val 0.01776  test 0.01739  test R2 0.207  (7s)
+      lstm seed 89 ep  50  val 0.01863  best 0.01846  (2s)
+      lstm seed 89 ep 100  val 0.01812  best 0.01775  (4s)
+      lstm seed 89 ep 150  val 0.01836  best 0.01775  (6s)
+  lstm        seed    89  val 0.01775  test 0.01768  test R2 0.194  (7s)
+      lstm seed 97 ep  50  val 0.01863  best 0.01863  (2s)
+      lstm seed 97 ep 100  val 0.01775  best 0.01775  (4s)
+      lstm seed 97 ep 150  val 0.01845  best 0.01775  (5s)
+      lstm seed 97 ep 200  val 0.01857  best 0.01775  (7s)
+  lstm        seed    97  val 0.01775  test 0.01736  test R2 0.209  (7s)
+      lstm seed 101 ep  50  val 0.01834  best 0.01822  (2s)
+      lstm seed 101 ep 100  val 0.01778  best 0.01755  (4s)
+      lstm seed 101 ep 150  val 0.01849  best 0.01755  (5s)
+  lstm        seed   101  val 0.01755  test 0.01765  test R2 0.196  (7s)
+      lstm seed 211 ep  50  val 0.01809  best 0.01809  (2s)
+      lstm seed 211 ep 100  val 0.01789  best 0.01755  (4s)
+      lstm seed 211 ep 150  val 0.01805  best 0.01755  (5s)
+  lstm        seed   211  val 0.01755  test 0.01742  test R2 0.206  (6s)
+      lstm seed 307 ep  50  val 0.01836  best 0.01836  (2s)
+      lstm seed 307 ep 100  val 0.01782  best 0.01753  (4s)
+      lstm seed 307 ep 150  val 0.01798  best 0.01751  (5s)
+      lstm seed 307 ep 200  val 0.01833  best 0.01751  (7s)
+  lstm        seed   307  val 0.01751  test 0.01720  test R2 0.216  (7s)
+      lstm seed 401 ep  50  val 0.01883  best 0.01879  (2s)
+      lstm seed 401 ep 100  val 0.01781  best 0.01766  (4s)
+      lstm seed 401 ep 150  val 0.01832  best 0.01766  (5s)
+  lstm        seed   401  val 0.01766  test 0.01762  test R2 0.197  (6s)
+
+wrote arch_fb150only_seeds.json
+=== 18:15:39 exit 0
+=== 18:15:39 arch_cue_train.py --n-seeds 20 --delay-ms 100 --no-cue --archs lstm
+fb100only: 18 inputs (kinematics delayed 100 ms = 26 steps), 21 muscles, prep 20 + 89 steps · train 141 / val 34 / test 35 · cuda
+
+      lstm seed 42 ep  50  val 0.01745  best 0.01745  (3s)
+      lstm seed 42 ep 100  val 0.01667  best 0.01648  (5s)
+      lstm seed 42 ep 150  val 0.01742  best 0.01648  (7s)
+  lstm        seed    42  val 0.01648  test 0.01586  test R2 0.277  (8s)
+      lstm seed 1 ep  50  val 0.01824  best 0.01807  (2s)
+      lstm seed 1 ep 100  val 0.01698  best 0.01698  (4s)
+      lstm seed 1 ep 150  val 0.01735  best 0.01686  (5s)
+      lstm seed 1 ep 200  val 0.01778  best 0.01686  (7s)
+  lstm        seed     1  val 0.01686  test 0.01594  test R2 0.274  (8s)
+      lstm seed 7 ep  50  val 0.01819  best 0.01771  (2s)
+      lstm seed 7 ep 100  val 0.01650  best 0.01625  (4s)
+      lstm seed 7 ep 150  val 0.01751  best 0.01625  (5s)
+  lstm        seed     7  val 0.01625  test 0.01619  test R2 0.262  (7s)
+      lstm seed 123 ep  50  val 0.01759  best 0.01759  (2s)
+      lstm seed 123 ep 100  val 0.01669  best 0.01664  (4s)
+      lstm seed 123 ep 150  val 0.01680  best 0.01661  (5s)
+      lstm seed 123 ep 200  val 0.01723  best 0.01661  (7s)
+  lstm        seed   123  val 0.01661  test 0.01575  test R2 0.282  (7s)
+      lstm seed 2024 ep  50  val 0.01765  best 0.01751  (2s)
+      lstm seed 2024 ep 100  val 0.01672  best 0.01672  (4s)
+      lstm seed 2024 ep 150  val 0.01739  best 0.01672  (5s)
+      lstm seed 2024 ep 200  val 0.01816  best 0.01672  (8s)
+  lstm        seed  2024  val 0.01672  test 0.01586  test R2 0.277  (8s)
+      lstm seed 3 ep  50  val 0.01741  best 0.01735  (2s)
+      lstm seed 3 ep 100  val 0.01755  best 0.01664  (4s)
+      lstm seed 3 ep 150  val 0.01754  best 0.01664  (6s)
+  lstm        seed     3  val 0.01664  test 0.01588  test R2 0.276  (7s)
+      lstm seed 11 ep  50  val 0.01785  best 0.01785  (2s)
+      lstm seed 11 ep 100  val 0.01681  best 0.01632  (4s)
+      lstm seed 11 ep 150  val 0.01748  best 0.01632  (5s)
+  lstm        seed    11  val 0.01632  test 0.01557  test R2 0.291  (7s)
+      lstm seed 17 ep  50  val 0.01776  best 0.01776  (2s)
+      lstm seed 17 ep 100  val 0.01633  best 0.01625  (4s)
+      lstm seed 17 ep 150  val 0.01726  best 0.01625  (6s)
+  lstm        seed    17  val 0.01625  test 0.01565  test R2 0.287  (7s)
+      lstm seed 23 ep  50  val 0.01732  best 0.01732  (2s)
+      lstm seed 23 ep 100  val 0.01646  best 0.01629  (4s)
+      lstm seed 23 ep 150  val 0.01653  best 0.01613  (5s)
+      lstm seed 23 ep 200  val 0.01710  best 0.01613  (7s)
+  lstm        seed    23  val 0.01613  test 0.01657  test R2 0.245  (8s)
+      lstm seed 31 ep  50  val 0.01759  best 0.01759  (2s)
+      lstm seed 31 ep 100  val 0.01651  best 0.01623  (4s)
+      lstm seed 31 ep 150  val 0.01649  best 0.01610  (5s)
+      lstm seed 31 ep 200  val 0.01672  best 0.01610  (7s)
+  lstm        seed    31  val 0.01610  test 0.01559  test R2 0.289  (8s)
+      lstm seed 47 ep  50  val 0.01744  best 0.01744  (2s)
+      lstm seed 47 ep 100  val 0.01690  best 0.01662  (4s)
+      lstm seed 47 ep 150  val 0.01786  best 0.01662  (5s)
+  lstm        seed    47  val 0.01662  test 0.01575  test R2 0.282  (6s)
+      lstm seed 59 ep  50  val 0.01805  best 0.01792  (2s)
+      lstm seed 59 ep 100  val 0.01679  best 0.01673  (4s)
+      lstm seed 59 ep 150  val 0.01696  best 0.01651  (5s)
+      lstm seed 59 ep 200  val 0.01726  best 0.01651  (7s)
+  lstm        seed    59  val 0.01651  test 0.01577  test R2 0.281  (7s)
+      lstm seed 67 ep  50  val 0.01737  best 0.01717  (2s)
+      lstm seed 67 ep 100  val 0.01736  best 0.01650  (4s)
+      lstm seed 67 ep 150  val 0.01692  best 0.01650  (6s)
+  lstm        seed    67  val 0.01650  test 0.01596  test R2 0.273  (7s)
+      lstm seed 71 ep  50  val 0.01776  best 0.01776  (2s)
+      lstm seed 71 ep 100  val 0.01761  best 0.01706  (4s)
+      lstm seed 71 ep 150  val 0.01887  best 0.01706  (6s)
+  lstm        seed    71  val 0.01706  test 0.01599  test R2 0.271  (7s)
+      lstm seed 89 ep  50  val 0.01734  best 0.01734  (2s)
+      lstm seed 89 ep 100  val 0.01682  best 0.01632  (4s)
+      lstm seed 89 ep 150  val 0.01702  best 0.01632  (5s)
+  lstm        seed    89  val 0.01632  test 0.01598  test R2 0.272  (7s)
+      lstm seed 97 ep  50  val 0.01793  best 0.01793  (2s)
+      lstm seed 97 ep 100  val 0.01697  best 0.01683  (4s)
+      lstm seed 97 ep 150  val 0.01803  best 0.01683  (5s)
+  lstm        seed    97  val 0.01683  test 0.01585  test R2 0.277  (6s)
+      lstm seed 101 ep  50  val 0.01784  best 0.01759  (2s)
+      lstm seed 101 ep 100  val 0.01699  best 0.01680  (4s)
+      lstm seed 101 ep 150  val 0.01830  best 0.01680  (6s)
+  lstm        seed   101  val 0.01680  test 0.01650  test R2 0.248  (7s)
+      lstm seed 211 ep  50  val 0.01752  best 0.01749  (2s)
+      lstm seed 211 ep 100  val 0.01705  best 0.01672  (4s)
+      lstm seed 211 ep 150  val 0.01765  best 0.01672  (6s)
+  lstm        seed   211  val 0.01672  test 0.01608  test R2 0.267  (7s)
+      lstm seed 307 ep  50  val 0.01723  best 0.01706  (2s)
+      lstm seed 307 ep 100  val 0.01684  best 0.01642  (4s)
+      lstm seed 307 ep 150  val 0.01708  best 0.01642  (6s)
+  lstm        seed   307  val 0.01642  test 0.01573  test R2 0.283  (6s)
+      lstm seed 401 ep  50  val 0.01779  best 0.01766  (2s)
+      lstm seed 401 ep 100  val 0.01674  best 0.01663  (4s)
+      lstm seed 401 ep 150  val 0.01737  best 0.01660  (6s)
+      lstm seed 401 ep 200  val 0.01754  best 0.01660  (8s)
+  lstm        seed   401  val 0.01660  test 0.01620  test R2 0.262  (9s)
+
+wrote arch_fb100only_seeds.json
+=== 18:18:11 exit 0
+moved feedback_sweep.json -> legacy_all409/
+moved tangling_seed_report.json -> legacy_all409/
+moved metrics_vs_untrained.json -> legacy_all409/
+moved tangling_compare.json -> legacy_all409/
+=== 18:18:11 feedback_sweep.py --conds kin,cue,fb25only,fb50only,fb100only,fb150only
+M1 averages (fixed) and shuffles ...
+resuming: 0 rows already saved
+   kinematics                   eigscore=0.3 antisym=0.266 r2_skew=0.145 tangling=4.09e+04 r2_in=1 pr=3.77  shape real 0.774 shuf 0.577
+   kin|trained|rnn              eigscore=0.368 antisym=0.289 r2_skew=0.266 tangling=4.76e+04 r2_in=0.823 pr=3.82  shape real 0.789 shuf 0.553  fit 0.741
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   kin|trained|gru_linear       eigscore=0.293 antisym=0.229 r2_skew=0.183 tangling=1.51e+05 r2_in=0.785 pr=4.36  shape real 0.842 shuf 0.597  fit 0.727
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   kin|trained|pure_rnn         eigscore=0.252 antisym=0.189 r2_skew=0.0858 tangling=3.89e+05 r2_in=0.703 pr=4.72  shape real 0.449 shuf 0.326  fit 0.729
+   kin|trained|mlp              eigscore=0.553 antisym=0.563 r2_skew=0.295 tangling=1.36e+04 r2_in=0.827 pr=4.85  shape real 0.725 shuf 0.549  fit 0.685
+   kin|trained|lstm             eigscore=0.456 antisym=0.456 r2_skew=0.286 tangling=4.54e+04 r2_in=0.784 pr=4.23  shape real 0.751 shuf 0.569
+   kin|untrained|rnn            eigscore=0.653 antisym=0.6 r2_skew=0.422 tangling=9.95e+03 r2_in=0.877 pr=3.18  shape real 0.777 shuf 0.591
+   kin|untrained|pure_rnn       eigscore=0.402 antisym=0.37 r2_skew=0.287 tangling=3e+04 r2_in=0.912 pr=3.91  shape real 0.805 shuf 0.609
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   kin|untrained|mlp            eigscore=0.422 antisym=0.399 r2_skew=0.206 tangling=2.58e+04 r2_in=0.94 pr=3.65  shape real 0.797 shuf 0.592
+   kin|untrained|lstm           eigscore=0.486 antisym=0.473 r2_skew=0.404 tangling=1.17e+04 r2_in=0.87 pr=3.43  shape real 0.804 shuf 0.600
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   cue|trained|rnn              eigscore=0.445 antisym=0.418 r2_skew=0.34 tangling=4.33e+03 r2_in=0.85 pr=2.41  shape real 0.646 shuf 0.480  fit 0.358
+   cue|trained|gru_linear       eigscore=0.522 antisym=0.532 r2_skew=0.422 tangling=2.49e+03 r2_in=0.863 pr=2.43  shape real 0.708 shuf 0.558  fit 0.345
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   cue|trained|pure_rnn         eigscore=0.543 antisym=0.533 r2_skew=0.38 tangling=3.39e+04 r2_in=0.67 pr=3.06  shape real 0.426 shuf 0.287  fit 0.233
+   cue|trained|lstm             eigscore=0.725 antisym=0.693 r2_skew=0.532 tangling=2.18e+03 r2_in=0.835 pr=2.69  shape real 0.755 shuf 0.584  fit 0.311
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   cue|untrained|rnn            eigscore=0.342 antisym=0.497 r2_skew=0.342 tangling=2.09e+04 r2_in=0.611 pr=1.54  shape real 0.162 shuf 0.155
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   cue|untrained|pure_rnn       eigscore=0.181 antisym=0.201 r2_skew=0.361 tangling=4.07e+04 r2_in=0.46 pr=2.23  shape real 0.054 shuf 0.065
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   cue|untrained|lstm           eigscore=0.389 antisym=0.497 r2_skew=0.357 tangling=2.02e+04 r2_in=0.607 pr=1.56  shape real 0.149 shuf 0.145
+   fb25only|trained|rnn         eigscore=0.661 antisym=0.692 r2_skew=0.348 tangling=1.4e+04 r2_in=0.779 pr=3.58  shape real 0.788 shuf 0.587  fit 0.520
+   fb25only|trained|gru_linear  eigscore=0.691 antisym=0.724 r2_skew=0.373 tangling=1.36e+04 r2_in=0.781 pr=3.49  shape real 0.722 shuf 0.584  fit 0.519
+   fb25only|trained|pure_rnn    eigscore=0.638 antisym=0.679 r2_skew=0.305 tangling=2.37e+04 r2_in=0.716 pr=4.83  shape real 0.804 shuf 0.646  fit 0.497
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb25only|trained|mlp         eigscore=0.587 antisym=0.585 r2_skew=0.226 tangling=7.07e+04 r2_in=0.725 pr=4.29  shape real 0.620 shuf 0.478  fit 0.504
+   fb25only|trained|lstm        eigscore=0.693 antisym=0.676 r2_skew=0.35 tangling=1.23e+04 r2_in=0.762 pr=3.47  shape real 0.725 shuf 0.523  fit 0.484
+   fb25only|untrained|rnn       eigscore=0.735 antisym=0.663 r2_skew=0.394 tangling=1.17e+04 r2_in=0.715 pr=3.2  shape real 0.680 shuf 0.515
+   fb25only|untrained|pure_rnn  eigscore=0.446 antisym=0.395 r2_skew=0.252 tangling=3.06e+04 r2_in=0.696 pr=3.87  shape real 0.678 shuf 0.563
+   fb25only|untrained|mlp       eigscore=0.441 antisym=0.399 r2_skew=0.168 tangling=6.58e+04 r2_in=0.708 pr=3.66  shape real 0.685 shuf 0.534
+   fb25only|untrained|lstm      eigscore=0.741 antisym=0.672 r2_skew=0.397 tangling=1.23e+04 r2_in=0.706 pr=3.31  shape real 0.688 shuf 0.525
+   fb50only|trained|rnn         eigscore=0.726 antisym=0.732 r2_skew=0.411 tangling=1.13e+04 r2_in=0.755 pr=3.57  shape real 0.834 shuf 0.658  fit 0.406
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb50only|trained|gru_linear  eigscore=0.727 antisym=0.751 r2_skew=0.439 tangling=1.06e+04 r2_in=0.755 pr=3.57  shape real 0.749 shuf 0.608  fit 0.405
+   fb50only|trained|pure_rnn    eigscore=0.672 antisym=0.718 r2_skew=0.338 tangling=1.91e+04 r2_in=0.689 pr=4.57  shape real 0.772 shuf 0.629  fit 0.391
+   fb50only|trained|mlp         eigscore=0.673 antisym=0.721 r2_skew=0.292 tangling=2.25e+04 r2_in=0.684 pr=4.32  shape real 0.723 shuf 0.569  fit 0.390
+   fb50only|trained|lstm        eigscore=0.734 antisym=0.7 r2_skew=0.413 tangling=6.85e+03 r2_in=0.777 pr=3.01  shape real 0.757 shuf 0.571  fit 0.379
+   fb50only|untrained|rnn       eigscore=0.744 antisym=0.672 r2_skew=0.407 tangling=1.22e+04 r2_in=0.643 pr=3.26  shape real 0.552 shuf 0.458
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb50only|untrained|pure_rnn  eigscore=0.502 antisym=0.469 r2_skew=0.286 tangling=2.45e+04 r2_in=0.614 pr=3.86  shape real 0.573 shuf 0.499
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb50only|untrained|mlp       eigscore=0.456 antisym=0.415 r2_skew=0.211 tangling=2.89e+04 r2_in=0.621 pr=3.71  shape real 0.563 shuf 0.482
+   fb50only|untrained|lstm      eigscore=0.752 antisym=0.68 r2_skew=0.407 tangling=1.27e+04 r2_in=0.638 pr=3.37  shape real 0.577 shuf 0.474
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb100only|trained|rnn        eigscore=0.638 antisym=0.654 r2_skew=0.411 tangling=1.27e+04 r2_in=0.724 pr=3.68  shape real 0.787 shuf 0.595  fit 0.278
+   fb100only|trained|gru_linear eigscore=0.673 antisym=0.695 r2_skew=0.46 tangling=8.84e+03 r2_in=0.724 pr=3.71  shape real 0.765 shuf 0.643  fit 0.281
+   fb100only|trained|pure_rnn   eigscore=0.589 antisym=0.609 r2_skew=0.293 tangling=2.68e+04 r2_in=0.619 pr=4.54  shape real 0.803 shuf 0.561  fit 0.269
+   fb100only|trained|mlp        eigscore=0.658 antisym=0.676 r2_skew=0.27 tangling=5.15e+04 r2_in=0.595 pr=4.35  shape real 0.815 shuf 0.667  fit 0.260
+   fb100only|trained|lstm       eigscore=0.714 antisym=0.667 r2_skew=0.402 tangling=6.51e+03 r2_in=0.766 pr=2.98  shape real 0.728 shuf 0.499  fit 0.277
+   fb100only|untrained|rnn      eigscore=0.752 antisym=0.669 r2_skew=0.411 tangling=1.29e+04 r2_in=0.544 pr=3.29  shape real 0.536 shuf 0.432
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb100only|untrained|pure_rnn eigscore=0.484 antisym=0.431 r2_skew=0.257 tangling=3.74e+04 r2_in=0.503 pr=3.86  shape real 0.497 shuf 0.417
+   fb100only|untrained|mlp      eigscore=0.471 antisym=0.422 r2_skew=0.209 tangling=6.52e+04 r2_in=0.509 pr=3.78  shape real 0.509 shuf 0.370
+   fb100only|untrained|lstm     eigscore=0.765 antisym=0.685 r2_skew=0.419 tangling=1.32e+04 r2_in=0.538 pr=3.37  shape real 0.556 shuf 0.446
+   fb150only|trained|rnn        eigscore=0.666 antisym=0.651 r2_skew=0.378 tangling=1.23e+04 r2_in=0.726 pr=3.28  shape real 0.597 shuf 0.460  fit 0.199
+   fb150only|trained|gru_linear eigscore=0.652 antisym=0.597 r2_skew=0.332 tangling=9.92e+03 r2_in=0.737 pr=2.9  shape real 0.535 shuf 0.376  fit 0.196
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb150only|trained|pure_rnn   eigscore=0.549 antisym=0.551 r2_skew=0.302 tangling=2.36e+04 r2_in=0.632 pr=3.63  shape real 0.696 shuf 0.504  fit 0.178
+   fb150only|trained|mlp        eigscore=0.643 antisym=0.618 r2_skew=0.299 tangling=2.93e+04 r2_in=0.578 pr=3.67  shape real 0.701 shuf 0.481  fit 0.183
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb150only|trained|lstm       eigscore=0.719 antisym=0.635 r2_skew=0.365 tangling=7.61e+03 r2_in=0.79 pr=2.62  shape real 0.667 shuf 0.420  fit 0.201
+   fb150only|untrained|rnn      eigscore=0.746 antisym=0.635 r2_skew=0.433 tangling=1.26e+04 r2_in=0.554 pr=3.23  shape real 0.532 shuf 0.413
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb150only|untrained|pure_rnn eigscore=0.51 antisym=0.467 r2_skew=0.315 tangling=2.7e+04 r2_in=0.487 pr=3.99  shape real 0.522 shuf 0.475
+   fb150only|untrained|mlp      eigscore=0.477 antisym=0.424 r2_skew=0.248 tangling=3.3e+04 r2_in=0.494 pr=3.8  shape real 0.546 shuf 0.475
+   fb150only|untrained|lstm     eigscore=0.752 antisym=0.649 r2_skew=0.44 tangling=1.34e+04 r2_in=0.551 pr=3.28  shape real 0.571 shuf 0.463
+wrote feedback_sweep.json
+Saved feedback_sweep.png/.svg
+=== 20:15:00 exit 0
+=== 20:15:00 tangling_seed_report.py
+   M1 M49 done
+   M1 M56 done
+   M1 M58 done
+   M1 M59 done
+   M1 M97 done
+   M1 M271 done
+   kin cached
+   fb25only cached
+   fb50only cached
+   fb100only cached
+   fb150only cached
+   cue cached
+   kin trained done
+   kin untrained done
+   fb25only trained done
+   fb25only untrained done
+   fb50only trained done
+   fb50only untrained done
+   fb100only trained done
+   fb100only untrained done
+   fb150only trained done
+   fb150only untrained done
+   cue trained done
+   cue untrained done
+   variant (3, 0.05, 'median') done
+   variant (3, 0.05, 'p90') done
+   variant (3, 0.1, 'median') done
+   variant (3, 0.1, 'p90') done
+   variant (3, 0.2, 'median') done
+   variant (3, 0.2, 'p90') done
+   variant (6, 0.05, 'median') done
+   variant (6, 0.05, 'p90') done
+   variant (6, 0.1, 'median') done
+   variant (6, 0.1, 'p90') done
+   variant (6, 0.2, 'median') done
+   variant (6, 0.2, 'p90') done
+   variant (10, 0.05, 'median') done
+   variant (10, 0.05, 'p90') done
+   variant (10, 0.1, 'median') done
+   variant (10, 0.1, 'p90') done
+   variant (10, 0.2, 'median') done
+   variant (10, 0.2, 'p90') done
+
+M1 tangling per mouse: M49 0.050  M56 0.064  M58 0.068  M59 0.070  M97 0.096  M271 0.045
+
+network                             level   xM1 <M1 6/6  mean r       p   +ve  p shuf   LOO min..max  vs untr r p    lvl p
+kin|trained|gru_linear              0.450   6.8    0/20   +0.82  0.0000  20/20   0.010   +0.72..+0.88
+kin|trained|mlp                     0.251   3.8    0/20   +0.57  0.0000  20/20   0.050   +0.42..+0.75       0.2733  6.8e-08
+kin|trained|pure_rnn                0.681  10.3    0/20   +0.53  0.0000  19/20   0.010   +0.20..+0.73       0.9031  8.3e-05
+kin|trained|rnn                     0.299   4.5    0/20   +0.73  0.0000  20/20   0.010   +0.58..+0.78       0.0000  3.5e-06
+kin|untrained|mlp                   0.432   6.5    0/20   +0.53  0.0000  20/20   0.020   +0.18..+0.86
+kin|untrained|pure_rnn              0.563   8.5    0/20   +0.55  0.0000  19/20   0.040   +0.42..+0.65
+kin|untrained|rnn                   0.389   5.9    0/20   +0.34  0.0000  18/20   0.356   -0.04..+0.53
+fb25only|trained|gru_linear         0.178   2.7    0/20   +0.63  0.0000  20/20   0.010   +0.43..+0.77
+fb25only|trained|lstm               0.202   3.1    0/20   +0.72  0.0000  20/20   0.010   +0.51..+0.80       0.1478  9.2e-08
+fb25only|trained|mlp                0.306   4.6    0/20   +0.78  0.0000  20/20   0.010   +0.64..+0.85       0.0000  6.8e-08
+fb25only|trained|pure_rnn           0.241   3.6    0/20   +0.62  0.0000  20/20   0.020   +0.48..+0.72       0.1075  6.8e-08
+fb25only|trained|rnn                0.193   2.9    0/20   +0.69  0.0000  20/20   0.010   +0.50..+0.78       0.0720  6.8e-08
+fb25only|untrained|lstm             0.310   4.7    0/20   +0.65  0.0000  20/20   0.030   +0.29..+0.80
+fb25only|untrained|mlp              0.694  10.5    0/20   +0.34  0.0000  19/20   0.178   +0.01..+0.62
+fb25only|untrained|pure_rnn         0.603   9.1    0/20   +0.50  0.0000  19/20   0.079   +0.29..+0.75
+fb25only|untrained|rnn              0.312   4.7    0/20   +0.59  0.0000  20/20   0.069   +0.17..+0.80
+fb50only|trained|gru_linear         0.137   2.1    0/20   +0.43  0.0002  16/20   0.050   +0.20..+0.57
+fb50only|trained|lstm               0.133   2.0    0/20   +0.62  0.0000  20/20   0.030   +0.51..+0.75       0.0360  6.8e-08
+fb50only|trained|mlp                0.277   4.2    0/20   +0.36  0.0000  20/20   0.099   +0.19..+0.67       0.0000  6.8e-08
+fb50only|trained|pure_rnn           0.188   2.8    0/20   +0.58  0.0000  18/20   0.030   +0.46..+0.67       0.5979  6.8e-08
+fb50only|trained|rnn                0.132   2.0    0/20   +0.48  0.0000  19/20   0.030   +0.32..+0.66       0.5250  6.8e-08
+fb50only|untrained|lstm             0.314   4.7    0/20   +0.49  0.0000  20/20   0.149   -0.02..+0.70
+fb50only|untrained|mlp              0.437   6.6    0/20   +0.69  0.0000  20/20   0.030   +0.24..+0.81
+fb50only|untrained|pure_rnn         0.444   6.7    0/20   +0.65  0.0000  20/20   0.020   +0.38..+0.75
+fb50only|untrained|rnn              0.317   4.8    0/20   +0.48  0.0000  19/20   0.178   -0.12..+0.68
+fb100only|trained|gru_linear        0.125   1.9    0/20   -0.13  0.1536   7/20   0.960   -0.42..-0.04
+fb100only|trained|lstm              0.101   1.5    0/20   -0.24  0.0258   6/20   0.941   -0.34..-0.05       0.0077  6.8e-08
+fb100only|trained|mlp               0.313   4.7    0/20   +0.75  0.0000  20/20   0.030   +0.65..+0.88       0.0000  6.8e-08
+fb100only|trained|pure_rnn          0.244   3.7    0/20   -0.12  0.1259   5/20   0.634   -0.32..+0.08       0.0001  6.8e-08
+fb100only|trained|rnn               0.139   2.1    0/20   -0.01  0.9268  10/20   0.614   -0.22..+0.12       0.2184  6.8e-08
+fb100only|untrained|lstm            0.405   6.1    0/20   +0.05  0.4249  10/20   0.723   -0.56..+0.35
+fb100only|untrained|mlp             0.805  12.2    0/20   +0.15  0.0893  13/20   0.861   -0.36..+0.57
+fb100only|untrained|pure_rnn        0.769  11.6    0/20   +0.42  0.0000  17/20   0.119   +0.12..+0.58
+fb100only|untrained|rnn             0.410   6.2    0/20   -0.14  0.0606   3/20   0.901   -0.65..+0.09
+fb150only|trained|gru_linear        0.244   3.7    0/20   -0.11  0.0010   3/20   0.792   -0.48..+0.07
+fb150only|trained|lstm              0.238   3.6    0/20   -0.15  0.0000   1/20   0.802   -0.71..+0.01       0.1895  6.8e-08
+fb150only|trained|mlp               0.902  13.7    0/20   -0.09  0.2916   7/20   0.881   -0.40..+0.26       0.0084  9.2e-08
+fb150only|trained|pure_rnn          0.771  11.7    0/20   -0.34  0.0004   4/20   0.941   -0.67..-0.22       0.0000  2.8e-03
+fb150only|trained|rnn               0.177   2.7    0/20   +0.05  0.4741  12/20   0.228   -0.27..+0.32       0.2853  6.8e-08
+fb150only|untrained|lstm            0.933  14.1    0/20   -0.10  0.1853   8/20   0.634   -0.24..+0.21
+fb150only|untrained|mlp             1.328  20.1    0/20   -0.38  0.0000   2/20   0.941   -0.54..-0.08
+fb150only|untrained|pure_rnn        0.911  13.8    0/20   +0.18  0.0089  16/20   0.020   -0.04..+0.33
+fb150only|untrained|rnn             0.857  13.0    0/20   -0.06  0.4700   8/20   0.594   -0.13..+0.25
+cue|trained|gru_linear              0.051   0.8    1/20   +0.29  0.0004  17/20   0.079   +0.01..+0.45
+cue|trained|pure_rnn                1.474  22.3    0/20   +0.07  0.5254  11/20   0.663   -0.10..+0.28       0.9892  8.6e-02
+cue|trained|rnn                     0.052   0.8    1/20   +0.22  0.0062  17/20   0.040   -0.26..+0.41       0.0007  6.8e-08
+cue|untrained|pure_rnn              1.306  19.8    0/20   +0.05  0.5682  14/20   0.495   -0.03..+0.12
+cue|untrained|rnn                   2.298  34.8    0/20   -0.10  0.0590   7/20   0.554   -0.41..+0.01
+
+Across 18 variants: variants with mean r > 0 at p < .05
+  kin|trained|gru_linear             12/18   mean r -0.37..+0.82
+  kin|trained|mlp                    11/18   mean r -0.01..+0.68
+  kin|trained|pure_rnn               18/18   mean r +0.12..+0.54
+  kin|trained|rnn                    12/18   mean r -0.37..+0.74
+  kin|untrained|mlp                  16/18   mean r +0.10..+0.62
+  kin|untrained|pure_rnn             14/18   mean r -0.00..+0.76
+  kin|untrained|rnn                  13/18   mean r -0.04..+0.66
+  fb25only|trained|gru_linear        16/18   mean r +0.05..+0.63
+  fb25only|trained|lstm              16/18   mean r +0.12..+0.84
+  fb25only|trained|mlp               18/18   mean r +0.18..+0.86
+  fb25only|trained|pure_rnn          16/18   mean r +0.09..+0.62
+  fb25only|trained|rnn               18/18   mean r +0.21..+0.69
+  fb25only|untrained|lstm            11/18   mean r -0.26..+0.70
+  fb25only|untrained|mlp             17/18   mean r -0.02..+0.74
+  fb25only|untrained|pure_rnn        15/18   mean r +0.01..+0.61
+  fb25only|untrained|rnn             11/18   mean r -0.25..+0.63
+  fb50only|trained|gru_linear         9/18   mean r -0.35..+0.61
+  fb50only|trained|lstm              14/18   mean r -0.19..+0.81
+  fb50only|trained|mlp               13/18   mean r -0.07..+0.68
+  fb50only|trained|pure_rnn          16/18   mean r +0.07..+0.73
+  fb50only|trained|rnn               12/18   mean r -0.37..+0.65
+  fb50only|untrained|lstm            18/18   mean r +0.24..+0.60
+  fb50only|untrained|mlp             18/18   mean r +0.42..+0.69
+  fb50only|untrained|pure_rnn        17/18   mean r +0.10..+0.73
+  fb50only|untrained|rnn             18/18   mean r +0.23..+0.61
+  fb100only|trained|gru_linear        2/18   mean r -0.29..+0.14
+  fb100only|trained|lstm              6/18   mean r -0.62..+0.45
+  fb100only|trained|mlp              16/18   mean r -0.02..+0.85
+  fb100only|trained|pure_rnn          1/18   mean r -0.26..+0.29
+  fb100only|trained|rnn               0/18   mean r -0.14..+0.08
+  fb100only|untrained|lstm            9/18   mean r -0.15..+0.52
+  fb100only|untrained|mlp            11/18   mean r +0.01..+0.55
+  fb100only|untrained|pure_rnn       17/18   mean r +0.11..+0.56
+  fb100only|untrained|rnn             9/18   mean r -0.30..+0.52
+  fb150only|trained|gru_linear        3/18   mean r -0.29..+0.12
+  fb150only|trained|lstm              8/18   mean r -0.48..+0.29
+  fb150only|trained|mlp              12/18   mean r -0.09..+0.53
+  fb150only|trained|pure_rnn          6/18   mean r -0.54..+0.23
+  fb150only|trained|rnn               5/18   mean r -0.04..+0.23
+  fb150only|untrained|lstm            6/18   mean r -0.37..+0.27
+  fb150only|untrained|mlp             5/18   mean r -0.63..+0.39
+  fb150only|untrained|pure_rnn        7/18   mean r -0.23..+0.31
+  fb150only|untrained|rnn             6/18   mean r -0.38..+0.27
+  cue|trained|gru_linear             12/18   mean r -0.24..+0.39
+  cue|trained|pure_rnn                0/18   mean r -0.32..+0.19
+  cue|trained|rnn                     9/18   mean r -0.30..+0.36
+  cue|untrained|pure_rnn              0/18   mean r -0.12..+0.17
+  cue|untrained|rnn                   0/18   mean r -0.37..+0.07
+
+wrote tangling_seed_report.json
+=== 21:12:01 exit 0
+=== 21:12:01 metrics_vs_untrained.py
+   M1 done
+   0/960 networks
+   50/960 networks
+   100/960 networks
+   150/960 networks
+   200/960 networks
+   250/960 networks
+   300/960 networks
+   350/960 networks
+   400/960 networks
+   450/960 networks
+   500/960 networks
+   550/960 networks
+   600/960 networks
+   650/960 networks
+   700/960 networks
+   750/960 networks
+   800/960 networks
+   850/960 networks
+   900/960 networks
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   950/960 networks
+
+162 tests, Wilcoxon signed-rank paired by seed (n=20), Holm-corrected
+
+Tangling (Russo)   M1 0.0661   kinematics 0.709   muscles 0.676
+  kin-driven (0 ms) GRU+MLP      untrained    0.389        -> trained    0.299  x 0.80  p_holm 1.4e-03 **   beyond input
+  kin-driven (0 ms) GRU+lin      untrained    0.389        -> trained     0.45  x 1.12  p_holm 1.4e-01 n.s. no change
+  kin-driven (0 ms) vanilla RNN  untrained    0.563        -> trained    0.681  x 1.20  p_holm 2.8e-03 **   toward input
+  kin-driven (0 ms) MLP          untrained    0.432        -> trained    0.251  x 0.60  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       GRU+MLP      untrained    0.312        -> trained    0.193  x 0.64  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       GRU+lin      untrained    0.312        -> trained    0.178  x 0.57  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       vanilla RNN  untrained    0.603 (=kin) -> trained    0.241  x 0.38  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       MLP          untrained    0.694 (=kin) -> trained    0.306  x 0.43  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       LSTM         untrained     0.31        -> trained    0.202  x 0.67  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       GRU+MLP      untrained    0.317        -> trained    0.132  x 0.44  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       GRU+lin      untrained    0.317        -> trained    0.137  x 0.43  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       vanilla RNN  untrained    0.444        -> trained    0.188  x 0.43  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       MLP          untrained    0.437        -> trained    0.277  x 0.62  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       LSTM         untrained    0.314        -> trained    0.133  x 0.42  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      GRU+MLP      untrained     0.41        -> trained    0.139  x 0.34  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      GRU+lin      untrained     0.41        -> trained    0.125  x 0.29  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      vanilla RNN  untrained    0.769 (=kin) -> trained    0.244  x 0.32  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      MLP          untrained    0.805 (=kin) -> trained    0.313  x 0.42  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      LSTM         untrained    0.405        -> trained    0.101  x 0.26  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      GRU+MLP      untrained    0.857 (=kin) -> trained    0.177  x 0.20  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      GRU+lin      untrained    0.857 (=kin) -> trained    0.244  x 0.28  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      vanilla RNN  untrained    0.911        -> trained    0.771  x 0.86  p_holm 2.1e-01 n.s. no change
+  delay 150 ms      MLP          untrained     1.33        -> trained    0.902  x 0.66  p_holm 3.1e-04 ***  toward input
+  delay 150 ms      LSTM         untrained    0.933        -> trained    0.238  x 0.27  p_holm 3.1e-04 ***  beyond input
+  cue only          GRU+MLP      untrained      2.3        -> trained   0.0517  x 0.02  p_holm 3.1e-04 ***  beyond input
+  cue only          GRU+lin      untrained      2.3        -> trained   0.0507  x 0.02  p_holm 3.1e-04 ***  beyond input
+  cue only          vanilla RNN  untrained     1.31        -> trained     1.47  x 1.19  p_holm 1.0e+00 n.s. no change
+
+Net turns   M1 0.718   kinematics 0.821   muscles 0.51
+  kin-driven (0 ms) GRU+MLP      untrained    0.781 (=kin) -> trained    0.772  x 0.99  p_holm 1.0e+00 n.s. no change
+  kin-driven (0 ms) GRU+lin      untrained    0.781 (=kin) -> trained    0.778  x 0.98  p_holm 1.0e+00 n.s. no change
+  kin-driven (0 ms) vanilla RNN  untrained    0.793 (=kin) -> trained    0.791  x 0.99  p_holm 1.0e+00 n.s. no change
+  kin-driven (0 ms) MLP          untrained    0.782 (=kin) -> trained    0.696  x 0.89  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       GRU+MLP      untrained    0.961 (=kin) -> trained    0.801  x 0.82  p_holm 3.1e-04 ***  toward input
+  delay 25 ms       GRU+lin      untrained    0.961 (=kin) -> trained    0.801  x 0.83  p_holm 3.1e-04 ***  toward input
+  delay 25 ms       vanilla RNN  untrained    0.984 (=kin) -> trained    0.828  x 0.87  p_holm 3.1e-04 ***  toward input
+  delay 25 ms       MLP          untrained    0.952 (=kin) -> trained    0.766  x 0.80  p_holm 3.1e-04 ***  toward input
+  delay 25 ms       LSTM         untrained    0.974 (=kin) -> trained    0.771  x 0.78  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       GRU+MLP      untrained     0.98 (=kin) -> trained    0.776  x 0.80  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       GRU+lin      untrained     0.98 (=kin) -> trained    0.806  x 0.83  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       vanilla RNN  untrained    0.987 (=kin) -> trained    0.834  x 0.85  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       MLP          untrained    0.971 (=kin) -> trained    0.744  x 0.76  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       LSTM         untrained    0.985 (=kin) -> trained     0.79  x 0.80  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      GRU+MLP      untrained    0.947 (=kin) -> trained     0.79  x 0.84  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      GRU+lin      untrained    0.947 (=kin) -> trained    0.831  x 0.88  p_holm 2.2e-03 **   toward input
+  delay 100 ms      vanilla RNN  untrained    0.959 (=kin) -> trained    0.712  x 0.75  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      MLP          untrained    0.948 (=kin) -> trained    0.755  x 0.79  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      LSTM         untrained    0.944 (=kin) -> trained     0.78  x 0.84  p_holm 3.1e-04 ***  toward input
+  delay 150 ms      GRU+MLP      untrained    0.864 (=kin) -> trained     0.64  x 0.74  p_holm 7.6e-04 ***  beyond input
+  delay 150 ms      GRU+lin      untrained    0.864 (=kin) -> trained    0.737  x 0.85  p_holm 4.5e-03 **   beyond input
+  delay 150 ms      vanilla RNN  untrained    0.887 (=kin) -> trained    0.697  x 0.79  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      MLP          untrained    0.866 (=kin) -> trained    0.748  x 0.86  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      LSTM         untrained    0.851 (=kin) -> trained     0.67  x 0.78  p_holm 3.1e-04 ***  beyond input
+  cue only          GRU+MLP      untrained    0.644        -> trained    0.682  x 1.06  p_holm 3.1e-04 ***  toward input
+  cue only          GRU+lin      untrained    0.644        -> trained     0.68  x 1.05  p_holm 2.2e-03 **   toward input
+  cue only          vanilla RNN  untrained    0.632        -> trained    0.779  x 1.22  p_holm 3.1e-04 ***  toward input
+
+R²_skew   M1 0.709   kinematics 0.133   muscles 0.107
+  kin-driven (0 ms) GRU+MLP      untrained    0.477        -> trained    0.352  x 0.75  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) GRU+lin      untrained    0.477        -> trained    0.235  x 0.49  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) vanilla RNN  untrained    0.358        -> trained    0.111  x 0.32  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) MLP          untrained     0.32        -> trained    0.391  x 1.21  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       GRU+MLP      untrained    0.428        -> trained    0.389  x 0.90  p_holm 2.0e-01 n.s. no change
+  delay 25 ms       GRU+lin      untrained    0.428        -> trained    0.455  x 1.06  p_holm 3.1e-01 n.s. no change
+  delay 25 ms       vanilla RNN  untrained    0.293        -> trained    0.399  x 1.42  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       MLP          untrained    0.198        -> trained    0.209  x 1.04  p_holm 7.0e-01 n.s. no change
+  delay 25 ms       LSTM         untrained    0.438        -> trained    0.407  x 0.93  p_holm 4.1e-01 n.s. no change
+  delay 50 ms       GRU+MLP      untrained    0.438        -> trained     0.54  x 1.23  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       GRU+lin      untrained    0.438        -> trained    0.555  x 1.23  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       vanilla RNN  untrained    0.371        -> trained    0.467  x 1.25  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       MLP          untrained    0.283        -> trained    0.366  x 1.27  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       LSTM         untrained    0.445        -> trained    0.544  x 1.21  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      GRU+MLP      untrained    0.447        -> trained    0.468  x 1.10  p_holm 3.0e-01 n.s. no change
+  delay 100 ms      GRU+lin      untrained    0.447        -> trained    0.546  x 1.22  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      vanilla RNN  untrained    0.295        -> trained     0.36  x 1.19  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      MLP          untrained    0.234        -> trained    0.378  x 1.58  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      LSTM         untrained    0.449        -> trained    0.444  x 1.02  p_holm 1.0e+00 n.s. no change
+  delay 150 ms      GRU+MLP      untrained    0.442        -> trained    0.348  x 0.82  p_holm 3.0e-01 n.s. no change
+  delay 150 ms      GRU+lin      untrained    0.442        -> trained    0.336  x 0.74  p_holm 3.1e-04 ***  toward input
+  delay 150 ms      vanilla RNN  untrained    0.363        -> trained    0.318  x 0.87  p_holm 1.1e-01 n.s. no change
+  delay 150 ms      MLP          untrained    0.298        -> trained    0.356  x 1.21  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      LSTM         untrained    0.448        -> trained    0.392  x 0.85  p_holm 8.4e-03 **   toward input
+  cue only          GRU+MLP      untrained    0.327        -> trained    0.331  x 0.99  p_holm 1.0e+00 n.s. no change
+  cue only          GRU+lin      untrained    0.327        -> trained    0.416  x 1.29  p_holm 6.6e-02 n.s. no change
+  cue only          vanilla RNN  untrained    0.358        -> trained    0.397  x 1.08  p_holm 8.7e-02 n.s. no change
+
+Complex-eig   M1 0.855   kinematics 0.237   muscles 0.24
+  kin-driven (0 ms) GRU+MLP      untrained      0.6        -> trained    0.291  x 0.47  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) GRU+lin      untrained      0.6        -> trained    0.234  x 0.39  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) vanilla RNN  untrained    0.375        -> trained    0.204  x 0.52  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) MLP          untrained    0.465        -> trained    0.465  x 0.97  p_holm 1.0e+00 n.s. no change
+  delay 25 ms       GRU+MLP      untrained    0.752        -> trained    0.659  x 0.87  p_holm 3.1e-04 ***  toward input
+  delay 25 ms       GRU+lin      untrained    0.752        -> trained    0.705  x 0.94  p_holm 1.0e-03 **   toward input
+  delay 25 ms       vanilla RNN  untrained    0.436        -> trained    0.672  x 1.52  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       MLP          untrained    0.531        -> trained    0.562  x 1.05  p_holm 1.1e-01 n.s. no change
+  delay 25 ms       LSTM         untrained     0.76        -> trained    0.694  x 0.92  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       GRU+MLP      untrained    0.773        -> trained    0.749  x 0.97  p_holm 3.1e-01 n.s. no change
+  delay 50 ms       GRU+lin      untrained    0.773        -> trained     0.74  x 0.96  p_holm 3.2e-02 *    toward input
+  delay 50 ms       vanilla RNN  untrained    0.606        -> trained    0.717  x 1.19  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       MLP          untrained    0.617        -> trained    0.666  x 1.09  p_holm 1.0e-03 **   beyond input
+  delay 50 ms       LSTM         untrained    0.772        -> trained     0.72  x 0.95  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      GRU+MLP      untrained     0.76        -> trained    0.659  x 0.86  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      GRU+lin      untrained     0.76        -> trained    0.723  x 0.95  p_holm 7.0e-03 **   toward input
+  delay 100 ms      vanilla RNN  untrained    0.502        -> trained    0.652  x 1.32  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      MLP          untrained    0.565        -> trained    0.697  x 1.23  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      LSTM         untrained     0.77        -> trained    0.671  x 0.87  p_holm 3.1e-04 ***  toward input
+  delay 150 ms      GRU+MLP      untrained    0.747        -> trained    0.651  x 0.86  p_holm 7.6e-04 ***  toward input
+  delay 150 ms      GRU+lin      untrained    0.747        -> trained    0.678  x 0.90  p_holm 1.8e-03 **   toward input
+  delay 150 ms      vanilla RNN  untrained    0.539        -> trained     0.58  x 1.11  p_holm 2.1e-01 n.s. no change
+  delay 150 ms      MLP          untrained     0.58        -> trained    0.723  x 1.25  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      LSTM         untrained    0.768        -> trained    0.699  x 0.91  p_holm 1.4e-03 **   toward input
+  cue only          GRU+MLP      untrained    0.295 (=kin) -> trained    0.451  x 1.51  p_holm 3.1e-04 ***  beyond input
+  cue only          GRU+lin      untrained    0.295 (=kin) -> trained     0.44  x 1.50  p_holm 1.8e-03 **   beyond input
+  cue only          vanilla RNN  untrained    0.177        -> trained    0.567  x 3.13  p_holm 3.1e-04 ***  beyond input
+
+Antisymmetry   M1 0.883   kinematics 0.204   muscles 0.27
+  kin-driven (0 ms) GRU+MLP      untrained    0.538        -> trained    0.329  x 0.60  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) GRU+lin      untrained    0.538        -> trained    0.242  x 0.45  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) vanilla RNN  untrained    0.354        -> trained     0.18  x 0.52  p_holm 3.1e-04 ***  toward input
+  kin-driven (0 ms) MLP          untrained    0.471        -> trained    0.429  x 0.90  p_holm 1.1e-01 n.s. no change
+  delay 25 ms       GRU+MLP      untrained    0.635        -> trained    0.696  x 1.09  p_holm 3.1e-01 n.s. no change
+  delay 25 ms       GRU+lin      untrained    0.635        -> trained    0.741  x 1.19  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       vanilla RNN  untrained    0.411        -> trained    0.719  x 1.72  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       MLP          untrained    0.518        -> trained    0.564  x 1.10  p_holm 2.8e-03 **   beyond input
+  delay 25 ms       LSTM         untrained    0.648        -> trained    0.667  x 1.04  p_holm 1.0e+00 n.s. no change
+  delay 50 ms       GRU+MLP      untrained    0.639        -> trained    0.757  x 1.18  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       GRU+lin      untrained    0.639        -> trained    0.743  x 1.15  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       vanilla RNN  untrained    0.568        -> trained    0.773  x 1.34  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       MLP          untrained    0.581        -> trained    0.729  x 1.27  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       LSTM         untrained    0.653        -> trained    0.696  x 1.06  p_holm 7.0e-03 **   beyond input
+  delay 100 ms      GRU+MLP      untrained    0.633        -> trained    0.687  x 1.10  p_holm 3.8e-02 *    beyond input
+  delay 100 ms      GRU+lin      untrained    0.633        -> trained    0.735  x 1.16  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      vanilla RNN  untrained    0.455        -> trained    0.693  x 1.51  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      MLP          untrained    0.528        -> trained    0.704  x 1.37  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      LSTM         untrained    0.654        -> trained    0.636  x 0.98  p_holm 1.0e+00 n.s. no change
+  delay 150 ms      GRU+MLP      untrained     0.62        -> trained    0.643  x 1.05  p_holm 1.0e+00 n.s. no change
+  delay 150 ms      GRU+lin      untrained     0.62        -> trained    0.604  x 0.98  p_holm 1.0e+00 n.s. no change
+  delay 150 ms      vanilla RNN  untrained    0.491        -> trained    0.576  x 1.23  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      MLP          untrained    0.515        -> trained    0.662  x 1.29  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      LSTM         untrained    0.629        -> trained    0.603  x 0.95  p_holm 3.8e-02 *    toward input
+  cue only          GRU+MLP      untrained    0.497        -> trained    0.425  x 0.86  p_holm 2.0e-01 n.s. no change
+  cue only          GRU+lin      untrained    0.497        -> trained    0.458  x 0.92  p_holm 2.5e-01 n.s. no change
+  cue only          vanilla RNN  untrained    0.198 (=kin) -> trained    0.533  x 2.63  p_holm 3.1e-04 ***  beyond input
+
+Circulation   M1 0.0921   kinematics 0.105   muscles 0.067
+  kin-driven (0 ms) GRU+MLP      untrained   0.0999 (=kin) -> trained   0.0991  x 1.00  p_holm 1.0e+00 n.s. no change
+  kin-driven (0 ms) GRU+lin      untrained   0.0999 (=kin) -> trained   0.0999  x 0.98  p_holm 1.0e+00 n.s. no change
+  kin-driven (0 ms) vanilla RNN  untrained    0.102 (=kin) -> trained   0.0983  x 0.96  p_holm 4.1e-02 *    beyond input
+  kin-driven (0 ms) MLP          untrained    0.101 (=kin) -> trained   0.0894  x 0.89  p_holm 3.1e-04 ***  beyond input
+  delay 25 ms       GRU+MLP      untrained     0.12 (=kin) -> trained    0.103  x 0.84  p_holm 3.1e-04 ***  toward input
+  delay 25 ms       GRU+lin      untrained     0.12 (=kin) -> trained    0.103  x 0.85  p_holm 3.1e-04 ***  toward input
+  delay 25 ms       vanilla RNN  untrained    0.107 (=kin) -> trained    0.106  x 0.99  p_holm 1.0e+00 n.s. no change
+  delay 25 ms       MLP          untrained   0.0989 (=kin) -> trained   0.0991  x 1.01  p_holm 1.0e+00 n.s. no change
+  delay 25 ms       LSTM         untrained     0.12 (=kin) -> trained    0.099  x 0.83  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       GRU+MLP      untrained    0.124 (=kin) -> trained   0.0997  x 0.81  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       GRU+lin      untrained    0.124 (=kin) -> trained    0.103  x 0.85  p_holm 5.6e-04 ***  toward input
+  delay 50 ms       vanilla RNN  untrained    0.121 (=kin) -> trained    0.107  x 0.92  p_holm 3.1e-04 ***  toward input
+  delay 50 ms       MLP          untrained    0.111 (=kin) -> trained   0.0961  x 0.87  p_holm 3.1e-04 ***  beyond input
+  delay 50 ms       LSTM         untrained    0.125 (=kin) -> trained    0.102  x 0.81  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      GRU+MLP      untrained    0.119 (=kin) -> trained    0.102  x 0.85  p_holm 3.5e-04 ***  toward input
+  delay 100 ms      GRU+lin      untrained    0.119 (=kin) -> trained    0.107  x 0.90  p_holm 2.3e-02 *    toward input
+  delay 100 ms      vanilla RNN  untrained    0.116 (=kin) -> trained   0.0933  x 0.80  p_holm 3.1e-04 ***  beyond input
+  delay 100 ms      MLP          untrained    0.116 (=kin) -> trained   0.0987  x 0.84  p_holm 3.1e-04 ***  toward input
+  delay 100 ms      LSTM         untrained     0.12 (=kin) -> trained      0.1  x 0.84  p_holm 3.1e-04 ***  toward input
+  delay 150 ms      GRU+MLP      untrained     0.11 (=kin) -> trained   0.0827  x 0.75  p_holm 7.6e-04 ***  toward muscles
+  delay 150 ms      GRU+lin      untrained     0.11 (=kin) -> trained   0.0969  x 0.87  p_holm 3.8e-02 *    beyond input
+  delay 150 ms      vanilla RNN  untrained    0.112 (=kin) -> trained   0.0907  x 0.81  p_holm 3.5e-04 ***  beyond input
+  delay 150 ms      MLP          untrained    0.112 (=kin) -> trained   0.0977  x 0.87  p_holm 3.1e-04 ***  beyond input
+  delay 150 ms      LSTM         untrained    0.109 (=kin) -> trained   0.0889  x 0.82  p_holm 1.4e-03 **   beyond input
+  cue only          GRU+MLP      untrained   0.0794        -> trained   0.0873  x 1.09  p_holm 3.1e-04 ***  toward input
+  cue only          GRU+lin      untrained   0.0794        -> trained   0.0872  x 1.09  p_holm 3.1e-04 ***  toward input
+  cue only          vanilla RNN  untrained   0.0674        -> trained   0.0964  x 1.39  p_holm 5.6e-04 ***  toward input
+
+Verdict counts (condition x metric):
+  kin-driven (0 ms)  Tangling: 2b,0m,1t,1n  Net: 1b,0m,0t,3n  R²_skew: 1b,0m,3t,0n  Complex-eig: 0b,0m,3t,1n  Antisymmetry: 0b,0m,3t,1n  Circulation: 2b,0m,0t,2n
+  delay 25 ms        Tangling: 5b,0m,0t,0n  Net: 0b,0m,5t,0n  R²_skew: 1b,0m,0t,4n  Complex-eig: 1b,0m,3t,1n  Antisymmetry: 3b,0m,0t,2n  Circulation: 0b,0m,3t,2n
+  delay 50 ms        Tangling: 5b,0m,0t,0n  Net: 0b,0m,5t,0n  R²_skew: 5b,0m,0t,0n  Complex-eig: 2b,0m,2t,1n  Antisymmetry: 5b,0m,0t,0n  Circulation: 1b,0m,4t,0n
+  delay 100 ms       Tangling: 5b,0m,0t,0n  Net: 0b,0m,5t,0n  R²_skew: 3b,0m,0t,2n  Complex-eig: 2b,0m,3t,0n  Antisymmetry: 4b,0m,0t,1n  Circulation: 1b,0m,4t,0n
+  delay 150 ms       Tangling: 3b,0m,1t,1n  Net: 5b,0m,0t,0n  R²_skew: 1b,0m,2t,2n  Complex-eig: 1b,0m,3t,1n  Antisymmetry: 2b,0m,1t,2n  Circulation: 4b,1m,0t,0n
+  cue only           Tangling: 2b,0m,0t,1n  Net: 0b,0m,3t,0n  R²_skew: 0b,0m,0t,3n  Complex-eig: 3b,0m,0t,0n  Antisymmetry: 1b,0m,0t,2n  Circulation: 0b,0m,3t,0n
+saved metrics_vs_untrained.png/.svg
+=== 21:15:50 exit 0
+=== 21:15:50 DELAY SWEEP DONE

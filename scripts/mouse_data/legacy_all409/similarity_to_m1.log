@@ -1,0 +1,259 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+
+
+====================================================================================================
+
+CONDITIONS -- fold-distance from M1 (recurrent archs pooled, 60 nets each); lower = closer
+
+====================================================================================================
+
+
+
+Tangling (Russo)   cue only x2.03  <  delay 50 ms x2.68  <  delay 25 ms x3.18  <  kin-driven (0 ms) x7.74    (Kruskal p 1.0e-24)
+
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 2.2e-19 ***   mice 6/6
+
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.8e-19 ***   mice 6/6
+
+    cue only           closer than kin-driven (0 ms)  p_holm 1.9e-09 ***   mice 6/6
+
+    delay 50 ms        closer than delay 25 ms        p_holm 2.2e-04 ***   mice 6/6
+
+    cue only           closer than delay 25 ms        p_holm 1.9e-02 *     mice 5/6
+
+    cue only           closer than delay 50 ms        p_holm 7.6e-02 n.s.  mice 5/6
+
+
+
+Net turns          cue only x1.07  <  kin-driven (0 ms) x1.11  <  delay 50 ms x1.12  <  delay 25 ms x1.13    (Kruskal p 3.2e-13)
+
+    kin-driven (0 ms)  closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 3/6
+
+    kin-driven (0 ms)  closer than delay 50 ms        p_holm 1.0e+00 n.s.  mice 2/6
+
+    cue only           closer than kin-driven (0 ms)  p_holm 1.0e-08 ***   mice 5/6
+
+    delay 50 ms        closer than delay 25 ms        p_holm 5.4e-01 n.s.  mice 3/6
+
+    cue only           closer than delay 25 ms        p_holm 8.3e-10 ***   mice 4/6
+
+    cue only           closer than delay 50 ms        p_holm 4.3e-08 ***   mice 4/6
+
+
+
+R²_skew            cue only x1.49  <  delay 50 ms x1.55  <  delay 25 ms x1.87  <  kin-driven (0 ms) x2.73    (Kruskal p 3.9e-28)
+
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 1.2e-09 ***   mice 6/6
+
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 6.7e-16 ***   mice 6/6
+
+    cue only           closer than kin-driven (0 ms)  p_holm 8.1e-16 ***   mice 6/6
+
+    delay 50 ms        closer than delay 25 ms        p_holm 8.3e-10 ***   mice 6/6
+
+    cue only           closer than delay 25 ms        p_holm 9.3e-09 ***   mice 6/6
+
+    cue only           closer than delay 50 ms        p_holm 5.9e-01 n.s.  mice 4/6
+
+
+
+Complex-eig        delay 50 ms x1.23  <  delay 25 ms x1.39  <  cue only x1.52  <  kin-driven (0 ms) x3.25    (Kruskal p 3.9e-39)
+
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 1.5e-19 ***   mice 6/6
+
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.5e-19 ***   mice 6/6
+
+    cue only           closer than kin-driven (0 ms)  p_holm 1.9e-16 ***   mice 6/6
+
+    delay 50 ms        closer than delay 25 ms        p_holm 5.3e-11 ***   mice 6/6
+
+    delay 25 ms        closer than cue only           p_holm 7.0e-05 ***   mice 5/6
+
+    delay 50 ms        closer than cue only           p_holm 8.2e-16 ***   mice 6/6
+
+
+
+Antisymmetry       delay 50 ms x1.16  <  delay 25 ms x1.33  <  cue only x1.62  <  kin-driven (0 ms) x3.19    (Kruskal p 5.8e-41)
+
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 1.5e-19 ***   mice 6/6
+
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.5e-19 ***   mice 6/6
+
+    cue only           closer than kin-driven (0 ms)  p_holm 1.9e-15 ***   mice 6/6
+
+    delay 50 ms        closer than delay 25 ms        p_holm 6.7e-13 ***   mice 6/6
+
+    delay 25 ms        closer than cue only           p_holm 3.8e-08 ***   mice 6/6
+
+    delay 50 ms        closer than cue only           p_holm 4.1e-17 ***   mice 6/6
+
+
+
+Circulation        cue only x1.06  <  delay 50 ms x1.12  <  kin-driven (0 ms) x1.12  <  delay 25 ms x1.13    (Kruskal p 1.4e-14)
+
+    kin-driven (0 ms)  closer than delay 25 ms        p_holm 7.0e-01 n.s.  mice 4/6
+
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 3/6
+
+    cue only           closer than kin-driven (0 ms)  p_holm 1.2e-08 ***   mice 5/6
+
+    delay 50 ms        closer than delay 25 ms        p_holm 6.9e-01 n.s.  mice 3/6
+
+    cue only           closer than delay 25 ms        p_holm 7.5e-11 ***   mice 4/6
+
+    cue only           closer than delay 50 ms        p_holm 8.4e-10 ***   mice 4/6
+
+
+
+Overall (all 6)    delay 50 ms x1.40  <  cue only x1.55  <  delay 25 ms x1.55  <  kin-driven (0 ms) x2.57    (Kruskal p 1.2e-33)
+
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 1.5e-19 ***   mice 6/6
+
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.5e-19 ***   mice 6/6
+
+    cue only           closer than kin-driven (0 ms)  p_holm 2.2e-18 ***   mice 6/6
+
+    delay 50 ms        closer than delay 25 ms        p_holm 1.5e-08 ***   mice 6/6
+
+    cue only           closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 4/6
+
+    delay 50 ms        closer than cue only           p_holm 2.5e-06 ***   mice 6/6
+
+
+
+====================================================================================================
+
+ARCHITECTURES -- fold-distance from M1 (kin + delay 25 + delay 50 pooled, 60 nets each); lower = closer
+
+====================================================================================================
+
+
+
+Tangling (Russo)   GRU+lin x2.88  <  GRU+MLP x3.18  <  vanilla RNN x4.17  <  MLP x4.95    (Kruskal p 1.2e-08)
+
+    GRU+lin            closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 5/6
+
+    GRU+MLP            closer than vanilla RNN        p_holm 1.8e-04 ***   mice 6/6
+
+    GRU+MLP            closer than MLP                p_holm 2.4e-05 ***   mice 6/6
+
+    GRU+lin            closer than vanilla RNN        p_holm 4.0e-05 ***   mice 6/6
+
+    GRU+lin            closer than MLP                p_holm 2.0e-02 *     mice 6/6
+
+    vanilla RNN        closer than MLP                p_holm 1.0e+00 n.s.  mice 6/6
+
+
+
+Net turns          GRU+MLP x1.10  <  MLP x1.10  <  vanilla RNN x1.12  <  GRU+lin x1.14    (Kruskal p 6.9e-12)
+
+    GRU+MLP            closer than GRU+lin            p_holm 3.9e-08 ***   mice 5/6
+
+    GRU+MLP            closer than vanilla RNN        p_holm 2.8e-02 *     mice 5/6
+
+    GRU+MLP            closer than MLP                p_holm 1.0e+00 n.s.  mice 1/6
+
+    vanilla RNN        closer than GRU+lin            p_holm 6.2e-01 n.s.  mice 5/6
+
+    MLP                closer than GRU+lin            p_holm 2.1e-10 ***   mice 5/6
+
+    MLP                closer than vanilla RNN        p_holm 3.6e-02 *     mice 6/6
+
+
+
+R²_skew            GRU+MLP x1.76  <  GRU+lin x1.82  <  vanilla RNN x2.15  <  MLP x2.38    (Kruskal p 7.5e-11)
+
+    GRU+MLP            closer than GRU+lin            p_holm 8.6e-01 n.s.  mice 4/6
+
+    GRU+MLP            closer than vanilla RNN        p_holm 1.3e-06 ***   mice 6/6
+
+    GRU+MLP            closer than MLP                p_holm 4.4e-08 ***   mice 6/6
+
+    GRU+lin            closer than vanilla RNN        p_holm 8.3e-03 **    mice 6/6
+
+    GRU+lin            closer than MLP                p_holm 2.5e-03 **    mice 6/6
+
+    vanilla RNN        closer than MLP                p_holm 1.0e+00 n.s.  mice 6/6
+
+
+
+Complex-eig        GRU+MLP x1.35  <  GRU+lin x1.41  <  MLP x1.44  <  vanilla RNN x1.45    (Kruskal p 5.8e-03)
+
+    GRU+MLP            closer than GRU+lin            p_holm 1.6e-01 n.s.  mice 5/6
+
+    GRU+MLP            closer than vanilla RNN        p_holm 1.8e-02 *     mice 6/6
+
+    GRU+MLP            closer than MLP                p_holm 1.0e+00 n.s.  mice 3/6
+
+    GRU+lin            closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 6/6
+
+    GRU+lin            closer than MLP                p_holm 1.0e+00 n.s.  mice 2/6
+
+    MLP                closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 4/6
+
+
+
+Antisymmetry       GRU+MLP x1.28  <  GRU+lin x1.37  <  vanilla RNN x1.38  <  MLP x1.53    (Kruskal p 6.4e-03)
+
+    GRU+MLP            closer than GRU+lin            p_holm 8.9e-01 n.s.  mice 5/6
+
+    GRU+MLP            closer than vanilla RNN        p_holm 1.8e-02 *     mice 6/6
+
+    GRU+MLP            closer than MLP                p_holm 6.7e-01 n.s.  mice 5/6
+
+    GRU+lin            closer than vanilla RNN        p_holm 6.7e-01 n.s.  mice 5/6
+
+    GRU+lin            closer than MLP                p_holm 1.0e+00 n.s.  mice 5/6
+
+    vanilla RNN        closer than MLP                p_holm 1.0e+00 n.s.  mice 3/6
+
+
+
+Circulation        GRU+MLP x1.10  <  MLP x1.11  <  vanilla RNN x1.12  <  GRU+lin x1.14    (Kruskal p 3.8e-09)
+
+    GRU+MLP            closer than GRU+lin            p_holm 8.9e-09 ***   mice 5/6
+
+    GRU+MLP            closer than vanilla RNN        p_holm 6.7e-01 n.s.  mice 4/6
+
+    GRU+MLP            closer than MLP                p_holm 1.0e+00 n.s.  mice 2/6
+
+    vanilla RNN        closer than GRU+lin            p_holm 1.6e-01 n.s.  mice 5/6
+
+    MLP                closer than GRU+lin            p_holm 1.3e-06 ***   mice 5/6
+
+    MLP                closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 6/6
+
+
+
+Overall (all 6)    GRU+MLP x1.51  <  GRU+lin x1.53  <  vanilla RNN x1.69  <  MLP x1.79    (Kruskal p 4.0e-06)
+
+    GRU+MLP            closer than GRU+lin            p_holm 1.0e+00 n.s.  mice 5/6
+
+    GRU+MLP            closer than vanilla RNN        p_holm 9.4e-04 ***   mice 6/6
+
+    GRU+MLP            closer than MLP                p_holm 9.3e-03 **    mice 6/6
+
+    GRU+lin            closer than vanilla RNN        p_holm 4.2e-03 **    mice 6/6
+
+    GRU+lin            closer than MLP                p_holm 7.3e-02 n.s.  mice 6/6
+
+    vanilla RNN        closer than MLP                p_holm 1.0e+00 n.s.  mice 5/6
+
+
+
+saved similarity_to_m1_heatmap / _groups (.png/.svg)
+
+

@@ -1,0 +1,26 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+loaded: train 141 (136 with M1), held-out 69 (67 with M1)  (6s)
+   task only: musc R2 0.402  M1 avg R2 -2.131  (9s)
+   λ 0.1: musc R2 0.311  M1 avg R2 -2.979  (10s)
+   λ 0.3: musc R2 0.171  M1 avg R2 -1.947  (13s)
+   λ 1: musc R2 0.066  M1 avg R2 -1.788  (14s)
+   λ 3: musc R2 -0.160  M1 avg R2 -1.916  (16s)
+   M1 only: musc R2 -4.371  M1 avg R2 -1.572  (18s)
+
+held-out M1 prediction (ridge from frozen features), median over mice and seeds
+   noise ceiling (held-out average, split-half): 0.342  per mouse {'56': 0.5454926565136715, '58': 0.3423256313787249, '59': 0.2454984120832909, '97': 0.19211477569448418, '271': 0.5705188689020909}
+   model             musc R2  corr avg  R2 avg oc   R2 avg  R2 reach   corr per mouse
+   task only           0.402     0.244     -0.779   -2.131    -0.773   M49 +0.26 M56 +0.40 M58 +0.13 M59 +0.17 M97 +0.21 M271 +0.62
+   λ 0.1               0.311     0.253     -1.169   -2.979    -1.176   M49 +0.30 M56 +0.37 M58 +0.12 M59 +0.22 M97 +0.18 M271 +0.60
+   λ 0.3               0.171     0.256     -0.826   -1.947    -0.927   M49 +0.29 M56 +0.43 M58 +0.05 M59 +0.21 M97 +0.23 M271 +0.60
+   λ 1                 0.066     0.279     -0.729   -1.788    -0.824   M49 +0.32 M56 +0.43 M58 +0.05 M59 +0.23 M97 +0.22 M271 +0.60
+   λ 3                -0.160     0.291     -0.815   -1.916    -0.797   M49 +0.32 M56 +0.39 M58 +0.07 M59 +0.21 M97 +0.24 M271 +0.61
+   M1 only            -4.371     0.287     -0.533   -1.572    -0.700   M49 +0.34 M56 +0.42 M58 +0.07 M59 +0.24 M97 +0.25 M271 +0.63
+   untrained GRU         nan     0.299     -0.440   -1.458    -0.637   M49 +0.35 M56 +0.46 M58 +0.07 M59 +0.25 M97 +0.21 M271 +0.63
+   kinematics            nan     0.364     -0.168   -1.203    -0.268   M49 +0.40 M56 +0.52 M58 +0.19 M59 +0.26 M97 +0.33 M271 +0.64

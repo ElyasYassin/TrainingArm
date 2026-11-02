@@ -1,0 +1,31 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+   M1 M49 done
+   M1 M56 done
+   M1 M58 done
+   M1 M59 done
+   M1 M97 done
+   M1 M271 done
+   kin cached
+   fb25only cached
+   fb50only cached
+Traceback (most recent call last):
+  File "tangling_seed_report.py", line 211, in <module>
+    main()
+  File "tangling_seed_report.py", line 120, in main
+    c = build_cache()                       # M1 + shuffles (tangling_robust)
+  File "C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data\tangling_robust.py", line 107, in build_cache
+    n.load_state_dict(torch.load(HERE / f"{prefix}_{tag}_seed{s}.pt",
+  File "C:\Users\Elyas\Anaconda3\envs\myosuite\lib\site-packages\torch\serialization.py", line 1065, in load
+    with _open_file_like(f, 'rb') as opened_file:
+  File "C:\Users\Elyas\Anaconda3\envs\myosuite\lib\site-packages\torch\serialization.py", line 468, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\Elyas\Anaconda3\envs\myosuite\lib\site-packages\torch\serialization.py", line 449, in __init__
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Elyas\\OneDrive - The University of Colorado Denver\\Desktop\\temp\\TrainingArm\\scripts\\mouse_data\\arch_fb100only_lstm_seed42.pt'
+ERROR conda.cli.main_run:execute(49): `conda run python tangling_seed_report.py` failed. (See above for error)

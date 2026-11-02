@@ -1,0 +1,40 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+6 mice, 203 reaches; cue seeds: rnn 20, gru_linear 20, pure_rnn 20
+   cue rnn: 20 seeds done
+   cue gru_linear: 20 seeds done
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   cue pure_rnn: 20 seeds done
+M1 per-reach variants (real, shuffled) ...
+   M49: 14 reaches
+   M56: 28 reaches
+   M58: 22 reaches
+   M59: 25 reaches
+   M97: 24 reaches
+   M271: 90 reaches
+averaged-trajectory shape similarity ...
+wrote cue_report_data.json, best_seed_points_cue.pkl
+  R2_skew      rnn         ratio real 0.62 shuf 0.62 | Z m1 +1.17[1] shuf +0.50[2] kin +0.38[4]
+  R2_skew      gru_linear  ratio real 0.74 shuf 0.73 | Z m1 +1.66[9] shuf +0.67[1] kin +2.17[13]
+  R2_skew      pure_rnn    ratio real 0.58 shuf 0.58 | Z m1 +0.45[0] shuf +0.04[0] kin +1.17[6]
+  Complex-eig  rnn         ratio real 0.55 shuf 0.54 | Z m1 -0.25[0] shuf +0.55[1] kin -0.25[1]
+  Complex-eig  gru_linear  ratio real 0.64 shuf 0.63 | Z m1 +0.28[1] shuf +1.05[2] kin +0.67[3]
+  Complex-eig  pure_rnn    ratio real 0.71 shuf 0.70 | Z m1 -0.43[2] shuf -0.11[2] kin -0.04[1]
+  Antisymmetry rnn         ratio real 0.48 shuf 0.48 | Z m1 +0.22[1] shuf +0.36[0] kin -0.35[1]
+  Antisymmetry gru_linear  ratio real 0.61 shuf 0.61 | Z m1 +0.14[2] shuf +0.40[1] kin -0.10[2]
+  Antisymmetry pure_rnn    ratio real 0.70 shuf 0.70 | Z m1 -0.07[0] shuf +0.10[1] kin -0.38[0]
+  Circulation  rnn         ratio real 1.04 shuf 1.07 | Z m1 -0.24[0] shuf +0.65[0] kin +1.53[6]
+  Circulation  gru_linear  ratio real 1.02 shuf 1.05 | Z m1 +0.19[0] shuf -0.26[0] kin +0.20[7]
+  Circulation  pure_rnn    ratio real 1.04 shuf 1.07 | Z m1 +0.03[0] shuf -0.28[2] kin +0.41[7]
+  Tangling     rnn         ratio real 1.88 shuf 1.89 | Z m1 -0.54[1] shuf +0.45[2] kin -0.49[4]
+  Tangling     gru_linear  ratio real 1.20 shuf 1.21 | Z m1 +0.14[1] shuf -0.53[1] kin +0.23[3]
+  Tangling     pure_rnn    ratio real 18.33 shuf 18.36 | Z m1 +0.02[0] shuf -0.07[3] kin +0.76[4]
+  shape rnn: own 0.846 other 0.840 shuffled-M1 0.618
+  shape gru_linear: own 0.848 other 0.851 shuffled-M1 0.644
+  shape pure_rnn: own 0.636 other 0.634 shuffled-M1 0.495

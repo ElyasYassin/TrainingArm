@@ -1,0 +1,2101 @@
+﻿conda : C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.68424e-08): result may not be accurate.
+At line:1 char:302
++ ... tch {} } }; conda run -n myosuite python -u cv_v2_untrained_fit.py *> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Elyas\...ot be accurate.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.62626e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.91784e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.4793e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.2658e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.66048e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.10533e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.20232e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.51481e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.77051e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.49238e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.45223e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.69065e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.65679e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.04314e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.76446e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.6554e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.59224e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.49534e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.0315e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.47459e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.70397e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.87225e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.32978e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.22293e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.58328e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.51665e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.31178e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.40644e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.22969e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.4033e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.84409e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.96872e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.66395e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.29322e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.21237e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.78883e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.93965e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.47032e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.38167e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.89787e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.38816e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.67222e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.15681e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.46152e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.3016e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.77083e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.77835e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.57247e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.69278e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.58283e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.44486e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.06209e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.47144e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.21814e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.36495e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.82866e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.08826e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.35043e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.86458e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.50457e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.73773e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.1361e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.99578e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.36231e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.83296e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.9218e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.19927e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.44117e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.13668e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.66011e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.07182e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.40801e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.98573e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.97853e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.15075e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.80039e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.4774e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.61685e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.14322e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.27616e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.4653e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.56252e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.75734e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.67379e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.19527e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.52052e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.2617e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.1756e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.14517e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.08838e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.85058e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.95525e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.70866e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.59222e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.92115e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.40713e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.37863e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.81906e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.45013e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.29102e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.12926e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.56168e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.52401e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.58567e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.82923e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.64891e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.15489e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.36905e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.0647e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.71792e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.98701e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.32114e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.69085e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.21705e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.26665e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.73138e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.95968e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.69095e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.1491e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.67608e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.55793e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.12273e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.61864e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.76951e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.28387e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.9409e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.90374e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.79102e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.34061e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.61998e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.3165e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.92081e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.70846e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.8001e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.21195e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.97252e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.11003e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.89926e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.97232e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.24205e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.58302e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.70192e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.78636e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.25056e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.63724e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.28567e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.02258e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.00107e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.78817e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.08752e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.01956e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.58516e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.2218e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.07245e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.30029e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.00035e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.14877e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.22156e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.3683e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.16746e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.26944e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.64758e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.42129e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.75729e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.20957e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.68424e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.62626e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.91784e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.4793e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.2658e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.66048e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.10533e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.20232e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.51481e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.77051e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.49238e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.45223e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.69065e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.65679e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.04314e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.76446e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.6554e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.59224e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.49534e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.0315e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.47459e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.70397e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.87225e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.32978e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.22293e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.58328e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.51665e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.31178e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.40644e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.22969e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.4033e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.84409e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.96872e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.66395e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.29322e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.21237e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.78883e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.93965e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.47032e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.38167e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.89787e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.38816e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.67222e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.15681e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.46152e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.3016e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.77083e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.77835e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.57247e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.69278e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.58283e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.44486e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.06209e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.47144e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.21814e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.36495e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.82866e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.08826e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.35043e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.86458e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.50457e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.73773e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.1361e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.99578e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.36231e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.83296e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.9218e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.19927e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.44117e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.13668e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.66011e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.07182e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.40801e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.98573e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.97853e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.15075e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.80039e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.4774e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.61685e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.14322e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.27616e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.4653e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.56252e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.75734e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.67379e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.19527e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.52052e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.2617e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.1756e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.14517e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.08838e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.85058e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.95525e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.70866e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.59222e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.92115e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.40713e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.37863e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.81906e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.45013e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.29102e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.12926e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.56168e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.52401e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.58567e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.82923e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.64891e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.15489e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.36905e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.0647e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.71792e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.98701e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.32114e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.69085e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.21705e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.26665e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.73138e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.95968e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.69095e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.1491e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.67608e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.55793e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.12273e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.61864e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.76951e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.28387e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.9409e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.90374e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.79102e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.34061e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.61998e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.3165e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.92081e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.70846e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.8001e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.21195e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.97252e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.11003e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.89926e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.97232e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.24205e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.58302e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.70192e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=2.78636e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.25056e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.63724e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.28567e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.02258e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.00107e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.78817e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.08752e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.01956e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.58516e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.2218e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.07245e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.30029e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.00035e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.14877e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.22156e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.3683e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.16746e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.26944e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.64758e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.42129e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.75729e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.20957e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.18561e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.78503e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.34497e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.40075e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.72175e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.8105e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.49132e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.59315e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.427e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.41681e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.55293e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.28733e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.35886e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.63864e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.15847e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.09784e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.16362e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.81316e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.43852e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.92977e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.28557e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.06318e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.65771e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.86144e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.77172e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.8073e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.77904e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.67032e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.45457e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.15578e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.90792e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.52677e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.20798e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.95791e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.55767e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.37797e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.67278e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.49902e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.63734e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.7806e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.75945e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.29717e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.27613e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.47972e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.22867e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.80488e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.81548e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.21154e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.26029e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.81192e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.21278e-08): result may not be accurate.
+
+
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.90103e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+kin      rnn        trained 0.690  untrained+ridge 0.596 ± 0.041  untrained raw -4.56  trained>ridge 25/25
+
+kin      gru_linear trained 0.690  untrained+ridge 0.596 ± 0.041  untrained raw -4.68  trained>ridge 25/25
+
+kin      pure_rnn   trained 0.668  untrained+ridge 0.546 ± 0.037  untrained raw -4.60  trained>ridge 25/25
+
+kin      mlp        trained 0.633  untrained+ridge 0.535 ± 0.035  untrained raw -4.65  trained>ridge 25/25
+
+fb25only rnn        trained 0.516  untrained+ridge 0.449 ± 0.029  untrained raw -4.57  trained>ridge 25/25
+
+fb25only gru_linear trained 0.514  untrained+ridge 0.449 ± 0.029  untrained raw -4.68  trained>ridge 25/25
+
+fb25only pure_rnn   trained 0.502  untrained+ridge 0.424 ± 0.026  untrained raw -4.60  trained>ridge 25/25
+
+fb25only mlp        trained 0.508  untrained+ridge 0.438 ± 0.030  untrained raw -4.63  trained>ridge 25/25
+
+fb50only rnn        trained 0.397  untrained+ridge 0.344 ± 0.029  untrained raw -4.57  trained>ridge 25/25
+
+fb50only gru_linear trained 0.402  untrained+ridge 0.344 ± 0.029  untrained raw -4.68  trained>ridge 25/25
+
+fb50only pure_rnn   trained 0.381  untrained+ridge 0.327 ± 0.024  untrained raw -4.60  trained>ridge 25/25
+
+fb50only mlp        trained 0.390  untrained+ridge 0.333 ± 0.026  untrained raw -4.62  trained>ridge 25/25
+
+cue      rnn        trained 0.374  untrained+ridge 0.104 ± 0.013  untrained raw -4.56  trained>ridge 25/25
+
+cue      gru_linear trained 0.362  untrained+ridge 0.104 ± 0.013  untrained raw -4.52  trained>ridge 24/25
+
+cue      pure_rnn   trained 0.278  untrained+ridge 0.097 ± 0.013  untrained raw -4.68  trained>ridge 21/25
+
+
+
+mean time course baseline: 0.192 ± 0.010
+
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.12567e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.87184e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.92237e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.79706e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.33596e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.00143e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.37206e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.80557e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.6365e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.4589e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.91184e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.80432e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=3.6829e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.79006e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.25253e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.45658e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.53628e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.82092e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.75331e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.42292e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.77455e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.94745e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=4.93995e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.80312e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\sklearn\linear_model\_ridge.py:200: LinAlgWarning: 
+Ill-conditioned matrix (rcond=5.758e-08): result may not be accurate.
+
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+
+

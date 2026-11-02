@@ -1,0 +1,93 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+Device: cuda
+split: train 286, val 61, test 62
+widths [8, 16, 32, 64, 128, 256]   epoch ladder [1, 2, 4, 8, 16, 32, 64, 128, 256]
+
+  rnn         width    8  val 0.01776  test 0.01661
+  rnn         width   16  val 0.01236  test 0.01110
+  rnn         width   32  val 0.01014  test 0.00901
+  rnn         width   64  val 0.00880  test 0.00742
+  rnn         width  128  val 0.00763  test 0.00699
+  rnn         width  256  val 0.00771  test 0.00636
+  rnn         epoch    1  val 0.03646  test 0.03664
+  rnn         epoch    2  val 0.02226  test 0.02056
+  rnn         epoch    4  val 0.01879  test 0.01735
+  rnn         epoch    8  val 0.01519  test 0.01413
+  rnn         epoch   16  val 0.01108  test 0.01026
+  rnn         epoch   32  val 0.00899  test 0.00796
+  rnn         epoch   64  val 0.00829  test 0.00738
+  rnn         epoch  128  val 0.00775  test 0.00686
+  rnn         epoch  256  val 0.00771  test 0.00706
+  rnn         epoch  600  val 0.00769  test 0.00707
+
+  gru_linear  width    8  val 0.01183  test 0.01068
+  gru_linear  width   16  val 0.00947  test 0.00872
+  gru_linear  width   32  val 0.00857  test 0.00782
+  gru_linear  width   64  val 0.00843  test 0.00729
+  gru_linear  width  128  val 0.00808  test 0.00652
+  gru_linear  width  256  val 0.00800  test 0.00668
+  gru_linear  epoch    1  val 0.03125  test 0.03059
+  gru_linear  epoch    2  val 0.02317  test 0.02160
+  gru_linear  epoch    4  val 0.01897  test 0.01771
+  gru_linear  epoch    8  val 0.01503  test 0.01369
+  gru_linear  epoch   16  val 0.01085  test 0.00985
+  gru_linear  epoch   32  val 0.00865  test 0.00768
+  gru_linear  epoch   64  val 0.00822  test 0.00678
+  gru_linear  epoch  128  val 0.00840  test 0.00664
+  gru_linear  epoch  256  val 0.00844  test 0.00659
+  gru_linear  epoch  600  val 0.00848  test 0.00665
+
+  pure_rnn    width    8  val 0.01339  test 0.01263
+  pure_rnn    width   16  val 0.01111  test 0.00989
+  pure_rnn    width   32  val 0.00938  test 0.00806
+  pure_rnn    width   64  val 0.00881  test 0.00795
+  pure_rnn    width  128  val 0.00827  test 0.00688
+  pure_rnn    width  256  val 0.00833  test 0.00699
+  pure_rnn    epoch    1  val 0.02818  test 0.02684
+  pure_rnn    epoch    2  val 0.02627  test 0.02466
+  pure_rnn    epoch    4  val 0.02281  test 0.02154
+  pure_rnn    epoch    8  val 0.01910  test 0.01682
+  pure_rnn    epoch   16  val 0.01411  test 0.01285
+  pure_rnn    epoch   32  val 0.01078  test 0.01004
+  pure_rnn    epoch   64  val 0.00933  test 0.00810
+  pure_rnn    epoch  128  val 0.00869  test 0.00711
+  pure_rnn    epoch  256  val 0.00841  test 0.00693
+  pure_rnn    epoch  600  val 0.00852  test 0.00706
+
+  mlp         width    8  val 0.01394  test 0.01339  (reused)
+  mlp         width   16  val 0.01213  test 0.01168
+  mlp         width   32  val 0.01069  test 0.00978
+  mlp         width   64  val 0.00973  test 0.00862
+  mlp         width  128  val 0.00910  test 0.00799
+  mlp         width  256  val 0.00891  test 0.00792
+  mlp         epoch    1  val 0.01745  test 0.01639
+  mlp         epoch    2  val 0.01478  test 0.01407
+  mlp         epoch    4  val 0.01287  test 0.01238
+  mlp         epoch    8  val 0.01154  test 0.01089
+  mlp         epoch   16  val 0.01059  test 0.00986
+  mlp         epoch   32  val 0.00991  test 0.00887
+  mlp         epoch   64  val 0.00943  test 0.00841
+  mlp         epoch  128  val 0.00921  test 0.00801
+  mlp         epoch  150  val 0.00920  test 0.00806
+
+Wrote arch_capacity.json
+
+======================================================================
+accuracy range achieved (test MSE)
+======================================================================
+  capacity  rnn         0.00636 - 0.01661   = 2.6x
+  capacity  gru_linear  0.00652 - 0.01068   = 1.6x
+  capacity  pure_rnn    0.00688 - 0.01263   = 1.8x
+  capacity  mlp         0.00792 - 0.01339   = 1.7x
+  training  rnn         0.00686 - 0.03664   = 5.3x
+  training  gru_linear  0.00659 - 0.03059   = 4.6x
+  training  pure_rnn    0.00693 - 0.02684   = 3.9x
+  training  mlp         0.00801 - 0.01639   = 2.0x
+
+(the 20-seed sweep spans only 1.03-1.15x; anything above ~2x gives real leverage)

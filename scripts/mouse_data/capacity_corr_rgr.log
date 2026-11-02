@@ -1,0 +1,68 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+8 mice, 25 draws of 8 reaches, 63 ladder models
+
+  draw 5/25
+  draw 10/25
+  draw 15/25
+  draw 20/25
+  draw 25/25
+
+RGR denominator unusable (r2_full <= 0.01): M1 0/200, networks 0/12600
+
+============================================================================================
+DOES M1 SIMILARITY TRACK TASK ACCURACY?
+regression of median r vs M1 on test MSE, across each ladder
+negative r = lower MSE (better model) -> higher M1 similarity
+============================================================================================
+  axis      metric       architecture      n   MSE range   pearson       p  spearman       p
+  capacity  R2_skew      GRU + MLP head    6        2.6x    -0.576   0.231    -0.886   0.019
+  capacity  R2_skew      GRU + linear      6        1.6x    -0.263   0.615    -0.429   0.397
+  capacity  R2_skew      vanilla RNN       6        1.8x    -0.622   0.187    -0.657   0.156
+  capacity  R2_skew      feedforward       6        1.7x    -0.215   0.682    -0.371   0.468
+  capacity  RGR          GRU + MLP head    6        2.6x    -0.618   0.191    -0.886   0.019
+  capacity  RGR          GRU + linear      6        1.6x    +0.045   0.932    -0.086   0.872
+  capacity  RGR          vanilla RNN       6        1.8x    -0.790   0.062    -0.657   0.156
+  capacity  RGR          feedforward       6        1.7x    -0.499   0.314    -0.486   0.329
+  capacity  R2_full      GRU + MLP head    6        2.6x    -0.161   0.761    -0.429   0.397
+  capacity  R2_full      GRU + linear      6        1.6x    +0.685   0.133    +0.486   0.329
+  capacity  R2_full      vanilla RNN       6        1.8x    +0.225   0.668    -0.371   0.468
+  capacity  R2_full      feedforward       6        1.7x    +0.101   0.848    -0.257   0.623
+  capacity  Tangling     GRU + MLP head    6        2.6x    +0.233   0.656    +0.429   0.397
+  capacity  Tangling     GRU + linear      6        1.6x    -0.297   0.568    -0.086   0.872
+  capacity  Tangling     vanilla RNN       6        1.8x    +0.315   0.543    +0.086   0.872
+  capacity  Tangling     feedforward       6        1.7x    -0.050   0.926    -0.029   0.957
+  capacity  Circulation  GRU + MLP head    6        2.6x    -0.056   0.916    -0.314   0.544
+  capacity  Circulation  GRU + linear      6        1.6x    +0.657   0.156    +0.486   0.329
+  capacity  Circulation  vanilla RNN       6        1.8x    -0.509   0.302    -0.543   0.266
+  capacity  Circulation  feedforward       6        1.7x    -0.673   0.143    -0.886   0.019
+
+  training  R2_skew      GRU + MLP head   10        5.3x    -0.788   0.007    -0.915   0.000 *
+  training  R2_skew      GRU + linear     10        4.6x    -0.855   0.002    -0.939   0.000 *
+  training  R2_skew      vanilla RNN      10        3.9x    -0.766   0.010    -0.855   0.002 *
+  training  R2_skew      feedforward       9        2.0x    -0.665   0.051    -0.533   0.139
+  training  RGR          GRU + MLP head   10        5.3x    -0.256   0.474    -0.539   0.108
+  training  RGR          GRU + linear     10        4.6x    -0.701   0.024    -0.770   0.009 *
+  training  RGR          vanilla RNN      10        3.9x    -0.028   0.939    -0.382   0.276
+  training  RGR          feedforward       9        2.0x    +0.538   0.135    +0.517   0.154
+  training  R2_full      GRU + MLP head   10        5.3x    -0.827   0.003    -0.624   0.054 *
+  training  R2_full      GRU + linear     10        4.6x    -0.964   0.000    -0.976   0.000 *
+  training  R2_full      vanilla RNN      10        3.9x    -0.716   0.020    -0.782   0.008 *
+  training  R2_full      feedforward       9        2.0x    -0.062   0.874    -0.083   0.831
+  training  Tangling     GRU + MLP head   10        5.3x    +0.778   0.008    +0.830   0.003 *
+  training  Tangling     GRU + linear     10        4.6x    +0.926   0.000    +0.891   0.001 *
+  training  Tangling     vanilla RNN      10        3.9x    +0.106   0.771    -0.248   0.489
+  training  Tangling     feedforward       9        2.0x    -0.741   0.022    -0.733   0.025 *
+  training  Circulation  GRU + MLP head   10        5.3x    -0.005   0.988    -0.103   0.777
+  training  Circulation  GRU + linear     10        4.6x    -0.540   0.107    -0.733   0.016
+  training  Circulation  vanilla RNN      10        3.9x    -0.381   0.277    -0.406   0.244
+  training  Circulation  feedforward       9        2.0x    -0.604   0.085    -0.400   0.286
+
+Wrote capacity_m1_corr.json
+Saved report_capacity_m1.png
+Saved report_capacity_m1.svg

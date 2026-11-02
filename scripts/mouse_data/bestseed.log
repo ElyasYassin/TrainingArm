@@ -1,0 +1,16 @@
+best-val seed per architecture: RNN=42, GRUlin=401, pureRNN=307, MLP=59
+reach sets: all 409, keep 213
+  per-mouse [all]: 8 mice
+  per-mouse [keep]: 8 mice
+  chunks [all, K=10]: 38 points
+  chunks [keep, K=10]: 18 points
+  chunks [all, K=5]: 79 points
+  chunks [keep, K=5]: 39 points
+
+M1 vs each architecture, good reaches — significant of 25
+  M1-RNN        5/25   all8/Circulation(+0.80), no_outlier/Circulation(+0.79), extremes/R2_skew(+1.00), extremes/Circulation(+0.97), chunks5/R2_skew(+0.38)
+  M1-GRUlin     2/25   chunks5/R2_skew(+0.39), chunks5/Circulation(+0.33)
+  M1-pureRNN    1/25   chunks10/Complex-eig(+0.52)
+  M1-MLP        3/25   chunks10/R2_skew(+0.60), chunks5/R2_skew(+0.37), chunks5/Circulation(+0.40)
+
+Wrote report_summary_bestseed.json: 500 correlations

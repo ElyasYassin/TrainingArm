@@ -1,0 +1,51 @@
+8 mice, 25 draws, 2 raw signals + 80 network instances
+
+  draw 5/25
+  draw 10/25
+  draw 15/25
+  draw 20/25
+  draw 25/25
+
+============================================================================
+M1 vs ... — R2_skew
+============================================================================
+  signal / architecture        mean r     sd        p     n
+  FEEDBACK (input)              +0.13   0.31   0.0515    25   (over draws)
+  MUSCLE (output)               +0.00   0.21   0.9955    25   (over draws)
+
+  GRUlin                        +0.38   0.15   0.0000    20   (over seeds) *
+  RNN                           +0.36   0.22   0.0000    20   (over seeds) *
+  pureRNN                       +0.22   0.30   0.0043    20   (over seeds) *
+  MLP                           +0.12   0.20   0.0170    20   (over seeds) *
+
+============================================================================
+M1 vs ... — Tangling
+============================================================================
+  signal / architecture        mean r     sd        p     n
+  FEEDBACK (input)              +0.12   0.38   0.1359    25   (over draws)
+  MUSCLE (output)               +0.09   0.31   0.1856    25   (over draws)
+
+  GRUlin                        +0.20   0.06   0.0000    20   (over seeds) *
+  RNN                           +0.12   0.12   0.0005    20   (over seeds) *
+  pureRNN                       +0.24   0.10   0.0000    20   (over seeds) *
+  MLP                           +0.02   0.12   0.4241    20   (over seeds)
+
+============================================================================
+M1 vs ... — Antisymmetry
+============================================================================
+  signal / architecture        mean r     sd        p     n
+  FEEDBACK (input)              -0.17   0.36   0.0239    25   (over draws)
+  MUSCLE (output)               -0.20   0.44   0.0318    25   (over draws)
+
+  GRUlin                        -0.17   0.16   0.0001    20   (over seeds) *
+  RNN                           -0.05   0.15   0.1900    20   (over seeds)
+  pureRNN                       -0.22   0.12   0.0000    20   (over seeds) *
+  MLP                           -0.08   0.11   0.0066    20   (over seeds) *
+
+============================================================================
+reading: if the networks merely inherit the correlation from the
+signals they map between, FEEDBACK and MUSCLE should match the
+hidden states. If recurrence produces it, the hidden states exceed
+both, and the feedforward network should sit between them.
+
+Wrote signal_vs_network_r2skew.json

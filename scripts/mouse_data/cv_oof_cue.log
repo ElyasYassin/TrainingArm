@@ -1,0 +1,87 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+409 reaches, 5 folds (sizes [84, 83, 83, 80, 79]), analysed 203; cuda
+  cue rnn        seed 42    fold 0  44s
+  cue rnn        seed 42    fold 1  36s
+  cue rnn        seed 42    fold 2  38s
+  cue rnn        seed 42    fold 3  28s
+  cue rnn        seed 42    fold 4  52s
+  cue rnn        seed 1     fold 0  39s
+  cue rnn        seed 1     fold 1  30s
+  cue rnn        seed 1     fold 2  33s
+  cue rnn        seed 1     fold 3  31s
+  cue rnn        seed 1     fold 4  32s
+  cue rnn        seed 7     fold 0  31s
+  cue rnn        seed 7     fold 1  24s
+  cue rnn        seed 7     fold 2  30s
+  cue rnn        seed 7     fold 3  26s
+  cue rnn        seed 7     fold 4  25s
+  cue rnn        seed 123   fold 0  28s
+  cue rnn        seed 123   fold 1  28s
+  cue rnn        seed 123   fold 2  43s
+  cue rnn        seed 123   fold 3  33s
+  cue rnn        seed 123   fold 4  35s
+  cue rnn        seed 2024  fold 0  31s
+  cue rnn        seed 2024  fold 1  27s
+  cue rnn        seed 2024  fold 2  28s
+  cue rnn        seed 2024  fold 3  35s
+  cue rnn        seed 2024  fold 4  49s
+  cue gru_linear seed 42    fold 0  32s
+  cue gru_linear seed 42    fold 1  24s
+  cue gru_linear seed 42    fold 2  36s
+  cue gru_linear seed 42    fold 3  23s
+  cue gru_linear seed 42    fold 4  16s
+  cue gru_linear seed 1     fold 0  14s
+  cue gru_linear seed 1     fold 1  12s
+  cue gru_linear seed 1     fold 2  13s
+  cue gru_linear seed 1     fold 3  12s
+  cue gru_linear seed 1     fold 4  13s
+  cue gru_linear seed 7     fold 0  13s
+  cue gru_linear seed 7     fold 1  16s
+  cue gru_linear seed 7     fold 2  14s
+  cue gru_linear seed 7     fold 3  16s
+  cue gru_linear seed 7     fold 4  17s
+  cue gru_linear seed 123   fold 0  19s
+  cue gru_linear seed 123   fold 1  15s
+  cue gru_linear seed 123   fold 2  15s
+  cue gru_linear seed 123   fold 3  19s
+  cue gru_linear seed 123   fold 4  29s
+  cue gru_linear seed 2024  fold 0  27s
+  cue gru_linear seed 2024  fold 1  22s
+  cue gru_linear seed 2024  fold 2  26s
+  cue gru_linear seed 2024  fold 3  20s
+  cue gru_linear seed 2024  fold 4  17s
+  cue pure_rnn   seed 42    fold 0  23s
+  cue pure_rnn   seed 42    fold 1  28s
+  cue pure_rnn   seed 42    fold 2  31s
+  cue pure_rnn   seed 42    fold 3  35s
+  cue pure_rnn   seed 42    fold 4  25s
+  cue pure_rnn   seed 1     fold 0  24s
+  cue pure_rnn   seed 1     fold 1  26s
+  cue pure_rnn   seed 1     fold 2  33s
+  cue pure_rnn   seed 1     fold 3  23s
+  cue pure_rnn   seed 1     fold 4  28s
+  cue pure_rnn   seed 7     fold 0  34s
+  cue pure_rnn   seed 7     fold 1  27s
+  cue pure_rnn   seed 7     fold 2  47s
+  cue pure_rnn   seed 7     fold 3  26s
+  cue pure_rnn   seed 7     fold 4  29s
+  cue pure_rnn   seed 123   fold 0  27s
+  cue pure_rnn   seed 123   fold 1  22s
+  cue pure_rnn   seed 123   fold 2  31s
+  cue pure_rnn   seed 123   fold 3  29s
+  cue pure_rnn   seed 123   fold 4  51s
+  cue pure_rnn   seed 2024  fold 0  30s
+  cue pure_rnn   seed 2024  fold 1  23s
+  cue pure_rnn   seed 2024  fold 2  23s
+  cue pure_rnn   seed 2024  fold 3  27s
+  cue pure_rnn   seed 2024  fold 4  31s
+cue rnn        out-of-fold test R2 median 0.386 [0.378-0.396]
+cue gru_linear out-of-fold test R2 median 0.386 [0.370-0.399]
+cue pure_rnn   out-of-fold test R2 median 0.337 [0.315-0.347]
+wrote cv_oof_points_*.pkl, cv_oof_fit.json

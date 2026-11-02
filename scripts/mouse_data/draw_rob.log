@@ -1,0 +1,64 @@
+8 mice, 150 draws of 8 reaches, identical trials for every system and both generations
+|r| needed for p<0.05 at n=8: 0.71
+
+  draw 25/150
+  draw 50/150
+  draw 75/150
+  draw 100/150
+  draw 125/150
+  draw 150/150
+
+==============================================================================================
+distribution of r over 150 draws — v1 vs v2, identical trials
+==============================================================================================
+  metric       model    gen   median     5th    95th   % > 0  % p<.05
+  Complex-eig  RNN      v1     -0.04   -0.59   +0.58     48%       3%
+  Complex-eig  RNN      v2     -0.09   -0.61   +0.40     39%       2%
+  Complex-eig  GRUlin   v1     -0.03   -0.64   +0.58     45%       4%
+  Complex-eig  GRUlin   v2     -0.14   -0.58   +0.27     29%       1%
+  Complex-eig  pureRNN  v1     -0.10   -0.67   +0.45     40%       4%
+  Complex-eig  pureRNN  v2     -0.05   -0.61   +0.49     44%       1%
+  Complex-eig  MLP      v1     +0.26   -0.32   +0.70     75%       5%
+  Complex-eig  MLP      v2     +0.19   -0.42   +0.65     69%       3%
+
+  Antisymmetry RNN      v1     -0.27   -0.66   +0.46     27%       3%
+  Antisymmetry RNN      v2     +0.01   -0.55   +0.62     53%       1%
+  Antisymmetry GRUlin   v1     -0.09   -0.60   +0.54     37%       2%
+  Antisymmetry GRUlin   v2     -0.04   -0.55   +0.51     45%       3%
+  Antisymmetry pureRNN  v1     -0.17   -0.64   +0.51     31%       5%
+  Antisymmetry pureRNN  v2     -0.11   -0.55   +0.47     37%       1%
+  Antisymmetry MLP      v1     +0.05   -0.49   +0.69     59%       6%
+  Antisymmetry MLP      v2     +0.02   -0.41   +0.52     51%       0%
+
+  R2_skew      RNN      v1     -0.15   -0.51   +0.16     21%       0%
+  R2_skew      RNN      v2     +0.19   -0.15   +0.59     84%       1%
+  R2_skew      GRUlin   v1     +0.03   -0.27   +0.41     56%       0%
+  R2_skew      GRUlin   v2     +0.47   +0.17   +0.82     99%      15%  <<
+  R2_skew      pureRNN  v1     -0.01   -0.44   +0.51     48%       1%
+  R2_skew      pureRNN  v2     +0.64   +0.30   +0.86    100%      35%  <<
+  R2_skew      MLP      v1     +0.21   -0.17   +0.56     81%       1%
+  R2_skew      MLP      v2     +0.20   -0.17   +0.53     81%       1%
+
+  Tangling     RNN      v1     +0.16   -0.37   +0.75     64%       7%
+  Tangling     RNN      v2     +0.17   -0.28   +0.70     70%       4%
+  Tangling     GRUlin   v1     +0.18   -0.33   +0.66     69%       5%
+  Tangling     GRUlin   v2     +0.25   -0.22   +0.72     75%       7%
+  Tangling     pureRNN  v1     +0.17   -0.24   +0.69     71%       3%
+  Tangling     pureRNN  v2     +0.34   -0.14   +0.84     89%      11%
+  Tangling     MLP      v1     +0.20   -0.27   +0.77     70%       9%
+  Tangling     MLP      v2     +0.09   -0.34   +0.65     64%       3%
+
+  Circulation  RNN      v1     +0.38   -0.15   +0.72     88%       6%
+  Circulation  RNN      v2     +0.19   -0.39   +0.56     71%       1%
+  Circulation  GRUlin   v1     -0.18   -0.62   +0.31     25%       4%
+  Circulation  GRUlin   v2     +0.57   +0.11   +0.85     99%      29%  <<
+  Circulation  pureRNN  v1     +0.16   -0.44   +0.62     65%       1%
+  Circulation  pureRNN  v2     +0.41   -0.12   +0.81     88%      13%
+  Circulation  MLP      v1     -0.31   -0.73   +0.11     14%       5%
+  Circulation  MLP      v2     +0.47   -0.03   +0.83     89%      19%
+
+Wrote draw_robustness.json
+
+'% > 0' is robustness to which reaches were drawn.
+'% p<.05' is how often the correlation clears significance at n=8 —
+a cell can be 100% positive and never significant.

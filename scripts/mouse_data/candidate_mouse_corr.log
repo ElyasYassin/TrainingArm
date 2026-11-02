@@ -1,0 +1,93 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+
+
+Tangling: M1 per mouse 0.0496 0.0642 0.0679 0.0701 0.0957 0.0448   | kinematics vs M1 r +0.18
+
+  delay 25 ms   GRU+MLP      trained r +0.64 (p 0.000, 20/20 +)   untrained r +0.73   trained vs untrained p 0.154
+
+  delay 25 ms   GRU+lin      trained r +0.73 (p 0.000, 20/20 +)   untrained r +0.73   trained vs untrained p 0.956
+
+  delay 25 ms   vanilla RNN  trained r +0.34 (p 0.000, 19/20 +)   untrained r +0.59   trained vs untrained p 0.000
+
+  delay 25 ms   MLP          trained r +0.76 (p 0.000, 20/20 +)   untrained r +0.51   trained vs untrained p 0.001
+
+  delay 50 ms   GRU+MLP      trained r +0.66 (p 0.000, 20/20 +)   untrained r +0.64   trained vs untrained p 0.701
+
+  delay 50 ms   GRU+lin      trained r +0.60 (p 0.000, 20/20 +)   untrained r +0.64   trained vs untrained p 0.312
+
+  delay 50 ms   vanilla RNN  trained r +0.57 (p 0.000, 20/20 +)   untrained r +0.67   trained vs untrained p 0.105
+
+  delay 50 ms   MLP          trained r +0.44 (p 0.000, 20/20 +)   untrained r +0.73   trained vs untrained p 0.000
+
+  cue only      GRU+MLP      trained r -0.07 (p 0.268, 8/20 +)   untrained r -0.01   trained vs untrained p 0.985
+
+  cue only      GRU+lin      trained r -0.25 (p 0.000, 3/20 +)   untrained r -0.01   trained vs untrained p 0.053
+
+  cue only      vanilla RNN  trained r -0.09 (p 0.148, 7/20 +)   untrained r +0.02   trained vs untrained p 0.165
+
+
+
+R²_skew: M1 per mouse 0.722 0.807 0.696 0.734 0.667 0.48   | kinematics vs M1 r -0.40
+
+  delay 25 ms   GRU+MLP      trained r -0.01 (p 0.929, 8/20 +)   untrained r -0.16   trained vs untrained p 0.133
+
+  delay 25 ms   GRU+lin      trained r -0.30 (p 0.001, 3/20 +)   untrained r -0.16   trained vs untrained p 0.165
+
+  delay 25 ms   vanilla RNN  trained r -0.27 (p 0.007, 3/20 +)   untrained r +0.37   trained vs untrained p 0.000
+
+  delay 25 ms   MLP          trained r -0.64 (p 0.000, 1/20 +)   untrained r +0.11   trained vs untrained p 0.000
+
+  delay 50 ms   GRU+MLP      trained r -0.52 (p 0.000, 0/20 +)   untrained r -0.29   trained vs untrained p 0.009
+
+  delay 50 ms   GRU+lin      trained r -0.54 (p 0.000, 0/20 +)   untrained r -0.29   trained vs untrained p 0.011
+
+  delay 50 ms   vanilla RNN  trained r -0.18 (p 0.014, 4/20 +)   untrained r +0.13   trained vs untrained p 0.019
+
+  delay 50 ms   MLP          trained r -0.48 (p 0.000, 0/20 +)   untrained r -0.09   trained vs untrained p 0.000
+
+  cue only      GRU+MLP      trained r -0.34 (p 0.000, 2/20 +)   untrained r +0.17   trained vs untrained p 0.004
+
+  cue only      GRU+lin      trained r -0.18 (p 0.023, 5/20 +)   untrained r +0.17   trained vs untrained p 0.014
+
+  cue only      vanilla RNN  trained r -0.50 (p 0.000, 3/20 +)   untrained r +0.07   trained vs untrained p 0.000
+
+
+
+Antisymmetry: M1 per mouse 0.933 0.923 0.866 0.901 0.838 0.715   | kinematics vs M1 r -0.40
+
+  delay 25 ms   GRU+MLP      trained r +0.11 (p 0.127, 13/20 +)   untrained r -0.38   trained vs untrained p 0.002
+
+  delay 25 ms   GRU+lin      trained r -0.37 (p 0.000, 2/20 +)   untrained r -0.38   trained vs untrained p 0.985
+
+  delay 25 ms   vanilla RNN  trained r -0.23 (p 0.006, 4/20 +)   untrained r +0.17   trained vs untrained p 0.000
+
+  delay 25 ms   MLP          trained r -0.50 (p 0.000, 1/20 +)   untrained r -0.21   trained vs untrained p 0.001
+
+  delay 50 ms   GRU+MLP      trained r -0.15 (p 0.077, 6/20 +)   untrained r -0.24   trained vs untrained p 0.409
+
+  delay 50 ms   GRU+lin      trained r -0.44 (p 0.000, 1/20 +)   untrained r -0.24   trained vs untrained p 0.009
+
+  delay 50 ms   vanilla RNN  trained r -0.48 (p 0.000, 1/20 +)   untrained r -0.08   trained vs untrained p 0.007
+
+  delay 50 ms   MLP          trained r -0.35 (p 0.000, 1/20 +)   untrained r -0.17   trained vs untrained p 0.004
+
+  cue only      GRU+MLP      trained r -0.36 (p 0.001, 4/20 +)   untrained r -0.03   trained vs untrained p 0.006
+
+  cue only      GRU+lin      trained r -0.46 (p 0.000, 3/20 +)   untrained r -0.03   trained vs untrained p 0.001
+
+  cue only      vanilla RNN  trained r -0.29 (p 0.003, 4/20 +)   untrained r -0.06   trained vs untrained p 0.053
+
+

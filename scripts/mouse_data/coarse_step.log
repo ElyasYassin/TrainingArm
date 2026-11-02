@@ -1,0 +1,83 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+   x1|fb50only|rnn|trained done
+   x1|fb50only|rnn|untrained done
+   x1|fb50only|gru_linear|trained done
+   x1|fb50only|pure_rnn|trained done
+   x1|fb50only|pure_rnn|untrained done
+   x1|fb50only|lstm|trained done
+   x1|fb50only|lstm|untrained done
+   x1|fb50only|mlp|trained done
+   x1|fb50only|mlp|untrained done
+   x1|cue|rnn|trained done
+   x1|cue|rnn|untrained done
+   x1|cue|gru_linear|trained done
+   x1|cue|pure_rnn|trained done
+   x1|cue|pure_rnn|untrained done
+   x1|cue|lstm|trained done
+   x1|cue|lstm|untrained done
+   x2|fb50only|rnn|trained done
+   x2|fb50only|rnn|untrained done
+   x2|fb50only|gru_linear|trained done
+   x2|fb50only|pure_rnn|trained done
+   x2|fb50only|pure_rnn|untrained done
+   x2|fb50only|lstm|trained done
+   x2|fb50only|lstm|untrained done
+   x2|fb50only|mlp|trained done
+   x2|fb50only|mlp|untrained done
+   x2|cue|rnn|trained done
+   x2|cue|rnn|untrained done
+   x2|cue|gru_linear|trained done
+   x2|cue|pure_rnn|trained done
+   x2|cue|pure_rnn|untrained done
+   x2|cue|lstm|trained done
+   x2|cue|lstm|untrained done
+   x4|fb50only|rnn|trained done
+   x4|fb50only|rnn|untrained done
+   x4|fb50only|gru_linear|trained done
+   x4|fb50only|pure_rnn|trained done
+   x4|fb50only|pure_rnn|untrained done
+   x4|fb50only|lstm|trained done
+   x4|fb50only|lstm|untrained done
+   x4|fb50only|mlp|trained done
+   x4|fb50only|mlp|untrained done
+   x4|cue|rnn|trained done
+   x4|cue|rnn|untrained done
+   x4|cue|gru_linear|trained done
+   x4|cue|pure_rnn|trained done
+   x4|cue|pure_rnn|untrained done
+   x4|cue|lstm|trained done
+   x4|cue|lstm|untrained done
+
+M1 tangling median 0.066
+
+fb50only: tangling (median over seeds of median over mice) | test R2
+                                   x1                    x2                    x4   x1 sub2   x1 sub4
+   GRU+MLP       0.132 (u 0.317) R2 0.41  0.089 (u 0.185) R2 0.38  0.086 (u 0.100) R2 0.41     0.135     0.146
+   GRU+lin       0.137 (u nan) R2 0.40  0.092 (u nan) R2 0.38  0.080 (u nan) R2 0.41     0.137     0.149
+   vanilla RNN   0.188 (u 0.444) R2 0.39  0.136 (u 0.465) R2 0.37  0.098 (u 0.274) R2 0.40     0.185     0.200
+   LSTM          0.133 (u 0.314) R2 0.38  0.102 (u 0.181) R2 0.35  0.098 (u 0.102) R2 0.39     0.132     0.128
+   MLP           0.277 (u 0.437) R2 0.39  0.240 (u 0.559) R2 0.35  0.191 (u 0.334) R2 0.37     0.241     0.224
+
+cue: tangling (median over seeds of median over mice) | test R2
+                                   x1                    x2                    x4   x1 sub2   x1 sub4
+   GRU+MLP       0.052 (u 2.298) R2 0.36  0.058 (u 0.587) R2 0.35  0.071 (u 0.044) R2 0.37     0.051     0.043
+   GRU+lin       0.051 (u nan) R2 0.34  0.058 (u nan) R2 0.36  0.066 (u nan) R2 0.37     0.050     0.041
+   vanilla RNN   1.474 (u 1.306) R2 0.23  0.304 (u 0.658) R2 0.31  0.046 (u 0.854) R2 0.29     1.469     0.421
+   LSTM          0.056 (u 2.221) R2 0.31  0.049 (u 0.628) R2 0.33  0.046 (u 0.046) R2 0.36     0.055     0.051
+
+PRE-SPECIFIED: delay 50, log tangling ratio vanilla / GRU+MLP, paired by seed
+           fb50only  x2 vs x1: ratio 1.49 -> 1.50  shrank in 8/20  p 0.62   | vs processing control x1sub2 (ratio 1.45): shrank 8/20 p 0.33
+   PRIMARY fb50only  x4 vs x1: ratio 1.49 -> 1.13  shrank in 17/20  p 0.0073   | vs processing control x1sub4 (ratio 1.48): shrank 15/20 p 0.064
+           cue       x2 vs x1: ratio 26.01 -> 4.84  shrank in 20/20  p 1.9e-06   | vs processing control x1sub2 (ratio 27.18): shrank 20/20 p 1.9e-06
+           cue       x4 vs x1: ratio 26.01 -> 0.62  shrank in 20/20  p 1.9e-06   | vs processing control x1sub4 (ratio 9.91): shrank 19/20 p 3.8e-06
+
+SECONDARY: cue-only test R2, vanilla - GRU+MLP (paired by seed)
+   x1: vanilla 0.233  GRU 0.358  gap -0.122
+   x2: vanilla 0.307  GRU 0.353  gap -0.053
+   x4: vanilla 0.291  GRU 0.375  gap -0.084

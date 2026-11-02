@@ -1,0 +1,235 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+90 tests; fold-distance from M1 (1.00 = equal to M1), untrained -> trained
+
+
+
+Tangling (Russo)
+
+  kin-driven (0 ms) GRU+MLP      x  6.03 -> x  5.68   closer 12/20 seeds, 4/6 mice   p_holm 1.0e+00  n.s.
+
+  kin-driven (0 ms) GRU+lin      x  6.03 -> x  7.74   closer  1/20 seeds, 0/6 mice   p_holm 2.3e-04  further
+
+  kin-driven (0 ms) vanilla RNN  x  9.01 -> x  9.56   closer  7/20 seeds, 1/6 mice   p_holm 1.0e+00  n.s.
+
+  kin-driven (0 ms) MLP          x  6.45 -> x  3.91   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       GRU+MLP      x  4.76 -> x  3.10   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       GRU+lin      x  4.76 -> x  2.84   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       vanilla RNN  x  8.76 -> x  3.84   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       MLP          x 11.27 -> x  4.95   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       GRU+MLP      x  4.60 -> x  2.55   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       GRU+lin      x  4.60 -> x  2.37   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       vanilla RNN  x  6.72 -> x  3.42   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       MLP          x  7.15 -> x  6.27   closer 19/20 seeds, 4/6 mice   p_holm 2.1e-03  closer
+
+  cue only          GRU+MLP      x 35.78 -> x  1.46   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          GRU+lin      x 35.78 -> x  1.97   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          vanilla RNN  x 19.59 -> x  6.69   closer 19/20 seeds, 6/6 mice   p_holm 1.8e-04  closer
+
+
+
+Net turns
+
+  kin-driven (0 ms) GRU+MLP      x  1.13 -> x  1.11   closer 15/20 seeds, 2/6 mice   p_holm 4.6e-01  n.s.
+
+  kin-driven (0 ms) GRU+lin      x  1.13 -> x  1.16   closer  6/20 seeds, 2/6 mice   p_holm 2.9e-01  n.s.
+
+  kin-driven (0 ms) vanilla RNN  x  1.13 -> x  1.10   closer 14/20 seeds, 4/6 mice   p_holm 6.4e-01  n.s.
+
+  kin-driven (0 ms) MLP          x  1.12 -> x  1.10   closer 18/20 seeds, 4/6 mice   p_holm 3.6e-04  closer
+
+  delay 25 ms       GRU+MLP      x  1.29 -> x  1.10   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       GRU+lin      x  1.29 -> x  1.16   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       vanilla RNN  x  1.30 -> x  1.13   closer 19/20 seeds, 6/6 mice   p_holm 1.8e-04  closer
+
+  delay 25 ms       MLP          x  1.27 -> x  1.11   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       GRU+MLP      x  1.31 -> x  1.09   closer 20/20 seeds, 5/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       GRU+lin      x  1.31 -> x  1.13   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       vanilla RNN  x  1.32 -> x  1.15   closer 19/20 seeds, 6/6 mice   p_holm 1.8e-04  closer
+
+  delay 50 ms       MLP          x  1.28 -> x  1.11   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          GRU+MLP      x  1.11 -> x  1.07   closer 20/20 seeds, 4/6 mice   p_holm 1.7e-04  closer
+
+  cue only          GRU+lin      x  1.11 -> x  1.06   closer 19/20 seeds, 4/6 mice   p_holm 6.7e-04  closer
+
+  cue only          vanilla RNN  x  1.13 -> x  1.11   closer 13/20 seeds, 3/6 mice   p_holm 1.0e+00  n.s.
+
+
+
+R²_skew
+
+  kin-driven (0 ms) GRU+MLP      x  1.55 -> x  1.91   closer  1/20 seeds, 0/6 mice   p_holm 8.3e-04  further
+
+  kin-driven (0 ms) GRU+lin      x  1.55 -> x  2.73   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) vanilla RNN  x  1.81 -> x  4.92   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) MLP          x  2.23 -> x  1.76   closer 19/20 seeds, 6/6 mice   p_holm 1.8e-04  closer
+
+  delay 25 ms       GRU+MLP      x  1.78 -> x  1.83   closer  8/20 seeds, 2/6 mice   p_holm 1.0e+00  n.s.
+
+  delay 25 ms       GRU+lin      x  1.78 -> x  1.82   closer  7/20 seeds, 1/6 mice   p_holm 1.0e+00  n.s.
+
+  delay 25 ms       vanilla RNN  x  2.38 -> x  2.12   closer 17/20 seeds, 5/6 mice   p_holm 9.1e-03  closer
+
+  delay 25 ms       MLP          x  3.83 -> x  3.42   closer 13/20 seeds, 5/6 mice   p_holm 2.9e-01  n.s.
+
+  delay 50 ms       GRU+MLP      x  1.74 -> x  1.49   closer 19/20 seeds, 5/6 mice   p_holm 1.8e-04  closer
+
+  delay 50 ms       GRU+lin      x  1.74 -> x  1.52   closer 18/20 seeds, 5/6 mice   p_holm 3.3e-03  closer
+
+  delay 50 ms       vanilla RNN  x  1.91 -> x  1.76   closer 14/20 seeds, 3/6 mice   p_holm 1.0e+00  n.s.
+
+  delay 50 ms       MLP          x  2.66 -> x  2.38   closer 17/20 seeds, 5/6 mice   p_holm 1.3e-03  closer
+
+  cue only          GRU+MLP      x  2.18 -> x  1.64   closer 19/20 seeds, 6/6 mice   p_holm 2.3e-04  closer
+
+  cue only          GRU+lin      x  2.18 -> x  1.36   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          vanilla RNN  x  1.97 -> x  1.57   closer 19/20 seeds, 6/6 mice   p_holm 6.7e-04  closer
+
+
+
+Complex-eig
+
+  kin-driven (0 ms) GRU+MLP      x  1.53 -> x  2.47   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) GRU+lin      x  1.53 -> x  3.26   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) vanilla RNN  x  2.37 -> x  3.76   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) MLP          x  1.82 -> x  1.90   closer  7/20 seeds, 2/6 mice   p_holm 5.7e-01  n.s.
+
+  delay 25 ms       GRU+MLP      x  1.16 -> x  1.35   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  delay 25 ms       GRU+lin      x  1.16 -> x  1.41   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  delay 25 ms       vanilla RNN  x  1.93 -> x  1.43   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       MLP          x  1.64 -> x  1.44   closer 18/20 seeds, 5/6 mice   p_holm 6.7e-04  closer
+
+  delay 50 ms       GRU+MLP      x  1.13 -> x  1.14   closer  7/20 seeds, 3/6 mice   p_holm 1.0e+00  n.s.
+
+  delay 50 ms       GRU+lin      x  1.13 -> x  1.24   closer  0/20 seeds, 1/6 mice   p_holm 1.7e-04  further
+
+  delay 50 ms       vanilla RNN  x  1.40 -> x  1.30   closer 14/20 seeds, 5/6 mice   p_holm 7.7e-02  n.s.
+
+  delay 50 ms       MLP          x  1.36 -> x  1.26   closer 18/20 seeds, 5/6 mice   p_holm 8.3e-04  closer
+
+  cue only          GRU+MLP      x  2.57 -> x  1.75   closer 19/20 seeds, 6/6 mice   p_holm 8.3e-04  closer
+
+  cue only          GRU+lin      x  2.57 -> x  1.64   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          vanilla RNN  x  4.83 -> x  1.40   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+
+
+Antisymmetry
+
+  kin-driven (0 ms) GRU+MLP      x  1.68 -> x  2.36   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) GRU+lin      x  1.68 -> x  2.84   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) vanilla RNN  x  2.48 -> x  4.90   closer  0/20 seeds, 0/6 mice   p_holm 1.7e-04  further
+
+  kin-driven (0 ms) MLP          x  1.85 -> x  2.20   closer  4/20 seeds, 1/6 mice   p_holm 1.1e-02  further
+
+  delay 25 ms       GRU+MLP      x  1.40 -> x  1.28   closer 19/20 seeds, 5/6 mice   p_holm 1.8e-04  closer
+
+  delay 25 ms       GRU+lin      x  1.40 -> x  1.37   closer 13/20 seeds, 4/6 mice   p_holm 1.0e+00  n.s.
+
+  delay 25 ms       vanilla RNN  x  2.11 -> x  1.36   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       MLP          x  1.78 -> x  1.53   closer 18/20 seeds, 6/6 mice   p_holm 3.6e-04  closer
+
+  delay 50 ms       GRU+MLP      x  1.37 -> x  1.12   closer 20/20 seeds, 5/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       GRU+lin      x  1.37 -> x  1.16   closer 20/20 seeds, 5/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       vanilla RNN  x  1.56 -> x  1.23   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       MLP          x  1.57 -> x  1.23   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          GRU+MLP      x  1.77 -> x  1.95   closer  8/20 seeds, 1/6 mice   p_holm 8.3e-01  n.s.
+
+  cue only          GRU+lin      x  1.77 -> x  1.72   closer 12/20 seeds, 4/6 mice   p_holm 1.0e+00  n.s.
+
+  cue only          vanilla RNN  x  4.37 -> x  1.38   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+
+
+Circulation
+
+  kin-driven (0 ms) GRU+MLP      x  1.12 -> x  1.12   closer 14/20 seeds, 4/6 mice   p_holm 5.8e-01  n.s.
+
+  kin-driven (0 ms) GRU+lin      x  1.12 -> x  1.16   closer  4/20 seeds, 2/6 mice   p_holm 1.1e-01  n.s.
+
+  kin-driven (0 ms) vanilla RNN  x  1.13 -> x  1.08   closer 17/20 seeds, 3/6 mice   p_holm 8.4e-02  n.s.
+
+  kin-driven (0 ms) MLP          x  1.12 -> x  1.10   closer 18/20 seeds, 4/6 mice   p_holm 6.7e-04  closer
+
+  delay 25 ms       GRU+MLP      x  1.24 -> x  1.11   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 25 ms       GRU+lin      x  1.24 -> x  1.15   closer 19/20 seeds, 5/6 mice   p_holm 3.6e-04  closer
+
+  delay 25 ms       vanilla RNN  x  1.18 -> x  1.13   closer 15/20 seeds, 5/6 mice   p_holm 3.6e-01  n.s.
+
+  delay 25 ms       MLP          x  1.09 -> x  1.13   closer  5/20 seeds, 2/6 mice   p_holm 1.7e-01  n.s.
+
+  delay 50 ms       GRU+MLP      x  1.29 -> x  1.09   closer 20/20 seeds, 5/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       GRU+lin      x  1.29 -> x  1.13   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  delay 50 ms       vanilla RNN  x  1.26 -> x  1.15   closer 19/20 seeds, 6/6 mice   p_holm 4.0e-03  closer
+
+  delay 50 ms       MLP          x  1.17 -> x  1.11   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          GRU+MLP      x  1.16 -> x  1.06   closer 20/20 seeds, 6/6 mice   p_holm 1.7e-04  closer
+
+  cue only          GRU+lin      x  1.16 -> x  1.06   closer 19/20 seeds, 6/6 mice   p_holm 1.8e-04  closer
+
+  cue only          vanilla RNN  x  1.36 -> x  1.10   closer 19/20 seeds, 6/6 mice   p_holm 1.0e-03  closer
+
+
+
+Count of significant 'closer' / 'further' per condition x metric:
+
+  kin-driven (0 ms)  Tangling 1c/1f/4  Net 1c/0f/4  R²_skew 1c/3f/4  Complex-eig 0c/3f/4  Antisymmetry 0c/4f/4  Circulation 1c/0f/4
+
+  delay 25 ms        Tangling 4c/0f/4  Net 4c/0f/4  R²_skew 1c/0f/4  Complex-eig 2c/2f/4  Antisymmetry 3c/0f/4  Circulation 2c/0f/4
+
+  delay 50 ms        Tangling 4c/0f/4  Net 4c/0f/4  R²_skew 3c/0f/4  Complex-eig 1c/1f/4  Antisymmetry 4c/0f/4  Circulation 4c/0f/4
+
+  cue only           Tangling 3c/0f/3  Net 2c/0f/3  R²_skew 3c/0f/3  Complex-eig 3c/0f/3  Antisymmetry 1c/0f/3  Circulation 3c/0f/3
+
+saved training_toward_m1.png/.svg
+
+

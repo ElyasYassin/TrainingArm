@@ -1,0 +1,109 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+1) Q(t) vs muscles, per time point (reach-averaged, per mouse; mean over mice)
+
+   system                          frac t below muscles   median log2(Q/Qmus)
+
+   M1                                              1.00                 -3.50   per mouse below: 1.00 1.00 1.00 1.00 1.00 1.00
+
+   M1_shuffle                                      0.99                 -2.49
+
+   kinematics                                      0.47                 -0.01
+
+
+
+   network                         trained below   untr  trained log2   untr   p_holm
+
+   kin-driven GRU+MLP                       0.77   0.76         -0.80  -0.75  4.1e-01
+
+   kin-driven GRU+lin                       0.62   0.76         -0.29  -0.75  2.9e-05
+
+   kin-driven vanilla RNN                   0.52   0.56         +0.02  -0.18  1.4e-03
+
+   kin-driven MLP                           0.97   0.81         -1.19  -0.84  2.9e-05
+
+   delay 25 GRU+MLP                         0.84   0.77         -1.53  -0.94  2.9e-05
+
+   delay 25 GRU+lin                         0.84   0.77         -1.62  -0.94  2.9e-05
+
+   delay 25 vanilla RNN                     0.80   0.59         -1.26  -0.30  2.9e-05
+
+   delay 25 MLP                             0.74   0.47         -0.85  +0.04  2.9e-05
+
+   delay 50 GRU+MLP                         0.81   0.74         -1.65  -0.85  2.9e-05
+
+   delay 50 GRU+lin                         0.82   0.74         -1.83  -0.85  2.9e-05
+
+   delay 50 vanilla RNN                     0.77   0.63         -1.37  -0.42  2.9e-05
+
+   delay 50 MLP                             0.64   0.58         -0.52  -0.29  8.0e-05
+
+   cue only GRU+MLP                         1.00   0.04         -3.74  +1.78  2.9e-05
+
+   cue only GRU+lin                         1.00   0.04         -4.03  +1.78  2.9e-05
+
+   cue only vanilla RNN                     0.65   0.17         -0.50  +0.85  2.9e-05
+
+
+
+2) Q(t) time-course correlation with M1 (Spearman over 50 time points, same mouse; mean over mice)
+
+   M1 leave-one-mouse-out ceiling: +0.41
+
+   kinematics                    -0.16
+
+   muscles                       -0.14
+
+   M1_shuffle                    +0.38
+
+
+
+   network                         trained   untr   p_holm  vs LOO-M1
+
+   kin-driven GRU+MLP                -0.12  -0.26  4.0e-05      -0.16
+
+   kin-driven GRU+lin                -0.12  -0.26  2.9e-05      -0.12
+
+   kin-driven vanilla RNN            -0.10  -0.28  3.1e-05      -0.08
+
+   kin-driven MLP                    -0.18  -0.27  5.7e-05      -0.53
+
+   delay 25 GRU+MLP                  +0.08  -0.05  2.9e-05      +0.20
+
+   delay 25 GRU+lin                  +0.04  -0.05  1.9e-03      +0.13
+
+   delay 25 vanilla RNN              +0.06  -0.22  2.9e-05      +0.22
+
+   delay 25 MLP                      -0.05  -0.21  2.9e-05      -0.01
+
+   delay 50 GRU+MLP                  +0.11  -0.01  2.9e-05      +0.36
+
+   delay 50 GRU+lin                  +0.13  -0.01  2.9e-05      +0.33
+
+   delay 50 vanilla RNN              +0.12  -0.05  2.9e-05      +0.25
+
+   delay 50 MLP                      +0.02  +0.01  8.3e-01      +0.26
+
+   cue only GRU+MLP                  +0.08  +0.12  8.3e-01      +0.30
+
+   cue only GRU+lin                  +0.09  +0.12  8.3e-01      +0.29
+
+   cue only vanilla RNN              -0.12  +0.03  1.3e-03      -0.08
+
+
+
+saved figures_mouse_ephys/tangling_principle.png/.svg
+
+

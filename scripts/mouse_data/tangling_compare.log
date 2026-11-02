@@ -1,0 +1,123 @@
+M1 + shuffles ...
+   kin done
+   fb25only done
+   fb50only done
+   fb100only done
+   fb150only done
+   cue done
+
+============================================================================================
+TANGLING of reach-averaged trajectories (median of Q(t); median over 6 mice)
+============================================================================================
+  M1 raw                          0.066   shuffle    0.130   beats shuffle in 6/6 mice
+  M1 softnorm                     0.077   shuffle    0.116   beats shuffle in 6/6 mice
+  muscles                         0.676   (p90 1.137)
+  kinematics                      0.709   (p90 1.495)
+  kin|trained|rnn                 0.309   (p90 0.498)
+  kin|trained|gru_linear          0.423   (p90 0.660)
+  kin|trained|pure_rnn            0.679   (p90 1.386)
+  kin|trained|mlp                 0.259   (p90 0.796)
+  kin|untrained|rnn               0.386   (p90 0.668)
+  kin|untrained|pure_rnn          0.580   (p90 0.860)
+  kin|untrained|mlp               0.449   (p90 0.842)
+  fb25only|trained|rnn            0.199   (p90 1.010)
+  fb25only|trained|gru_linear     0.181   (p90 0.774)
+  fb25only|trained|pure_rnn       0.247   (p90 1.010)
+  fb25only|trained|mlp            0.301   (p90 4.420)
+  fb25only|trained|lstm           0.218   (p90 1.132)
+  fb25only|untrained|rnn          0.317   (p90 0.928)
+  fb25only|untrained|pure_rnn     0.620   (p90 1.262)
+  fb25only|untrained|mlp          0.662   (p90 2.598)
+  fb25only|untrained|lstm         0.307   (p90 0.919)
+  fb50only|trained|rnn            0.130   (p90 0.518)
+  fb50only|trained|gru_linear     0.134   (p90 0.532)
+  fb50only|trained|pure_rnn       0.193   (p90 1.297)
+  fb50only|trained|mlp            0.279   (p90 1.460)
+  fb50only|trained|lstm           0.129   (p90 0.341)
+  fb50only|untrained|rnn          0.321   (p90 1.645)
+  fb50only|untrained|pure_rnn     0.434   (p90 1.628)
+  fb50only|untrained|mlp          0.421   (p90 2.157)
+  fb50only|untrained|lstm         0.312   (p90 1.641)
+  fb100only|trained|rnn           0.143   (p90 0.707)
+  fb100only|trained|gru_linear    0.105   (p90 0.450)
+  fb100only|trained|pure_rnn      0.239   (p90 2.394)
+  fb100only|trained|mlp           0.333   (p90 3.085)
+  fb100only|trained|lstm          0.107   (p90 0.343)
+  fb100only|untrained|rnn         0.422   (p90 2.584)
+  fb100only|untrained|pure_rnn    0.795   (p90 6.155)
+  fb100only|untrained|mlp         0.711   (p90 5.237)
+  fb100only|untrained|lstm        0.399   (p90 2.629)
+  fb150only|trained|rnn           0.178   (p90 0.658)
+  fb150only|trained|gru_linear    0.245   (p90 0.677)
+  fb150only|trained|pure_rnn      0.732   (p90 1.656)
+  fb150only|trained|mlp           0.857   (p90 1.711)
+  fb150only|trained|lstm          0.239   (p90 0.428)
+  fb150only|untrained|rnn         0.941   (p90 2.086)
+  fb150only|untrained|pure_rnn    0.944   (p90 2.256)
+  fb150only|untrained|mlp         1.322   (p90 2.894)
+  fb150only|untrained|lstm        0.939   (p90 2.077)
+  cue|trained|rnn                 0.052   (p90 0.118)
+  cue|trained|gru_linear          0.051   (p90 0.109)
+  cue|trained|pure_rnn            1.647   (p90 2.091)
+  cue|untrained|rnn               2.314   (p90 2.504)
+  cue|untrained|pure_rnn          1.304   (p90 1.306)
+
+Paired by mouse vs M1 raw (positive = more tangled than M1):
+  muscles                      median diff   +0.606   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kinematics                   median diff   +0.652   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kin|trained|rnn              median diff   +0.252   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kin|trained|gru_linear       median diff   +0.356   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kin|trained|pure_rnn         median diff   +0.605   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kin|trained|mlp              median diff   +0.202   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kin|untrained|rnn            median diff   +0.334   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kin|untrained|pure_rnn       median diff   +0.523   more tangled in 6/6 mice   Wilcoxon p 0.031
+  kin|untrained|mlp            median diff   +0.378   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|trained|rnn         median diff   +0.139   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|trained|gru_linear  median diff   +0.121   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|trained|pure_rnn    median diff   +0.190   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|trained|mlp         median diff   +0.229   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|trained|lstm        median diff   +0.153   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|untrained|rnn       median diff   +0.260   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|untrained|pure_rnn  median diff   +0.547   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|untrained|mlp       median diff   +0.604   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb25only|untrained|lstm      median diff   +0.250   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|trained|rnn         median diff   +0.064   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|trained|gru_linear  median diff   +0.071   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|trained|pure_rnn    median diff   +0.128   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|trained|mlp         median diff   +0.209   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|trained|lstm        median diff   +0.059   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|untrained|rnn       median diff   +0.259   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|untrained|pure_rnn  median diff   +0.384   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|untrained|mlp       median diff   +0.363   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb50only|untrained|lstm      median diff   +0.255   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|trained|rnn        median diff   +0.072   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|trained|gru_linear median diff   +0.037   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|trained|pure_rnn   median diff   +0.175   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|trained|mlp        median diff   +0.271   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|trained|lstm       median diff   +0.045   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|untrained|rnn      median diff   +0.359   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|untrained|pure_rnn median diff   +0.739   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|untrained|mlp      median diff   +0.652   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb100only|untrained|lstm     median diff   +0.342   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|trained|rnn        median diff   +0.105   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|trained|gru_linear median diff   +0.174   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|trained|pure_rnn   median diff   +0.652   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|trained|mlp        median diff   +0.774   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|trained|lstm       median diff   +0.168   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|untrained|rnn      median diff   +0.875   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|untrained|pure_rnn median diff   +0.877   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|untrained|mlp      median diff   +1.242   more tangled in 6/6 mice   Wilcoxon p 0.031
+  fb150only|untrained|lstm     median diff   +0.892   more tangled in 6/6 mice   Wilcoxon p 0.031
+  cue|trained|rnn              median diff   -0.010   more tangled in 1/6 mice   Wilcoxon p 0.094
+  cue|trained|gru_linear       median diff   -0.011   more tangled in 1/6 mice   Wilcoxon p 0.094
+  cue|trained|pure_rnn         median diff   +1.577   more tangled in 6/6 mice   Wilcoxon p 0.031
+  cue|untrained|rnn            median diff   +2.248   more tangled in 6/6 mice   Wilcoxon p 0.031
+  cue|untrained|pure_rnn       median diff   +1.248   more tangled in 6/6 mice   Wilcoxon p 0.031
+Traceback (most recent call last):
+  File "tangling_compare.py", line 249, in <module>
+    main()
+  File "tangling_compare.py", line 187, in main
+    figure(res, mice)
+  File "tangling_compare.py", line 220, in figure
+    else {"rnn": "#2b8cbe", "gru_linear": "#4fa3d1", "pure_rnn": "#8c6bb1",
+KeyError: 'lstm'

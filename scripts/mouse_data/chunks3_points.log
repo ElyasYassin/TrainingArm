@@ -1,0 +1,26 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+8 mice, 63 systems, K=3
+  M49: 14 reaches -> 4 blocks
+  M56: 28 reaches -> 9 blocks
+  M58: 22 reaches -> 7 blocks
+  M59: 25 reaches -> 8 blocks
+  M97: 24 reaches -> 8 blocks
+  M159: 3 reaches -> 1 blocks
+  M164: 7 reaches -> 2 blocks
+  M271: 90 reaches -> 30 blocks
+  M49 done (4 blocks so far)
+  M56 done (13 blocks so far)
+  M58 done (20 blocks so far)
+  M59 done (28 blocks so far)
+  M97 done (36 blocks so far)
+  M159 done (37 blocks so far)
+  M164 done (39 blocks so far)
+  M271 done (69 blocks so far)
+
+Wrote chunks3_points.pkl: 69 blocks from 8 mice

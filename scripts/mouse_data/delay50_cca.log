@@ -1,0 +1,38 @@
+   M1 cut|20|onset prepared
+   M1 cut|20|warp prepared
+   M1 cut|30|onset prepared
+   M1 cut|30|warp prepared
+   M1 cut|40|onset prepared
+   M1 cut|40|warp prepared
+   M1 pad|20|onset prepared
+   M1 pad|20|warp prepared
+   M1 pad|30|onset prepared
+   M1 pad|30|warp prepared
+   M1 pad|40|onset prepared
+   M1 pad|40|warp prepared
+kinematics done: cca_full +0.325  cca_resid +0.211  rsa +0.089  rsa_partial +0.010  plane +0.052
+   rnn|trained            (377s)  cca_full +0.354  cca_resid +0.224  rsa +0.068  rsa_partial -0.013  plane +0.046
+   rnn|untrained          (348s)  cca_full +0.274  cca_resid +0.207  rsa +0.063  rsa_partial -0.047  plane +0.039
+   gru_linear|trained     (225s)  cca_full +0.356  cca_resid +0.233  rsa +0.067  rsa_partial -0.013  plane +0.044
+   lstm|trained           (238s)  cca_full +0.344  cca_resid +0.207  rsa +0.061  rsa_partial -0.019  plane +0.037
+   lstm|untrained         (251s)  cca_full +0.273  cca_resid +0.208  rsa +0.065  rsa_partial -0.044  plane +0.040
+   pure_rnn|trained       (239s)  cca_full +0.338  cca_resid +0.199  rsa +0.061  rsa_partial -0.028  plane +0.042
+   pure_rnn|untrained     (218s)  cca_full +0.267  cca_resid +0.183  rsa +0.058  rsa_partial -0.049  plane +0.034
+   mlp|trained            (359s)  cca_full +0.343  cca_resid +0.202  rsa +0.090  rsa_partial +0.019  plane +0.028
+   mlp|untrained          (662s)  cca_full +0.269  cca_resid +0.175  rsa +0.063  rsa_partial -0.042  plane +0.050
+
+=== default M1 (cut|20|onset) ===
+GRU+MLP      cca_full +0.354/+0.274  cca_resid +0.224/+0.207  rsa +0.068/+0.063  rsa_partial -0.013/-0.047  plane +0.046/+0.039
+GRU+lin      cca_full +0.356/+0.274  cca_resid +0.233/+0.207  rsa +0.067/+0.063  rsa_partial -0.013/-0.047  plane +0.044/+0.039
+LSTM         cca_full +0.344/+0.273  cca_resid +0.207/+0.208  rsa +0.061/+0.065  rsa_partial -0.019/-0.044  plane +0.037/+0.040
+vanilla RNN  cca_full +0.338/+0.267  cca_resid +0.199/+0.183  rsa +0.061/+0.058  rsa_partial -0.028/-0.049  plane +0.042/+0.034
+MLP          cca_full +0.343/+0.269  cca_resid +0.202/+0.175  rsa +0.090/+0.063  rsa_partial +0.019/-0.042  plane +0.028/+0.050
+kinematics   cca_full +0.325  cca_resid +0.211  rsa +0.089  rsa_partial +0.010  plane +0.052
+CCA shuffle (GRU+MLP): full 0.310 resid 0.203; kin full shuf 0.287 resid shuf 0.181
+
+=== across 12 M1 versions: # versions where Holm p<.05 (direction) ===
+CV-CCA full        | GRU+MLP >shuf  9  tr>un 12  >kin 12 <kin  0 | GRU+lin >shuf 11  tr>un 12  >kin 12 <kin  0 | LSTM    >shuf  8  tr>un 12  >kin 12 <kin  0 | vanilla >shuf  6  tr>un 12  >kin 11 <kin  0 | MLP     >shuf 11  tr>un 12  >kin 11 <kin  0
+CV-CCA residual    | GRU+MLP >shuf 12  tr>un 12  >kin 11 <kin  0 | GRU+lin >shuf 12  tr>un 12  >kin 11 <kin  0 | LSTM    >shuf 12  tr>un  1  >kin  2 <kin  2 | vanilla >shuf 12  tr>un 11  >kin  0 <kin  5 | MLP     >shuf 10  tr>un 10  >kin  1 <kin  7
+RSA                | GRU+MLP >shuf  -  tr>un  2  >kin  0 <kin 12 | GRU+lin >shuf  -  tr>un  1  >kin  0 <kin 12 | LSTM    >shuf  -  tr>un  0  >kin  0 <kin 12 | vanilla >shuf  -  tr>un  2  >kin  0 <kin 12 | MLP     >shuf  -  tr>un  8  >kin  6 <kin  0
+RSA | kinematics   | GRU+MLP >shuf  -  tr>un  6  >kin  5 <kin  5 | GRU+lin >shuf  -  tr>un  6  >kin  5 <kin  5 | LSTM    >shuf  -  tr>un  5  >kin  3 <kin  6 | vanilla >shuf  -  tr>un  6  >kin  2 <kin  6 | MLP     >shuf  -  tr>un  8  >kin 11 <kin  0
+jPC plane CCA      | GRU+MLP >shuf  9  tr>un  2  >kin  0 <kin  5 | GRU+lin >shuf 12  tr>un  2  >kin  0 <kin  9 | LSTM    >shuf 12  tr>un  2  >kin  0 <kin 10 | vanilla >shuf 12  tr>un  2  >kin  0 <kin  9 | MLP     >shuf 10  tr>un  1  >kin  0 <kin 12

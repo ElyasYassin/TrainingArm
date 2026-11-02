@@ -1,0 +1,131 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+setting main: delays 4, rank 10
+
+   self-test (R=10): rotated copy 0.000 rad, random 0.472 rad
+
+   0/520
+
+   100/520
+
+   200/520
+
+   300/520
+
+   400/520
+
+   500/520
+
+
+
+=== DSA distance to M1 (same mouse), setting main; radians, lower = more similar dynamics
+
+   M1 vs other mice (ceiling) 0.193   M1 shuffle 0.214   kinematics 0.498   muscles 0.317
+
+   eig distance: other mice 0.106  shuffle 0.122  kinematics 0.350  muscles 0.265
+
+   network                        DSA tr    untr   p_holm   eig tr    untr   p_holm
+
+   kin-driven GRU+MLP              0.286   0.306  9.5e-05    0.154   0.167  2.0e-03
+
+   kin-driven GRU+lin              0.299   0.306  1.8e-01    0.180   0.167  9.5e-03
+
+   kin-driven vanilla RNN          0.297   0.377  2.9e-05    0.189   0.209  2.0e-03
+
+   kin-driven MLP                  0.289   0.388  2.9e-05    0.197   0.229  5.7e-04
+
+   delay 25 GRU+MLP                0.424   0.383  6.7e-04    0.237   0.216  1.3e-03
+
+   delay 25 GRU+lin                0.397   0.383  1.2e-01    0.221   0.216  2.9e-01
+
+   delay 25 vanilla RNN            0.350   0.590  2.9e-05    0.198   0.382  2.9e-05
+
+   delay 25 MLP                    0.549   0.568  8.0e-05    0.314   0.362  2.9e-05
+
+   delay 50 GRU+MLP                0.350   0.354  2.0e-01    0.191   0.197  8.8e-02
+
+   delay 50 GRU+lin                0.332   0.354  2.9e-05    0.184   0.197  7.6e-05
+
+   delay 50 vanilla RNN            0.334   0.488  2.9e-05    0.191   0.297  2.9e-05
+
+   delay 50 MLP                    0.375   0.434  2.9e-05    0.219   0.254  2.9e-05
+
+   cue only GRU+MLP                0.312   0.856  2.9e-05    0.210   0.579  2.9e-05
+
+   cue only GRU+lin                0.303   0.856  2.9e-05    0.188   0.579  2.9e-05
+
+   cue only vanilla RNN            0.374   1.012  2.9e-05    0.230   0.740  2.9e-05
+
+setting nodelay: delays 1, rank 6
+
+   self-test (R=6): rotated copy 0.103 rad, random 0.539 rad
+
+   0/520
+
+   100/520
+
+   200/520
+
+   300/520
+
+   400/520
+
+   500/520
+
+
+
+=== DSA distance to M1 (same mouse), setting nodelay; radians, lower = more similar dynamics
+
+   M1 vs other mice (ceiling) 0.070   M1 shuffle 0.078   kinematics 0.385   muscles 0.323
+
+   eig distance: other mice 0.036  shuffle 0.044  kinematics 0.255  muscles 0.239
+
+   network                        DSA tr    untr   p_holm   eig tr    untr   p_holm
+
+   kin-driven GRU+MLP              0.234   0.362  2.9e-05    0.147   0.142  4.5e-01
+
+   kin-driven GRU+lin              0.286   0.362  2.9e-05    0.187   0.142  2.9e-05
+
+   kin-driven vanilla RNN          0.337   0.455  2.9e-05    0.227   0.255  7.8e-04
+
+   kin-driven MLP                  0.216   0.341  2.9e-05    0.141   0.158  2.9e-03
+
+   delay 25 GRU+MLP                0.102   0.303  2.9e-05    0.066   0.099  2.9e-05
+
+   delay 25 GRU+lin                0.112   0.303  2.9e-05    0.071   0.099  2.9e-05
+
+   delay 25 vanilla RNN            0.106   0.460  2.9e-05    0.071   0.247  2.9e-05
+
+   delay 25 MLP                    0.140   0.413  2.9e-05    0.090   0.174  2.9e-05
+
+   delay 50 GRU+MLP                0.086   0.279  2.9e-05    0.049   0.095  2.9e-05
+
+   delay 50 GRU+lin                0.092   0.279  2.9e-05    0.060   0.095  2.9e-05
+
+   delay 50 vanilla RNN            0.095   0.410  2.9e-05    0.062   0.194  2.9e-05
+
+   delay 50 MLP                    0.089   0.313  2.9e-05    0.056   0.125  2.9e-05
+
+   cue only GRU+MLP                0.122   1.349  2.9e-05    0.103   0.658  2.9e-05
+
+   cue only GRU+lin                0.109   1.349  2.9e-05    0.084   0.658  2.9e-05
+
+   cue only vanilla RNN            0.240   1.355  2.9e-05    0.161   0.953  2.9e-05
+
+
+
+saved figures_mouse_ephys/dsa_m1.png/.svg
+
+

@@ -1,0 +1,46 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+6 mice, 203 reaches, 80 networks
+
+==============================================================================
+BEST SEED vs M1
+==============================================================================
+A  best of 20 seeds, per architecture
+   RNN      seed 42    mean p 0.3922   corrected p 0.8840   (null best-of-20 median 0.2842)
+   GRUlin   seed 11    mean p 0.2895   corrected p 0.4565   (null best-of-20 median 0.3008)
+   pureRNN  seed 42    mean p 0.3617   corrected p 0.8267   (null best-of-20 median 0.2841)
+   MLP      seed 3     mean p 0.1451   corrected p 0.0649   (null best-of-20 median 0.2939)
+B  best of all 80: mlp|3  mean p 0.1451   corrected p 0.2040
+C  2000 random draws of 20: best seed naive mean p < .05 in 0.0% of draws (null rate 0.2%); corrected p < .05 in 0.0%  (median corrected p 0.586)
+   most often picked: [('mlp|3', 499), ('mlp|401', 389), ('gru_linear|11', 299), ('mlp|23', 206), ('mlp|211', 150)]
+D  held out (select on half, test on other half; 5% = chance)
+   pooled     p < .05 in 4.6% of splits, median p 0.465
+   rnn        p < .05 in 2.4% of splits, median p 0.542
+   gru_linear p < .05 in 3.0% of splits, median p 0.480
+   pure_rnn   p < .05 in 3.2% of splits, median p 0.517
+   mlp        p < .05 in 12.2% of splits, median p 0.311
+
+==============================================================================
+BEST SEED vs kinematics
+==============================================================================
+A  best of 20 seeds, per architecture
+   RNN      seed 123   mean p 0.0891   corrected p 0.0200   (null best-of-20 median 0.2866)
+   GRUlin   seed 123   mean p 0.1061   corrected p 0.0226   (null best-of-20 median 0.3035)
+   pureRNN  seed 123   mean p 0.1354   corrected p 0.0463   (null best-of-20 median 0.2845)
+   MLP      seed 1     mean p 0.2412   corrected p 0.3003   (null best-of-20 median 0.2921)
+B  best of all 80: rnn|123  mean p 0.0891   corrected p 0.0495
+C  2000 random draws of 20: best seed naive mean p < .05 in 0.0% of draws (null rate 0.2%); corrected p < .05 in 58.4%  (median corrected p 0.029)
+   most often picked: [('rnn|123', 478), ('rnn|17', 395), ('gru_linear|123', 294), ('pure_rnn|123', 218), ('pure_rnn|71', 149)]
+D  held out (select on half, test on other half; 5% = chance)
+   pooled     p < .05 in 20.6% of splits, median p 0.172
+   rnn        p < .05 in 30.2% of splits, median p 0.119
+   gru_linear p < .05 in 23.4% of splits, median p 0.122
+   pure_rnn   p < .05 in 13.0% of splits, median p 0.236
+   mlp        p < .05 in 12.2% of splits, median p 0.259
+wrote best_seed_null.json
+Saved best_seed_null.png/.svg

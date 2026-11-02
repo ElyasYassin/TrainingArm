@@ -1,0 +1,20 @@
+train   286 reaches  (286, 89, 18)
+val      61 reaches  (61, 89, 18)
+test     62 reaches  (62, 89, 18)
+  rnn        full      val(full) 0.00760  TEST(full) 0.00657  (10,800 updates)
+  rnn        windowed  val(full) 0.00815  TEST(full) 0.00689  (18,780 updates)
+  gru_linear full      val(full) 0.00813  TEST(full) 0.00695  (10,800 updates)
+  gru_linear windowed  val(full) 0.00822  TEST(full) 0.00691  (18,780 updates)
+  pure_rnn   full      val(full) 0.00843  TEST(full) 0.00716  (10,800 updates)
+  pure_rnn   windowed  val(full) 0.00874  TEST(full) 0.00760  (18,780 updates)
+
+======================================================================
+full-sequence test MSE, both protocols on the same split
+======================================================================
+  architecture      windowed    full-seq      change
+  rnn                0.00689     0.00657       -4.7%  full-seq better
+  gru_linear         0.00691     0.00695       +0.7%  windowed better
+  pure_rnn           0.00760     0.00716       -5.7%  full-seq better
+
+full-sequence training wins in 2/3 architectures
+Wrote protocol_ab_test.json

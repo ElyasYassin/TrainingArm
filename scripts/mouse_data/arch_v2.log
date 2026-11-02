@@ -1,0 +1,57 @@
+Device: cuda
+409 reaches from 8 mice; timesteps per reach: [89]
+split over whole reaches: train 286, val 61, test 62
+   train mice present: ['49', '56', '58', '59', '97', '159', '164', '271']
+   val   mice present: ['49', '56', '58', '59', '97', '159', '271']
+   test  mice present: ['49', '56', '58', '59', '97', '159', '164', '271']
+inputs 18  targets 21
+
+Training rnn (full sequences, 18 batches x 600 epochs = 10,800 updates)
+  epoch    1  train=0.08134  val=0.03693  best=0.03693 @1
+  epoch  100  train=0.00515  val=0.00787  best=0.00781 @91
+  epoch  200  train=0.00362  val=0.00784  best=0.00760 @174
+  epoch  300  train=0.00309  val=0.00773  best=0.00760 @174
+  epoch  400  train=0.00302  val=0.00781  best=0.00760 @174
+  epoch  500  train=0.00302  val=0.00781  best=0.00760 @174
+  epoch  600  train=0.00300  val=0.00781  best=0.00760 @174
+  -> train 0.00238  val 0.00760  TEST 0.00657
+
+Training gru_linear (full sequences, 18 batches x 600 epochs = 10,800 updates)
+  epoch    1  train=0.07070  val=0.03069  best=0.03069 @1
+  epoch  100  train=0.00369  val=0.00828  best=0.00813 @60
+  epoch  200  train=0.00265  val=0.00860  best=0.00813 @60
+  epoch  300  train=0.00251  val=0.00868  best=0.00813 @60
+  epoch  400  train=0.00247  val=0.00870  best=0.00813 @60
+  epoch  500  train=0.00245  val=0.00870  best=0.00813 @60
+  epoch  600  train=0.00247  val=0.00870  best=0.00813 @60
+  -> train 0.00496  val 0.00813  TEST 0.00695
+
+Training pure_rnn (full sequences, 18 batches x 600 epochs = 10,800 updates)
+  epoch    1  train=0.05648  val=0.02812  best=0.02812 @1
+  epoch  100  train=0.00607  val=0.00862  best=0.00862 @100
+  epoch  200  train=0.00411  val=0.00865  best=0.00843 @116
+  epoch  300  train=0.00372  val=0.00856  best=0.00843 @116
+  epoch  400  train=0.00362  val=0.00856  best=0.00843 @116
+  epoch  500  train=0.00361  val=0.00857  best=0.00843 @116
+  epoch  600  train=0.00363  val=0.00856  best=0.00843 @116
+  -> train 0.00507  val 0.00843  TEST 0.00716
+
+Training mlp (per timestep, 100 batches x 150 epochs = 15,000 updates)
+  epoch    1  train=0.03461  val=0.01751  best=0.01751 @1
+  epoch   25  train=0.01016  val=0.01010  best=0.01010 @25
+  epoch   50  train=0.00899  val=0.00965  best=0.00957 @47
+  epoch   75  train=0.00845  val=0.00943  best=0.00933 @70
+  epoch  100  train=0.00811  val=0.00925  best=0.00923 @96
+  epoch  125  train=0.00784  val=0.00917  best=0.00915 @115
+  epoch  150  train=0.00766  val=0.00918  best=0.00911 @135
+  -> train 0.00690  val 0.00911  TEST 0.00811
+
+==============================================================
+  model           params     train       val      TEST
+  rnn            165,525   0.00238   0.00760   0.00657
+  gru_linear     158,613   0.00496   0.00813   0.00695
+  pure_rnn        54,677   0.00507   0.00843   0.00716
+  mlp             21,653   0.00690   0.00911   0.00811
+
+Wrote arch_train_v2.json, arch_scaler_v2.pkl and four *_v2.pt checkpoints
+Test MSE is the honest number: that split was never used for checkpointing or the LR schedule.

@@ -1,0 +1,139 @@
+loaded 80 seed models
+wrote traj_seeds.pkl
+8 mice, 25 draws of 8 reaches, 80 seed models
+
+  draw 10/25
+  draw 20/25
+
+========================================================================================
+median r per seed — matched reaches, 25 draws each
+========================================================================================
+  metric       arch           s42       s1       s7     s123    s2024       s3      s11      s17      s23      s31      s47      s59      s67      s71      s89      s97     s101     s211     s307     s401     range   sign
+  Complex-eig  RNN          +0.24    -0.09    -0.12    +0.07    +0.05    -0.07    +0.13    +0.02    +0.05    +0.11    +0.01    +0.08    -0.14    -0.04    +0.01    -0.01    +0.21    -0.03    +0.12    -0.15      0.39  FLIPS
+  Complex-eig  GRUlin       -0.06    -0.09    -0.11    -0.15    -0.10    +0.04    -0.21    -0.06    -0.22    -0.13    -0.06    +0.25    -0.11    -0.17    -0.16    +0.05    -0.20    +0.02    -0.21    -0.16      0.47  FLIPS
+  Complex-eig  pureRNN      +0.05    +0.02    -0.09    -0.08    -0.04    +0.07    -0.07    +0.22    +0.01    -0.13    -0.11    -0.08    -0.06    -0.16    -0.03    +0.01    +0.03    -0.13    +0.05    -0.11      0.38  FLIPS
+  Complex-eig  MLP          +0.21    +0.31    +0.01    +0.22    +0.23    +0.20    +0.20    +0.08    +0.12    +0.27    +0.23    +0.15    +0.15    +0.16    +0.15    +0.11    +0.21    +0.21    +0.06    +0.15      0.31   same
+
+  Antisymmetry RNN          +0.14    -0.24    -0.09    +0.08    -0.20    -0.20    +0.09    +0.11    -0.05    -0.12    -0.19    -0.14    +0.23    -0.21    +0.09    +0.14    -0.01    -0.07    +0.01    -0.32      0.56  FLIPS
+  Antisymmetry GRUlin       -0.05    -0.15    -0.11    -0.23    -0.14    +0.01    -0.53    -0.07    -0.50    -0.19    -0.04    -0.11    -0.14    -0.18    -0.08    -0.09    -0.49    +0.06    -0.17    -0.24      0.59  FLIPS
+  Antisymmetry pureRNN      -0.05    -0.31    -0.38    -0.15    -0.24    -0.05    -0.22    +0.03    -0.23    -0.36    -0.24    -0.18    -0.26    -0.44    -0.10    -0.15    -0.32    -0.29    -0.22    -0.30      0.47  FLIPS
+  Antisymmetry MLP          -0.17    -0.09    -0.25    -0.06    -0.05    +0.06    -0.14    -0.28    -0.09    +0.15    +0.01    -0.06    -0.09    +0.01    -0.14    -0.15    +0.12    -0.11    -0.20    -0.01      0.42  FLIPS
+
+  R2_skew      RNN          +0.46    +0.45    +0.51    +0.26    -0.07    +0.66    +0.66    +0.55    +0.60    +0.05    +0.09    +0.28    +0.40    +0.50    +0.32    +0.47    -0.08    +0.33    +0.34    +0.33      0.74  FLIPS
+  R2_skew      GRUlin       +0.56    +0.28    +0.27    +0.39    +0.26    +0.60    -0.03    +0.53    +0.32    +0.31    +0.45    +0.24    +0.58    +0.43    +0.51    +0.53    +0.27    +0.42    +0.45    +0.30      0.63  FLIPS
+  R2_skew      pureRNN      +0.38    -0.37    +0.24    +0.12    +0.58    +0.28    +0.09    +0.31    +0.67    +0.36    +0.46    -0.20    +0.41    -0.45    +0.55    +0.35    +0.01    +0.08    +0.24    +0.19      1.12  FLIPS
+  R2_skew      MLP          +0.02    +0.03    -0.31    -0.09    +0.35    +0.33    +0.13    -0.21    +0.09    +0.20    +0.24    +0.35    +0.09    +0.34    +0.05    -0.01    +0.25    +0.27    -0.13    +0.35      0.66  FLIPS
+
+  Tangling     RNN          +0.19    +0.05    -0.10    +0.24    +0.20    +0.07    +0.00    +0.31    +0.04    +0.20    +0.21    +0.14    -0.13    +0.13    +0.15    +0.03    +0.36    +0.13    +0.06    +0.04      0.49  FLIPS
+  Tangling     GRUlin       +0.05    +0.20    +0.13    +0.10    +0.25    +0.23    +0.22    +0.28    +0.24    +0.23    +0.18    +0.20    +0.23    +0.25    +0.19    +0.09    +0.21    +0.18    +0.25    +0.21      0.23   same
+  Tangling     pureRNN      +0.31    +0.18    +0.13    +0.34    +0.28    -0.07    +0.23    +0.29    +0.22    +0.12    +0.22    +0.22    +0.37    +0.30    +0.34    +0.36    +0.20    +0.24    +0.19    +0.23      0.45  FLIPS
+  Tangling     MLP          +0.16    -0.07    +0.12    -0.16    -0.12    -0.33    +0.10    +0.01    +0.03    +0.06    +0.02    +0.03    +0.10    +0.10    +0.19    +0.14    +0.02    +0.09    -0.05    +0.01      0.52  FLIPS
+
+  Circulation  RNN          +0.48    +0.26    -0.05    +0.02    -0.09    +0.30    +0.54    +0.26    +0.49    -0.36    -0.17    -0.31    +0.67    +0.01    +0.04    +0.15    -0.17    -0.09    -0.21    +0.21      1.03  FLIPS
+  Circulation  GRUlin       +0.39    +0.46    +0.56    -0.21    +0.16    +0.39    -0.25    -0.33    +0.30    -0.09    -0.39    +0.08    -0.33    -0.16    -0.25    -0.05    +0.41    -0.18    +0.29    +0.47      0.95  FLIPS
+  Circulation  pureRNN      +0.02    +0.10    +0.07    -0.45    +0.52    -0.15    +0.01    +0.55    +0.45    +0.04    +0.10    -0.19    +0.26    +0.46    +0.31    -0.52    +0.20    +0.52    +0.07    -0.17      1.08  FLIPS
+  Circulation  MLP          +0.15    +0.22    +0.17    +0.07    -0.01    +0.65    +0.25    +0.41    -0.29    +0.47    +0.50    +0.49    -0.32    +0.41    +0.28    +0.61    +0.60    +0.60    -0.04    +0.61      0.97  FLIPS
+
+========================================================================================
+the two candidate cells, in detail
+
+  R2_skew vs pureRNN
+    seed    42: median +0.38  [+0.02,+0.73]   96% positive   16% significant
+    seed     1: median -0.37  [-0.54,+0.13]   12% positive    0% significant
+    seed     7: median +0.24  [-0.09,+0.69]   76% positive    8% significant
+    seed   123: median +0.12  [-0.32,+0.67]   68% positive    4% significant
+    seed  2024: median +0.58  [+0.13,+0.90]  100% positive   32% significant
+    seed     3: median +0.28  [-0.15,+0.65]   68% positive    4% significant
+    seed    11: median +0.09  [-0.27,+0.63]   60% positive    4% significant
+    seed    17: median +0.31  [+0.08,+0.75]   96% positive    8% significant
+    seed    23: median +0.67  [+0.42,+0.89]  100% positive   44% significant
+    seed    31: median +0.36  [+0.06,+0.75]   96% positive    8% significant
+    seed    47: median +0.46  [-0.11,+0.78]   88% positive   12% significant
+    seed    59: median -0.20  [-0.46,+0.23]   16% positive    0% significant
+    seed    67: median +0.41  [+0.24,+0.84]   96% positive   16% significant
+    seed    71: median -0.45  [-0.77,+0.07]    8% positive   16% significant
+    seed    89: median +0.55  [+0.36,+0.89]  100% positive   32% significant
+    seed    97: median +0.35  [-0.07,+0.80]   92% positive   16% significant
+    seed   101: median +0.01  [-0.25,+0.40]   56% positive    0% significant
+    seed   211: median +0.08  [-0.16,+0.55]   88% positive    0% significant
+    seed   307: median +0.24  [-0.12,+0.71]   84% positive    8% significant
+    seed   401: median +0.19  [-0.10,+0.69]   80% positive    8% significant
+
+  Circulation vs GRUlin
+    seed    42: median +0.39  [-0.06,+0.59]   84% positive    4% significant
+    seed     1: median +0.46  [+0.13,+0.70]  100% positive    8% significant
+    seed     7: median +0.56  [+0.14,+0.80]   96% positive   20% significant
+    seed   123: median -0.21  [-0.47,+0.15]   24% positive    0% significant
+    seed  2024: median +0.16  [-0.39,+0.56]   76% positive    4% significant
+    seed     3: median +0.39  [+0.20,+0.73]  100% positive    8% significant
+    seed    11: median -0.25  [-0.51,+0.24]   24% positive    0% significant
+    seed    17: median -0.33  [-0.74,+0.05]   12% positive   12% significant
+    seed    23: median +0.30  [-0.01,+0.68]   92% positive    4% significant
+    seed    31: median -0.09  [-0.56,+0.42]   36% positive    4% significant
+    seed    47: median -0.39  [-0.73,+0.12]   12% positive   12% significant
+    seed    59: median +0.08  [-0.35,+0.43]   68% positive    0% significant
+    seed    67: median -0.33  [-0.61,+0.18]   24% positive    0% significant
+    seed    71: median -0.16  [-0.51,+0.41]   20% positive    0% significant
+    seed    89: median -0.25  [-0.53,+0.12]   20% positive    0% significant
+    seed    97: median -0.05  [-0.58,+0.25]   48% positive    4% significant
+    seed   101: median +0.41  [-0.04,+0.74]   92% positive    8% significant
+    seed   211: median -0.18  [-0.59,+0.12]   32% positive    0% significant
+    seed   307: median +0.29  [-0.05,+0.65]   92% positive    0% significant
+    seed   401: median +0.47  [+0.07,+0.79]  100% positive   12% significant
+
+  R2_skew vs GRUlin
+    seed    42: median +0.56  [+0.27,+0.78]  100% positive   20% significant
+    seed     1: median +0.28  [-0.11,+0.69]   92% positive    4% significant
+    seed     7: median +0.27  [-0.04,+0.71]   88% positive    8% significant
+    seed   123: median +0.39  [+0.05,+0.86]   96% positive   12% significant
+    seed  2024: median +0.26  [-0.20,+0.77]   84% positive    8% significant
+    seed     3: median +0.60  [+0.17,+0.79]  100% positive   16% significant
+    seed    11: median -0.03  [-0.23,+0.43]   40% positive    0% significant
+    seed    17: median +0.53  [+0.17,+0.89]  100% positive   16% significant
+    seed    23: median +0.32  [+0.11,+0.76]  100% positive    8% significant
+    seed    31: median +0.31  [-0.00,+0.70]   92% positive    4% significant
+    seed    47: median +0.45  [+0.07,+0.84]  100% positive   16% significant
+    seed    59: median +0.24  [+0.10,+0.63]   96% positive    4% significant
+    seed    67: median +0.58  [+0.34,+0.79]  100% positive   16% significant
+    seed    71: median +0.43  [+0.18,+0.77]  100% positive   12% significant
+    seed    89: median +0.51  [+0.23,+0.79]  100% positive   20% significant
+    seed    97: median +0.53  [+0.10,+0.84]   96% positive   24% significant
+    seed   101: median +0.27  [-0.06,+0.67]   88% positive    4% significant
+    seed   211: median +0.42  [+0.16,+0.72]  100% positive    8% significant
+    seed   307: median +0.45  [+0.25,+0.76]  100% positive    8% significant
+    seed   401: median +0.30  [-0.15,+0.75]   92% positive    8% significant
+
+========================================================================================
+one-sample test on the per-seed medians: does the AVERAGE trained
+network correlate with M1?  (n = 20 seeds, fixed 8 mice)
+========================================================================================
+  metric       arch        mean r      sd       t        p  signed-rank p  +ve seeds
+  Complex-eig  RNN          +0.02    0.11    0.89   0.3867         0.4304     12/20
+  Complex-eig  GRUlin       -0.09    0.11   -3.55   0.0021         0.0020      4/20 *
+  Complex-eig  pureRNN      -0.03    0.09   -1.61   0.1234         0.0637      8/20
+  Complex-eig  MLP          +0.17    0.07   10.51   0.0000         0.0000     20/20 *
+
+  Antisymmetry RNN          -0.05    0.15   -1.36   0.1900         0.2305      8/20
+  Antisymmetry GRUlin       -0.17    0.16   -4.75   0.0001         0.0000      2/20 *
+  Antisymmetry pureRNN      -0.22    0.12   -8.26   0.0000         0.0000      1/20 *
+  Antisymmetry MLP          -0.08    0.11   -3.05   0.0066         0.0107      5/20 *
+
+  R2_skew      RNN          +0.36    0.22    7.24   0.0000         0.0000     18/20 *
+  R2_skew      GRUlin       +0.38    0.15   11.14   0.0000         0.0000     19/20 *
+  R2_skew      pureRNN      +0.22    0.30    3.24   0.0043         0.0073     17/20 *
+  R2_skew      MLP          +0.12    0.20    2.62   0.0170         0.0153     15/20 *
+
+  Tangling     RNN          +0.12    0.12    4.17   0.0005         0.0004     18/20 *
+  Tangling     GRUlin       +0.20    0.06   14.82   0.0000         0.0000     20/20 *
+  Tangling     pureRNN      +0.24    0.10   10.25   0.0000         0.0000     19/20 *
+  Tangling     MLP          +0.02    0.12    0.82   0.4241         0.1769     15/20
+
+  Circulation  RNN          +0.10    0.30    1.48   0.1543         0.2455     12/20
+  Circulation  GRUlin       +0.06    0.32    0.89   0.3857         0.3300     10/20
+  Circulation  pureRNN      +0.11    0.31    1.58   0.1305         0.1054     15/20
+  Circulation  MLP          +0.29    0.30    4.40   0.0003         0.0010     16/20 *
+
+NOTE: this tests the population of trained networks, holding the 8 mice
+fixed. It cannot speak to whether the effect generalises to new animals.
+
+Wrote seed_correlation.json

@@ -1,0 +1,51 @@
+Device: cuda
+Loaded 409 usable reaches from 8 mice
+Train reaches: 348  |  Val reaches: 61
+Reusing arch_scaler.pkl
+Input features: 18  |  Muscle targets: 21
+
+Training gru_linear...
+  158,613 parameters
+  [gru_linear] epoch   1  train=0.01744  val=0.01299  lr=1.0e-03  best=0.01299
+  [gru_linear] epoch  10  train=0.00399  val=0.00927  lr=1.0e-03  best=0.00927
+  [gru_linear] epoch  20  train=0.00287  val=0.00925  lr=1.0e-03  best=0.00916
+  [gru_linear] epoch  30  train=0.00241  val=0.00914  lr=1.0e-03  best=0.00914
+  [gru_linear] epoch  40  train=0.00217  val=0.00910  lr=1.0e-03  best=0.00899
+  [gru_linear] epoch  50  train=0.00201  val=0.00912  lr=1.0e-03  best=0.00899
+  [gru_linear] epoch  60  train=0.00184  val=0.00910  lr=5.0e-04  best=0.00899
+  [gru_linear] epoch  70  train=0.00176  val=0.00904  lr=2.5e-04  best=0.00899
+  [gru_linear] epoch  80  train=0.00172  val=0.00908  lr=2.5e-04  best=0.00899
+  [gru_linear] epoch  90  train=0.00169  val=0.00906  lr=1.3e-04  best=0.00899
+  [gru_linear] epoch 100  train=0.00167  val=0.00909  lr=1.3e-04  best=0.00899
+  [gru_linear] epoch 110  train=0.00166  val=0.00907  lr=6.3e-05  best=0.00899
+  [gru_linear] epoch 120  train=0.00165  val=0.00907  lr=3.1e-05  best=0.00899
+  [gru_linear] epoch 130  train=0.00164  val=0.00905  lr=3.1e-05  best=0.00899
+  [gru_linear] epoch 140  train=0.00164  val=0.00908  lr=1.6e-05  best=0.00899
+  [gru_linear] epoch 150  train=0.00163  val=0.00907  lr=7.8e-06  best=0.00899
+  [gru_linear] best val MSE = 0.00899  -> arch_gru_linear.pt
+
+Training pure_rnn...
+  54,677 parameters
+  [pure_rnn] epoch   1  train=0.01794  val=0.01437  lr=1.0e-03  best=0.01437
+  [pure_rnn] epoch  10  train=0.00567  val=0.01013  lr=1.0e-03  best=0.01013
+  [pure_rnn] epoch  20  train=0.00435  val=0.01012  lr=1.0e-03  best=0.00990
+  [pure_rnn] epoch  30  train=0.00363  val=0.01023  lr=5.0e-04  best=0.00990
+  [pure_rnn] epoch  40  train=0.00345  val=0.01039  lr=5.0e-04  best=0.00990
+  [pure_rnn] epoch  50  train=0.00323  val=0.01022  lr=2.5e-04  best=0.00990
+  [pure_rnn] epoch  60  train=0.00316  val=0.01019  lr=2.5e-04  best=0.00990
+  [pure_rnn] epoch  70  train=0.00308  val=0.01006  lr=1.3e-04  best=0.00990
+  [pure_rnn] epoch  80  train=0.00302  val=0.01006  lr=6.3e-05  best=0.00990
+  [pure_rnn] epoch  90  train=0.00301  val=0.01002  lr=6.3e-05  best=0.00990
+  [pure_rnn] epoch 100  train=0.00298  val=0.01001  lr=3.1e-05  best=0.00990
+  [pure_rnn] epoch 110  train=0.00298  val=0.01002  lr=1.6e-05  best=0.00990
+  [pure_rnn] epoch 120  train=0.00297  val=0.00999  lr=1.6e-05  best=0.00990
+  [pure_rnn] epoch 130  train=0.00296  val=0.01000  lr=7.8e-06  best=0.00990
+  [pure_rnn] epoch 140  train=0.00296  val=0.01000  lr=7.8e-06  best=0.00990
+  [pure_rnn] epoch 150  train=0.00295  val=0.01002  lr=3.9e-06  best=0.00990
+  [pure_rnn] best val MSE = 0.00990  -> arch_pure_rnn.pt
+
+best validation MSE
+  gru_linear   0.00899
+  pure_rnn     0.00990
+
+(compare against the RNN and MLP values printed by arch_train.py)

@@ -1,0 +1,45 @@
+   kin done
+   fb25only done
+   fb50only done
+   cue done
+lstm_compare.py:163: RuntimeWarning: Mean of empty slice
+  r2s = f"  test R2 {np.nanmean(r2):.2f}" if r2 is not None and len(r2) and np.isfinite(np.nanmean(r2)) else ""
+
+Tangling, median over 6 mice, 20 seeds; M1 = 0.066. x = median fold distance from M1
+
+ kin-driven
+   GRU+MLP      0.299  x 4.53   LSTM vs this: higher tangling, MWU p 6.8e-08
+   GRU+lin      0.450  x 6.80   LSTM vs this: higher tangling, MWU p 6.8e-08
+   LSTM         0.778  x11.78
+   vanilla RNN  0.681  x10.31   LSTM vs this: higher tangling, MWU p 9.8e-03
+   MLP          0.251  x 3.80   LSTM vs this: higher tangling, MWU p 6.8e-08
+   LSTM untrained 0.427  trained<untrained in 0/20, Wilcoxon p 1.9e-06
+   LSTM shape sim. vs M1 0.61 (untrained 0.73)
+
+ delay 25
+   GRU+MLP      0.193  x 2.92  test R2 0.52   LSTM vs this: higher tangling, MWU p 2.3e-01
+   GRU+lin      0.178  x 2.70  test R2 0.52   LSTM vs this: higher tangling, MWU p 5.1e-03
+   LSTM         0.202  x 3.06  test R2 0.48
+   vanilla RNN  0.241  x 3.65  test R2 0.50   LSTM vs this: lower tangling, MWU p 8.4e-03
+   MLP          0.306  x 4.63  test R2 0.50   LSTM vs this: lower tangling, MWU p 9.2e-08
+   LSTM untrained 0.310  trained<untrained in 20/20, Wilcoxon p 1.9e-06
+   LSTM shape sim. vs M1 0.65 (untrained 0.57)
+
+ delay 50
+   GRU+MLP      0.132  x 1.99  test R2 0.41   LSTM vs this: higher tangling, MWU p 1.0e+00
+   GRU+lin      0.137  x 2.07  test R2 0.41   LSTM vs this: lower tangling, MWU p 6.4e-01
+   LSTM         0.133  x 2.01  test R2 0.38
+   vanilla RNN  0.188  x 2.84  test R2 0.39   LSTM vs this: lower tangling, MWU p 2.7e-06
+   MLP          0.277  x 4.20  test R2 0.39   LSTM vs this: lower tangling, MWU p 6.8e-08
+   LSTM untrained 0.314  trained<untrained in 20/20, Wilcoxon p 1.9e-06
+   LSTM shape sim. vs M1 0.70 (untrained 0.48)
+
+ cue only
+   GRU+MLP      0.052  x 1.28  test R2 0.35   LSTM vs this: higher tangling, MWU p 6.8e-02
+   GRU+lin      0.051  x 1.30  test R2 0.33   LSTM vs this: higher tangling, MWU p 4.4e-02
+   LSTM         0.056  x 1.18  test R2 0.29
+   vanilla RNN  1.474  x22.32  test R2 0.17   LSTM vs this: lower tangling, MWU p 6.8e-08
+   LSTM untrained 2.221  trained<untrained in 20/20, Wilcoxon p 1.9e-06
+   LSTM shape sim. vs M1 0.74 (untrained 0.17)
+
+saved lstm_compare.png, lstm_trajectories_fb50only.png, lstm_trajectories_cue.png

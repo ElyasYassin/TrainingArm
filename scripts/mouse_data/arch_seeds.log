@@ -1,0 +1,43 @@
+fixed split: train 286, val 61, test 62
+5 seeds x 4 architectures = 20 models
+
+  rnn         seed    42  val 0.00763  test 0.00699
+  rnn         seed     1  val 0.00772  test 0.00660
+  rnn         seed     7  val 0.00779  test 0.00667
+  rnn         seed   123  val 0.00794  test 0.00661
+  rnn         seed  2024  val 0.00776  test 0.00649
+  -> best seed 42 -> arch_rnn_best.pt
+
+  gru_linear  seed    42  val 0.00808  test 0.00652
+  gru_linear  seed     1  val 0.00813  test 0.00729
+  gru_linear  seed     7  val 0.00823  test 0.00719
+  gru_linear  seed   123  val 0.00790  test 0.00644
+  gru_linear  seed  2024  val 0.00805  test 0.00711
+  -> best seed 123 -> arch_gru_linear_best.pt
+
+  pure_rnn    seed    42  val 0.00827  test 0.00688
+  pure_rnn    seed     1  val 0.00808  test 0.00679
+  pure_rnn    seed     7  val 0.00838  test 0.00667
+  pure_rnn    seed   123  val 0.00819  test 0.00704
+  pure_rnn    seed  2024  val 0.00844  test 0.00687
+  -> best seed 1 -> arch_pure_rnn_best.pt
+
+  mlp         seed    42  val 0.00910  test 0.00799
+  mlp         seed     1  val 0.00929  test 0.00814
+  mlp         seed     7  val 0.00915  test 0.00802
+  mlp         seed   123  val 0.00915  test 0.00824
+  mlp         seed  2024  val 0.00910  test 0.00812
+  -> best seed 2024 -> arch_mlp_best.pt
+
+==========================================================================
+  architecture   test: best      mean       sd    spread  v2 (seed 42)
+  rnn               0.00649   0.00667  0.00017   0.00050       0.00699
+  gru_linear        0.00644   0.00691  0.00036   0.00085       0.00652
+  pure_rnn          0.00667   0.00685  0.00012   0.00037       0.00688
+  mlp               0.00799   0.00810  0.00009   0.00025       0.00799
+
+'spread' is the test-MSE range across seeds. Any downstream quantity
+that moves more than this between two models is moving for reasons
+other than how well the task was learned.
+
+Wrote arch_seeds.json

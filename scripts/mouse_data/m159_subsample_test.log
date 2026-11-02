@@ -1,0 +1,36 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+M159: 3 reaches; other mice: M49 (14), M56 (28), M58 (22), M59 (25), M97 (24), M164 (7), M271 (90)
+   M1: nulls drawn in 222s
+   kinematics: nulls drawn in 163s
+
+============================================================================================
+M1: M159 vs random 3-reach samples of other mice
+============================================================================================
+  jpca      Tangling    M159 3746  null median 2799 [95%: 1272, 6830]  (70.6th pct)   p(more) = 0.2937  [k=2936, N=10000]   beats 0/7 mice at p<.05
+            per mouse p: M49 0.167  M56 0.070  M58 0.445  M59 0.106  M97 0.152  M164 0.513  M271 0.646
+  jpca      Circulation M159 0.1628  null median 0.1647 [95%: 0.08156, 0.236]  (48.0th pct)   p(less) = 0.4805  [k=4804, N=10000]   beats 0/7 mice at p<.05
+            per mouse p: M49 0.411  M56 0.532  M58 0.516  M59 0.479  M97 0.307  M164 0.636  M271 0.447
+  per_reach Tangling    M159 2211  null median 1656 [95%: 1064, 4329]  (79.2th pct)   p(more) = 0.2079  [k=2078, N=10000]   beats 4/7 mice at p<.05
+            per mouse p: M49 0.034  M56 0.009  M58 0.431  M59 0.000  M97 0.000  M164 0.374  M271 0.573
+  per_reach Circulation M159 0.08723  null median 0.09098 [95%: 0.04395, 0.1082]  (34.9th pct)   p(less) = 0.3495  [k=3494, N=10000]   beats 0/7 mice at p<.05
+            per mouse p: M49 0.370  M56 0.133  M58 0.361  M59 0.234  M97 0.503  M164 0.364  M271 0.443
+
+============================================================================================
+kinematics: M159 vs random 3-reach samples of other mice
+============================================================================================
+  jpca      Tangling    M159 4.818e+05  null median 1.08e+05 [95%: 3.497e+04, 3.955e+05]  (98.8th pct)   p(more) = 0.0117  [k=116, N=10000]   beats 6/7 mice at p<.05
+            per mouse p: M49 0.000  M56 0.001  M58 0.057  M59 0.016  M97 0.000  M164 0.000  M271 0.003
+  jpca      Circulation M159 0.1449  null median 0.1776 [95%: 0.02466, 0.3774]  (32.6th pct)   p(less) = 0.3259  [k=3258, N=10000]   beats 0/7 mice at p<.05
+            per mouse p: M49 0.324  M56 0.509  M58 0.311  M59 0.298  M97 0.192  M164 0.399  M271 0.323
+  per_reach Tangling    M159 4.257e+04  null median 4.05e+04 [95%: 2.758e+04, 6.044e+04]  (64.9th pct)   p(more) = 0.3511  [k=3510, N=10000]   beats 0/7 mice at p<.05
+            per mouse p: M49 0.483  M56 0.237  M58 0.495  M59 0.301  M97 0.260  M164 0.153  M271 0.527
+  per_reach Circulation M159 0.06803  null median 0.09924 [95%: 0.06903, 0.1135]  (2.4th pct)   p(less) = 0.0245  [k=244, N=10000]   beats 6/7 mice at p<.05
+            per mouse p: M49 0.000  M56 0.000  M58 0.014  M59 0.152  M97 0.009  M164 0.000  M271 0.030
+
+Saved m159_subsample_test.png/.svg

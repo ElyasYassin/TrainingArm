@@ -1,0 +1,257 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+reproduce: 1 reaches, 1 workers -> SimulationResults_repro/
+
+List of user-set options:
+
+                                    Name   Value                used
+                acceptable_compl_inf_tol = 0.0001                yes
+              acceptable_constr_viol_tol = 0.0001                yes
+                 acceptable_dual_inf_tol = 0.0001                yes
+                          acceptable_tol = 0.0001                yes
+                           compl_inf_tol = 0.0001                yes
+                         constr_viol_tol = 0.0001                yes
+                            dual_inf_tol = 0.0001                yes
+                   hessian_approximation = limited-memory        yes
+                           linear_solver = mumps                 yes
+                                max_iter = 250                   yes
+                      print_user_options = yes                   yes
+                                     tol = 0.0001                yes
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+This is Ipopt version 3.14.16, running with linear solver MUMPS 5.6.2.
+
+Number of nonzeros in equality constraint Jacobian...:    25916
+Number of nonzeros in inequality constraint Jacobian.:        0
+Number of nonzeros in Lagrangian Hessian.............:        0
+
+Total number of variables............................:     1513
+                     variables with only lower bounds:        0
+                variables with lower and upper bounds:      979
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:     1320
+Total number of inequality constraints...............:        0
+        inequality constraints with only lower bounds:        0
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:        0
+
+Warning: intermediate_callback is disfunctional in your installation. You will only be able to use stats(). See https://github.com/casadi/casadi/wiki/enableIpoptCallback to enable it.
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  2.8064366e-05 9.29e-01 4.40e-07   0.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  2.8078762e-05 3.90e-06 1.74e-02  -4.6 4.29e-03    -  9.90e-01 1.00e+00h  1
+   2  2.8076633e-05 1.29e-08 2.90e-07  -6.6 1.55e-04    -  9.90e-01 1.00e+00h  1
+   3  2.7863061e-05 1.31e-04 1.92e-04  -4.7 1.58e-02    -  9.99e-01 1.00e+00h  1
+   4  2.5953284e-05 2.71e-02 1.02e-04  -6.2 5.20e-01    -  9.96e-01 1.00e+00h  1
+   5  2.5758266e-05 4.89e-04 2.56e-04  -7.8 9.24e-02  -4.0 1.00e+00 1.00e+00h  1
+   6  1.0728221e-05 2.55e+00 4.56e-03  -8.3 2.99e+00    -  1.00e+00 1.00e+00h  1
+   7  1.0791196e-05 1.53e+00 2.96e-03  -7.1 1.19e+00    -  1.00e+00 4.08e-01h  1
+   8  1.0485417e-05 3.52e-02 1.09e-03  -7.5 8.23e-01    -  1.00e+00 1.00e+00h  1
+   9  1.0485464e-05 3.49e-02 1.54e+00  -5.5 9.19e-02    -  1.00e+00 9.11e-03h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  10  1.0485634e-05 3.43e-02 1.25e+02  -3.8 1.59e-01    -  1.00e+00 1.67e-02h  1
+  11  1.0500355e-05 1.53e-03 2.30e+02  -3.9 1.84e-01    -  1.00e+00 1.00e+00h  1
+  12  1.0500981e-05 4.76e-06 3.48e-01  -4.4 9.18e-03    -  1.00e+00 1.00e+00h  1
+  13  1.0498957e-05 2.05e-08 3.51e-05 -10.4 1.03e-04    -  9.96e-01 1.00e+00h  1
+
+Number of Iterations....: 13
+
+                                   (scaled)                 (unscaled)
+Objective...............:   1.0498956900317996e-05    1.0498956900317996e-05
+Dual infeasibility......:   3.5148575969087321e-05    3.5148575969087321e-05
+Constraint violation....:   1.3628569162094095e-08    2.0549847601358806e-08
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   2.0461617573304930e-07    2.0461617573304930e-07
+Overall NLP error.......:   3.5148575969087321e-05    3.5148575969087321e-05
+
+
+Number of objective function evaluations             = 14
+Number of objective gradient evaluations             = 14
+Number of equality constraint evaluations            = 14
+Number of inequality constraint evaluations          = 0
+Number of equality constraint Jacobian evaluations   = 14
+Number of inequality constraint Jacobian evaluations = 0
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT                               = 10.638
+
+EXIT: Optimal Solution Found.
+         nlp  :   t_proc      (avg)   t_wall      (avg)    n_eval
+callback_fun  |   2.00ms (142.86us)   3.51ms (251.06us)        14
+       nlp_f  |  24.00ms (  1.71ms)  22.10ms (  1.58ms)        14
+       nlp_g  |  48.00ms (  3.43ms)  48.68ms (  3.48ms)        14
+  nlp_grad_f  |   1.95 s (121.94ms)   1.95 s (121.84ms)        16
+   nlp_jac_g  |   8.54 s (569.60ms)   8.54 s (569.64ms)        15
+       total  |  10.80 s ( 10.80 s)  10.80 s ( 10.80 s)         1
+
+Breakdown of objective (including weights):
+  goal: 1.04575e-05
+  myeffort: 4.14964e-08
+
+List of user-set options:
+
+                                    Name   Value                used
+                acceptable_compl_inf_tol = 0.0001                yes
+              acceptable_constr_viol_tol = 0.0001                yes
+                 acceptable_dual_inf_tol = 0.0001                yes
+                          acceptable_tol = 0.0001                yes
+                           compl_inf_tol = 0.0001                yes
+                         constr_viol_tol = 0.0001                yes
+                            dual_inf_tol = 0.0001                yes
+                   hessian_approximation = limited-memory        yes
+                           linear_solver = mumps                 yes
+                                max_iter = 300                   yes
+                      print_user_options = yes                   yes
+                                     tol = 0.0001                yes
+This is Ipopt version 3.14.16, running with linear solver MUMPS 5.6.2.
+
+Number of nonzeros in equality constraint Jacobian...:   357632
+Number of nonzeros in inequality constraint Jacobian.:        0
+Number of nonzeros in Lagrangian Hessian.............:        0
+
+Total number of variables............................:     5251
+                     variables with only lower bounds:        0
+                variables with lower and upper bounds:     4717
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:     4092
+Total number of inequality constraints...............:        0
+        inequality constraints with only lower bounds:        0
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:        0
+
+Warning: intermediate_callback is disfunctional in your installation. You will only be able to use stats(). See https://github.com/casadi/casadi/wiki/enableIpoptCallback to enable it.
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  2.6744955e-03 2.26e+01 5.22e-06   0.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  2.6744769e-03 2.26e+01 8.56e+03  -1.3 1.58e+01    -  3.21e-01 2.47e-04h  1
+   2  2.6756354e-03 2.19e+01 2.97e+04   0.1 2.74e+00    -  9.97e-01 2.85e-02f  1
+   3  3.4556174e-03 2.06e-01 1.60e-01  -1.5 1.44e+00    -  1.00e+00 1.00e+00h  1
+   4  3.4463859e-03 1.42e-04 7.70e+00  -7.5 1.36e-01    -  9.87e-01 1.00e+00h  1
+   5  3.3563736e-03 7.30e-02 2.27e-03  -4.7 9.74e-01    -  1.00e+00 1.00e+00h  1
+   6  2.6434732e-03 8.40e+00 3.47e-03  -5.2 6.99e+00    -  1.00e+00 1.00e+00h  1
+   7  2.1060262e-03 1.56e+00 6.23e-04  -5.5 3.05e+00    -  9.99e-01 1.00e+00h  1
+   8  1.4563746e-03 1.09e+00 3.73e-04  -6.1 1.21e+00    -  1.00e+00 1.00e+00h  1
+   9  6.6732385e-04 4.05e+00 2.57e-03  -6.5 3.61e+00    -  1.00e+00 1.00e+00h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  10  7.2643957e-04 6.11e+00 2.19e-03  -6.2 5.06e+00    -  8.43e-01 8.30e-01h  1
+  11  1.3142070e-03 2.71e+00 8.68e-05  -6.0 1.37e+00    -  1.00e+00 1.00e+00h  1
+  12  7.0773989e-04 1.72e+00 1.66e-04  -6.5 2.69e+00    -  9.95e-01 1.00e+00h  1
+  13  3.8788022e-04 2.03e+00 1.25e-05  -6.6 1.80e+00    -  1.00e+00 1.00e+00h  1
+  14  3.9422851e-04 3.51e-01 1.19e-02  -6.6 9.13e-01    -  5.74e-01 1.00e+00h  1
+  15  2.2455129e-04 4.02e-01 5.60e-06  -7.1 4.89e-01    -  1.00e+00 1.00e+00h  1
+  16  9.0221975e-05 7.40e-01 9.33e-05  -7.8 6.83e-01    -  9.94e-01 1.00e+00h  1
+  17  4.0851277e-05 8.68e-01 2.25e-06  -8.1 8.18e-01    -  1.00e+00 1.00e+00h  1
+  18  4.4249623e-05 1.18e-01 2.57e-06  -7.7 4.12e-01    -  1.00e+00 1.00e+00h  1
+  19  4.6953161e-05 1.25e-01 3.05e-05  -7.7 5.41e-01    -  8.64e-01 1.00e+00h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  20  3.6375898e-05 2.27e-02 1.46e-06  -7.8 4.82e-01    -  1.00e+00 1.00e+00h  1
+  21  2.9246668e-05 7.61e-02 6.54e-06  -8.0 1.78e-01    -  9.88e-01 1.00e+00h  1
+  22  1.8175530e-05 7.68e-02 8.49e-07  -8.5 2.51e-01    -  1.00e+00 1.00e+00h  1
+  23  1.3262325e-05 4.11e-02 2.87e-06  -8.8 1.22e-01    -  9.95e-01 1.00e+00h  1
+  24  1.0084906e-05 4.14e-02 7.32e-07  -9.3 1.15e-01    -  1.00e+00 1.00e+00h  1
+  25  1.0527795e-05 8.89e-04 1.33e-07  -9.0 3.72e-02    -  1.00e+00 1.00e+00h  1
+  26  9.2028851e-06 1.94e-03 3.55e-07  -9.5 7.08e-02    -  1.00e+00 1.00e+00h  1
+  27  9.3052048e-06 6.40e-03 9.92e-06  -9.2 1.30e-01    -  1.00e+00 8.64e-01h  1
+  28  8.6758137e-06 6.52e-02 3.23e-05  -9.3 1.06e+00    -  1.97e-01 3.85e-01h  1
+  29  8.2010765e-06 1.10e-01 3.00e-05  -9.3 6.45e+00    -  1.44e-01 3.77e-02h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  30  7.6367972e-06 2.34e-01 3.61e-05  -9.3 2.53e+00    -  2.52e-01 1.44e-01h  1
+  31  7.4597175e-06 1.37e+00 6.60e-05  -9.3 5.40e+00    -  7.36e-02 1.27e-01h  1
+  32  7.1083728e-06 1.24e+00 4.58e-05  -9.3 2.70e+00    -  2.29e-01 1.55e-01h  1
+  33  7.1337990e-06 9.64e-01 3.57e-05  -9.3 1.46e+00    -  1.40e-01 2.53e-01h  1
+  34  6.8134315e-06 8.65e-01 3.40e-05  -9.3 5.73e-01    -  4.43e-02 1.01e-01h  1
+  35  6.1816117e-06 5.19e-01 3.52e-05  -9.3 5.97e-01    -  1.47e-01 4.01e-01h  1
+  36  6.1273356e-06 3.85e-01 2.64e-05  -9.3 8.36e-01    -  2.60e-01 2.51e-01H  1
+  37  5.9573190e-06 1.28e-01 9.82e-05  -9.3 1.64e-01    -  2.64e-01 6.54e-01h  1
+  38  5.5774807e-06 6.51e-02 1.73e-05  -9.5 1.57e-01    -  2.84e-01 4.88e-01h  1
+  39  7.2630336e-06 1.06e+00 1.19e-04  -9.1 2.43e-01    -  1.77e-01 1.00e+00h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  40  7.0489269e-06 9.62e-01 1.34e-04  -9.3 1.02e-01    -  5.17e-01 9.52e-02h  1
+  41  6.6516762e-06 5.77e-01 1.07e-04  -9.3 2.03e-01    -  2.17e-01 1.91e-01h  1
+  42  6.4041080e-06 4.88e-01 8.67e-05  -9.3 9.77e-02    -  2.26e-01 1.55e-01h  1
+  43  6.2199190e-06 4.15e-01 8.15e-05  -9.3 1.68e-01    -  1.02e-01 1.50e-01h  1
+  44  5.8688150e-06 2.76e-01 5.95e-05  -9.3 1.52e-01    -  2.85e-01 3.35e-01h  1
+  45  5.4650110e-06 7.60e-01 1.24e-04  -9.3 1.68e-01    -  1.89e-01 7.99e-01h  1
+  46  5.4053186e-06 9.27e-01 1.56e-04  -9.3 2.97e-01    -  2.19e-01 1.05e-01h  1
+  47  5.3029923e-06 5.46e-01 7.81e-05  -9.3 1.81e-01    -  5.81e-01 4.10e-01h  1
+  48  5.1583071e-06 2.28e-01 2.90e-05  -9.3 1.98e-01    -  7.84e-01 5.94e-01h  1
+  49  5.2015038e-06 1.32e-01 2.61e-05  -9.3 2.51e-01    -  6.64e-01 4.27e-01h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  50  1.0591708e-05 5.88e-02 7.28e-05  -8.8 2.70e-01    -  4.97e-01 1.00e+00f  1
+  51  6.5094117e-06 6.63e-02 3.69e-05  -9.0 1.46e-01    -  1.00e+00 8.34e-01h  1
+  52  6.0493415e-06 2.12e-02 5.99e-05  -9.0 5.86e-02    -  4.80e-01 6.79e-01h  1
+  53  5.6890033e-06 1.73e-03 1.86e-07  -9.1 5.52e-02    -  1.00e+00 1.00e+00h  1
+  54  1.2930845e-05 6.86e-03 1.68e-05  -8.5 4.50e-01    -  3.81e-01 5.00e-01h  2
+  55  6.9459651e-06 5.28e-03 7.09e-07  -8.8 2.16e-01    -  1.00e+00 1.00e+00h  1
+  56  7.0989483e-06 1.09e-04 9.35e-08  -8.8 2.73e-02    -  1.00e+00 1.00e+00h  1
+  57  6.5926600e-06 2.88e-02 1.39e-05  -9.0 6.74e-01    -  6.75e-01 5.00e-01h  2
+  58  6.3786435e-06 3.07e-02 1.68e-04  -9.0 2.07e+00    -  7.45e-01 1.26e-01h  3
+  59  6.2424205e-06 2.93e-02 3.31e-04  -9.0 4.09e+00    -  4.84e-01 4.80e-02h  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  60  6.0855830e-06 2.56e-02 2.79e-04  -9.0 7.84e-01    -  8.72e-01 1.46e-01h  3
+  61  5.7156424e-06 2.05e-02 5.10e-07  -9.0 2.83e-01    -  1.00e+00 1.00e+00h  1
+  62  5.6610535e-06 1.87e-02 2.34e-04  -9.0 9.65e-01    -  5.59e-01 9.20e-02h  4
+  63  5.6377140e-06 2.03e-02 1.85e-04  -9.0 2.22e-01    -  1.00e+00 3.14e-01h  1
+  64  5.5585867e-06 7.47e-03 4.15e-07  -9.0 2.10e-01    -  1.00e+00 1.00e+00f  1
+  65  7.4404348e-06 3.12e-02 2.03e-04  -8.6 1.50e+00    -  7.83e-01 2.40e-01h  3
+  66  7.0157822e-06 3.71e-02 1.68e-05  -8.9 2.68e-01    -  1.00e+00 8.86e-01h  1
+  67  7.1118230e-06 9.29e-03 6.14e-05  -8.9 2.17e-01    -  4.78e-01 7.42e-01h  1
+  68  6.2511908e-06 5.01e-03 1.08e-04  -8.9 1.48e-01    -  4.93e-01 1.00e+00h  1
+  69  6.3584833e-06 1.04e-02 2.35e-07  -8.9 6.35e-02    -  1.00e+00 1.00e+00h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  70  6.3245676e-06 9.29e-03 1.83e-04  -8.9 2.08e+00    -  7.86e-01 1.08e-01h  3
+  71  6.3063512e-06 4.47e-02 1.97e-04  -8.9 5.77e+00    -  2.59e-01 4.13e-02h  4
+  72  6.2762182e-06 4.26e-02 1.91e-04  -8.9 3.73e+00    -  1.83e-01 4.49e-02h  5
+  73  6.2527473e-06 2.27e-02 8.02e-05  -8.9 2.04e+00    -  6.35e-01 1.25e-01h  4
+  74  6.2258508e-06 2.59e-02 2.13e-04  -8.9 1.82e+00    -  8.15e-01 6.25e-02h  5
+  75  6.2002188e-06 2.27e-02 3.72e-04  -8.9 9.56e-01    -  1.00e+00 9.72e-02h  4
+  76  7.4678630e-06 4.33e-03 2.37e-06  -8.9 5.45e-01    -  1.00e+00 1.00e+00H  1
+  77  7.1185779e-06 3.85e-03 1.34e-06  -8.9 3.60e-01    -  1.00e+00 1.00e+00H  1
+  78  6.9476261e-06 1.20e-03 1.23e-04  -8.9 3.36e-01    -  7.15e-01 1.00e+00H  1
+  79  6.2756395e-06 3.96e-03 9.75e-07  -8.9 1.90e-01    -  1.00e+00 1.00e+00h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  80  6.1877616e-06 3.38e-02 5.90e-07  -8.9 1.18e-01    -  1.00e+00 1.00e+00h  1
+  81  6.1395869e-06 1.83e-03 1.46e-07  -8.9 3.84e-02    -  1.00e+00 1.00e+00h  1
+  82  3.7595000e-06 4.46e-04 1.97e-07  -9.7 2.33e-02    -  1.00e+00 1.00e+00h  1
+  83  3.3627962e-06 8.16e-05 4.46e-08 -10.2 8.09e-03    -  1.00e+00 1.00e+00h  1
+
+Number of Iterations....: 83
+
+                                   (scaled)                 (unscaled)
+Objective...............:   3.3627961946632613e-06    3.3627961946632613e-06
+Dual infeasibility......:   4.4588138750805266e-08    4.4588138750805266e-08
+Constraint violation....:   8.1645247007711141e-05    8.1645247007711141e-05
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   1.4213202572003139e-10    1.4213202572003139e-10
+Overall NLP error.......:   8.1645247007711141e-05    8.1645247007711141e-05
+
+
+Number of objective function evaluations             = 154
+Number of objective gradient evaluations             = 84
+Number of equality constraint evaluations            = 154
+Number of inequality constraint evaluations          = 0
+Number of equality constraint Jacobian evaluations   = 84
+Number of inequality constraint Jacobian evaluations = 0
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT                               = 1457.445
+
+EXIT: Optimal Solution Found.
+         nlp  :   t_proc      (avg)   t_wall      (avg)    n_eval
+callback_fun  |  30.00ms (357.14us)  30.00ms (357.10us)        84
+       nlp_f  | 409.00ms (  2.66ms) 411.60ms (  2.67ms)       154
+       nlp_g  |   4.43 s ( 28.77ms)   4.43 s ( 28.74ms)       154
+  nlp_grad_f  |  54.75 s (636.66ms)  54.75 s (636.67ms)        86
+   nlp_jac_g  |   1.38ks ( 16.22 s)   1.38ks ( 16.22 s)        85
+       total  |   1.46ks (  1.46ks)   1.46ks (  1.46ks)         1
+
+Breakdown of objective (including weights):
+  goal: 1.75843e-06
+  myeffort: 1.60437e-06
+[1/1] kinematics_20210427 gid 249: torque Solve_Succeeded (13 it) | muscle Solve_Succeeded (83 it) goal 1.758e-06 effort 1.604e-06 | RMS hand 1.26 mm elbow 4.26 mm | 1472s

@@ -1,0 +1,45 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+Per-mouse Spearman rho, per-reach tangling network vs M1   (n reaches: M49=14 M56=28 M58=22 M59=25 M97=24 M271=90)
+
+network                        M1 smoothing     M49     M56     M58     M59     M97    M271    mean   pos   across-mouse r
+
+cue GRU+MLP s123|trained            default   +0.33   +0.25   +0.46   -0.30   +0.13   +0.03   +0.15   5/6   -0.16
+
+cue GRU+MLP s123|trained            smooth2   +0.13   +0.05   +0.37   +0.12   -0.13   +0.22   +0.13   5/6
+
+cue GRU+MLP s123|untrained          default   +0.35   +0.09   -0.12   -0.11   +0.01   +0.00   +0.04   4/6   -0.35
+
+cue GRU+MLP s123|untrained          smooth2   +0.04   +0.27   -0.27   -0.26   +0.36   -0.06   +0.01   3/6
+
+cue GRU+lin s89|trained             default   +0.44   +0.06   +0.50   +0.13   +0.10   +0.22   +0.24   6/6   -0.27
+
+cue GRU+lin s89|trained             smooth2   +0.80   +0.30   +0.24   +0.21   -0.20   +0.01   +0.23   5/6
+
+cue GRU+lin s89|untrained           default   +0.04   +0.25   +0.15   +0.20   -0.23   -0.18   +0.04   4/6   -0.69
+
+cue GRU+lin s89|untrained           smooth2   -0.10   +0.18   -0.03   -0.09   -0.04   -0.05   -0.02   1/6
+
+cue GRU+MLP s42|trained             default   -0.09   +0.32   +0.17   -0.13   +0.15   +0.11   +0.09   4/6   -0.11
+
+cue GRU+MLP s42|trained             smooth2   +0.27   +0.17   -0.11   +0.32   -0.01   +0.23   +0.14   4/6
+
+cue GRU+MLP s42|untrained           default   -0.38   +0.10   -0.41   -0.21   +0.02   -0.17   -0.17   2/6   -0.35
+
+cue GRU+MLP s42|untrained           smooth2   -0.39   -0.39   -0.31   -0.52   +0.29   +0.04   -0.21   2/6
+
+saved top_seed_tangling.png/.svg
+
+

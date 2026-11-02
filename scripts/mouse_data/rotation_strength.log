@@ -1,0 +1,85 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+8 mice, 60 networks
+  draw 1/25
+  draw 2/25
+  draw 3/25
+  draw 4/25
+  draw 5/25
+  draw 6/25
+  draw 7/25
+  draw 8/25
+  draw 9/25
+  draw 10/25
+  draw 11/25
+  draw 12/25
+  draw 13/25
+  draw 14/25
+  draw 15/25
+  draw 16/25
+  draw 17/25
+  draw 18/25
+  draw 19/25
+  draw 20/25
+  draw 21/25
+  draw 22/25
+  draw 23/25
+  draw 24/25
+  draw 25/25
+  chunks8: 23 chunks
+  chunks5: 39 chunks
+
+========================================================================================
+R2_full distributions (the RGR denominator)
+========================================================================================
+  M1        median 0.206   10-90% 0.150-0.306   frac<0.1 0.00
+  GRU + linear  median 0.250   10-90% 0.181-0.347   frac<0.1 0.00
+  vanilla RNN   median 0.219   10-90% 0.151-0.290   frac<0.1 0.01
+  feedforward   median 0.211   10-90% 0.159-0.293   frac<0.1 0.00
+
+========================================================================================
+per-mouse
+========================================================================================
+  architecture           raw       RGR   partial  p(partial)  +ve seeds
+  GRU + linear        +0.383    -0.059    -0.038      0.2003     9/20
+  vanilla RNN         +0.215    -0.148    -0.116      0.0016     5/20 *
+  feedforward         +0.116    -0.070    -0.190      0.0000     1/20 *
+
+========================================================================================
+chunks8
+========================================================================================
+  architecture           raw       RGR   partial  p(partial)  +ve seeds
+  GRU + linear        +0.239    -0.271    -0.314      0.0000     2/20 *
+  vanilla RNN         +0.245    -0.085    -0.081      0.0325     5/20 *
+  feedforward         +0.483    +0.035    -0.168      0.0000     1/20 *
+
+========================================================================================
+chunks8 within-mouse
+========================================================================================
+  architecture           raw       RGR   partial  p(partial)  +ve seeds
+  GRU + linear        +0.323    -0.186    -0.298      0.0000     1/20 *
+  vanilla RNN         +0.275    +0.021    -0.017      0.6900     9/20
+  feedforward         +0.256    -0.005    -0.096      0.0006     5/20 *
+
+========================================================================================
+chunks5
+========================================================================================
+  architecture           raw       RGR   partial  p(partial)  +ve seeds
+  GRU + linear        +0.360    +0.107    +0.056      0.0129    15/20 *
+  vanilla RNN         +0.271    -0.019    -0.055      0.0289     6/20 *
+  feedforward         +0.483    +0.184    -0.021      0.1542     7/20
+
+========================================================================================
+chunks5 within-mouse
+========================================================================================
+  architecture           raw       RGR   partial  p(partial)  +ve seeds
+  GRU + linear        +0.069    -0.049    -0.030      0.2298     8/20
+  vanilla RNN         +0.004    -0.118    -0.096      0.0015     3/20 *
+  feedforward         +0.104    +0.036    +0.030      0.0527    13/20
+
+Wrote rotation_strength_partial.json

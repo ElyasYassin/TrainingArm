@@ -1,0 +1,65 @@
+﻿conda : Traceback (most recent call last):
+At line:1 char:302
++ ... tch {} } }; conda run -n myosuite python -u shared_rotation_seeds.py  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+  File "shared_rotation_seeds.py", line 181, in <module>
+
+    main()
+
+  File "shared_rotation_seeds.py", line 108, in main
+
+    report(res)
+
+  File "shared_rotation_seeds.py", line 136, in report
+
+    other["test_mse"] = {int(s): v["test"] for s, v in seeds_info["results"][tag].items()}
+
+  File "shared_rotation_seeds.py", line 136, in <dictcomp>
+
+    other["test_mse"] = {int(s): v["test"] for s, v in seeds_info["results"][tag].items()}
+
+ValueError: invalid literal for int() with base 10: 'best_seed'
+
+
+ERROR conda.cli.main_run:execute(49): `conda run python -u shared_rotation_seeds.py` failed. (See above for error)
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+mice ['49', '56', '58', '59', '97', '159', '164', '271']; M1 turns [0.7  0.76 0.6  0.62 0.59 0.66 0.28 0.68]
+
+figure (traj_v2, seed 42) turns: GRU+MLP [0.86 0.88 0.78 0.76 0.82 0.89 0.87 0.79]  MLP [0.68 0.69 0.73 0.65 0.68 0.43 0.75 0.72]
+
+   kin rnn done
+
+   kin mlp done
+
+   fb50only rnn done
+
+   fb50only mlp done
+
+   cue rnn done
+
+
+
+network                     |turns-M1| med           range   untr  r mice   untr   rel  seed42 rank
+
+kin-driven GRU+MLP                   0.159   [0.11, 0.19]  0.140   -0.10  -0.15  0.99       1/20
+
+     strong seeds [42, 3, 47, 401, 17]  weak seeds [71, 67, 7, 101, 307]
+
+

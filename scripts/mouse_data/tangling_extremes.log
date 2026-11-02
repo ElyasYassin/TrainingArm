@@ -1,0 +1,205 @@
+﻿conda : C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\scipy\stats\_morestats.py:3414: UserWarning: Exact 
+p-value calculation does not work if there are zeros. Switching to normal approximation.
+At line:1 char:302
++ ... tch {} } }; conda run -n myosuite python -u tangling_extremes.py *> t ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Elyas\... approximation.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+  warnings.warn("Exact p-value calculation does not work if there are "
+
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+chance (top + bottom): k=2: 1.96  k=3: 4.42  k=20pct: 16.60
+
+M1 split-half ceiling: smooth2 k=2 2.65, k=3 6.30, k=20pct 21.20  default k=2 2.35, k=3 5.75, k=20pct 19.45
+
+   fb25only done
+
+   fb25only done
+
+   fb50only done
+
+   fb50only done
+
+   cue done
+
+   cue done
+
+
+
+========================================================================================================
+
+M1 smooth2: shared extreme reaches (top + bottom, summed over 6 mice), mean over 20 seeds
+
+chance k=2 1.96  k=3 4.42  k=20pct 16.60   | M1 split-half ceiling k=2 2.65  k=3 6.30  k=20pct 21.20
+
+========================================================================================================
+
+network                                            k=2                       k=3                   k=20pct
+
+fb25only|trained|rnn         2.15 (t-p 0.431) sig  0/20 3.80 (t-p 0.044) sig  0/2013.85 (t-p 0.000) sig  0/20
+
+fb25only|trained|gru_linear  1.80 (t-p 0.354) sig  0/20 3.25 (t-p 0.000) sig  0/2012.20 (t-p 0.000) sig  0/20
+
+fb25only|trained|pure_rnn    1.30 (t-p 0.005) sig  0/20 3.00 (t-p 0.000) sig  0/2013.15 (t-p 0.000) sig  0/20
+
+fb25only|trained|mlp         1.65 (t-p 0.150) sig  0/20 4.05 (t-p 0.117) sig  0/2015.50 (t-p 0.037) sig  0/20
+
+fb25only|untrained|rnn       0.60 (t-p 0.000) sig  0/20 2.45 (t-p 0.000) sig  0/2016.35 (t-p 0.643) sig  0/20
+
+fb25only|untrained|pure_rnn  1.05 (t-p 0.000) sig  0/20 2.15 (t-p 0.000) sig  0/2012.60 (t-p 0.000) sig  0/20
+
+fb25only|untrained|mlp       0.40 (t-p 0.000) sig  0/20 1.50 (t-p 0.000) sig  0/2013.80 (t-p 0.000) sig  0/20
+
+fb50only|trained|rnn         1.15 (t-p 0.000) sig  0/20 2.90 (t-p 0.000) sig  0/2012.65 (t-p 0.000) sig  0/20
+
+fb50only|trained|gru_linear  1.65 (t-p 0.194) sig  0/20 3.10 (t-p 0.000) sig  0/2012.70 (t-p 0.000) sig  0/20
+
+fb50only|trained|pure_rnn    1.15 (t-p 0.006) sig  0/20 3.25 (t-p 0.015) sig  1/2013.70 (t-p 0.000) sig  0/20
+
+fb50only|trained|mlp         1.10 (t-p 0.001) sig  0/20 2.80 (t-p 0.000) sig  0/2013.25 (t-p 0.000) sig  0/20
+
+fb50only|untrained|rnn       1.10 (t-p 0.000) sig  0/20 3.35 (t-p 0.000) sig  0/2016.10 (t-p 0.321) sig  0/20
+
+fb50only|untrained|pure_rnn  0.25 (t-p 0.000) sig  0/20 1.70 (t-p 0.000) sig  0/20 9.30 (t-p 0.000) sig  0/20
+
+fb50only|untrained|mlp       0.40 (t-p 0.000) sig  0/20 2.25 (t-p 0.000) sig  0/2011.10 (t-p 0.000) sig  0/20
+
+cue|trained|rnn              1.60 (t-p 0.203) sig  0/20 4.20 (t-p 0.607) sig  0/2019.00 (t-p 0.001) sig  2/20
+
+cue|trained|gru_linear       2.00 (t-p 0.906) sig  1/20 4.85 (t-p 0.143) sig  0/2018.85 (t-p 0.013) sig  3/20
+
+cue|trained|pure_rnn         1.75 (t-p 0.337) sig  0/20 4.70 (t-p 0.417) sig  0/2014.30 (t-p 0.004) sig  0/20
+
+cue|untrained|rnn            1.70 (t-p 0.310) sig  0/20 4.55 (t-p 0.730) sig  0/2014.35 (t-p 0.001) sig  0/20
+
+cue|untrained|pure_rnn       1.85 (t-p 0.662) sig  0/20 5.20 (t-p 0.074) sig  1/2017.00 (t-p 0.636) sig  2/20
+
+
+
+  trained vs untrained (Wilcoxon paired by seed), k=20pct:
+
+    fb25only|trained|rnn         trained 13.85  untrained 16.35  p 0.009
+
+    fb25only|trained|gru_linear  trained 12.20  untrained 16.35  p 0.000
+
+    fb25only|trained|pure_rnn    trained 13.15  untrained 12.60  p 0.437
+
+    fb25only|trained|mlp         trained 15.50  untrained 13.80  p 0.038
+
+    fb50only|trained|rnn         trained 12.65  untrained 16.10  p 0.002
+
+    fb50only|trained|gru_linear  trained 12.70  untrained 16.10  p 0.001
+
+    fb50only|trained|pure_rnn    trained 13.70  untrained  9.30  p 0.000
+
+    fb50only|trained|mlp         trained 13.25  untrained 11.10  p 0.000
+
+    cue|trained|rnn              trained 19.00  untrained 14.35  p 0.000
+
+    cue|trained|gru_linear       trained 18.85  untrained 14.35  p 0.000
+
+    cue|trained|pure_rnn         trained 14.30  untrained 17.00  p 0.023
+
+
+
+========================================================================================================
+
+M1 default: shared extreme reaches (top + bottom, summed over 6 mice), mean over 20 seeds
+
+chance k=2 1.96  k=3 4.42  k=20pct 16.60   | M1 split-half ceiling k=2 2.35  k=3 5.75  k=20pct 19.45
+
+========================================================================================================
+
+network                                            k=2                       k=3                   k=20pct
+
+fb25only|trained|rnn         0.70 (t-p 0.000) sig  0/20 1.75 (t-p 0.000) sig  0/2011.40 (t-p 0.000) sig  0/20
+
+fb25only|trained|gru_linear  0.50 (t-p 0.000) sig  0/20 1.05 (t-p 0.000) sig  0/2011.00 (t-p 0.000) sig  0/20
+
+fb25only|trained|pure_rnn    0.70 (t-p 0.000) sig  0/20 1.95 (t-p 0.000) sig  0/2013.40 (t-p 0.000) sig  0/20
+
+fb25only|trained|mlp         0.55 (t-p 0.000) sig  0/20 1.70 (t-p 0.000) sig  0/2011.65 (t-p 0.000) sig  0/20
+
+fb25only|untrained|rnn       0.75 (t-p 0.000) sig  0/20 2.75 (t-p 0.000) sig  0/2012.50 (t-p 0.000) sig  0/20
+
+fb25only|untrained|pure_rnn  0.85 (t-p 0.000) sig  0/20 2.55 (t-p 0.000) sig  0/2011.15 (t-p 0.000) sig  0/20
+
+fb25only|untrained|mlp       0.55 (t-p 0.000) sig  0/20 2.35 (t-p 0.000) sig  0/2010.10 (t-p 0.000) sig  0/20
+
+fb50only|trained|rnn         0.70 (t-p 0.000) sig  0/20 2.10 (t-p 0.000) sig  0/20 9.85 (t-p 0.000) sig  0/20
+
+fb50only|trained|gru_linear  0.70 (t-p 0.000) sig  0/20 1.45 (t-p 0.000) sig  0/20 9.70 (t-p 0.000) sig  0/20
+
+fb50only|trained|pure_rnn    0.60 (t-p 0.000) sig  0/20 1.80 (t-p 0.000) sig  0/2012.15 (t-p 0.000) sig  0/20
+
+fb50only|trained|mlp         1.10 (t-p 0.000) sig  0/20 3.00 (t-p 0.000) sig  0/2014.65 (t-p 0.000) sig  0/20
+
+fb50only|untrained|rnn       0.55 (t-p 0.000) sig  0/20 2.45 (t-p 0.000) sig  0/2012.20 (t-p 0.000) sig  0/20
+
+fb50only|untrained|pure_rnn  0.25 (t-p 0.000) sig  0/20 1.30 (t-p 0.000) sig  0/2011.50 (t-p 0.000) sig  0/20
+
+fb50only|untrained|mlp       0.50 (t-p 0.000) sig  0/20 1.75 (t-p 0.000) sig  0/2011.65 (t-p 0.000) sig  0/20
+
+cue|trained|rnn              1.80 (t-p 0.517) sig  0/20 4.50 (t-p 0.857) sig  0/2016.45 (t-p 0.863) sig  0/20
+
+cue|trained|gru_linear       0.95 (t-p 0.000) sig  0/20 3.90 (t-p 0.170) sig  0/2014.55 (t-p 0.018) sig  1/20
+
+cue|trained|pure_rnn         1.95 (t-p 0.945) sig  0/20 4.15 (t-p 0.559) sig  0/2016.65 (t-p 0.941) sig  1/20
+
+cue|untrained|rnn            1.90 (t-p 0.795) sig  0/20 4.60 (t-p 0.662) sig  0/2017.95 (t-p 0.160) sig  1/20
+
+cue|untrained|pure_rnn       2.40 (t-p 0.153) sig  1/20 5.00 (t-p 0.159) sig  1/2016.55 (t-p 0.948) sig  0/20
+
+
+
+  trained vs untrained (Wilcoxon paired by seed), k=20pct:
+
+    fb25only|trained|rnn         trained 11.40  untrained 12.50  p 0.133
+
+    fb25only|trained|gru_linear  trained 11.00  untrained 12.50  p 0.096
+
+    fb25only|trained|pure_rnn    trained 13.40  untrained 11.15  p 0.001
+
+    fb25only|trained|mlp         trained 11.65  untrained 10.10  p 0.011
+
+    fb50only|trained|rnn         trained  9.85  untrained 12.20  p 0.001
+
+    fb50only|trained|gru_linear  trained  9.70  untrained 12.20  p 0.003
+
+    fb50only|trained|pure_rnn    trained 12.15  untrained 11.50  p 0.262
+
+    fb50only|trained|mlp         trained 14.65  untrained 11.65  p 0.000
+
+    cue|trained|rnn              trained 16.45  untrained 17.95  p 0.150
+
+    cue|trained|gru_linear       trained 14.55  untrained 17.95  p 0.014
+
+    cue|trained|pure_rnn         trained 16.65  untrained 16.55  p 0.913
+
+
+
+Top-3 seeds from seed_mean_p (M1 smooth2):
+
+  cue|trained|rnn s123: k=2 top 1 bottom 0 (p 0.870)  k=3 top 2 bottom 2 (p 0.665)  k=20pct top 9 bottom 12 (p 0.133)
+
+  cue|trained|gru_linear s89: k=2 top 0 bottom 2 (p 0.607)  k=3 top 3 bottom 4 (p 0.131)  k=20pct top 9 bottom 11 (p 0.205)
+
+  cue|trained|rnn s42: k=2 top 2 bottom 1 (p 0.310)  k=3 top 2 bottom 3 (p 0.465)  k=20pct top 11 bottom 12 (p 0.043)
+
+

@@ -1,0 +1,73 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+== 6 mice
+== without M97
+
+=========== 6 mice
+ M1 log T per mouse: {'49': -3.0, '56': -2.75, '58': -2.69, '59': -2.66, '97': -2.35, '271': -3.11}
+
+ A  reach split-half of the across-mouse log-T vector (median over splits)
+   M1                 Spearman half +0.60  Pearson half +0.58 [-0.07, +0.95]  -> full (SB) +0.74
+   kinematics         Spearman half -0.03  Pearson half -0.01 [-0.83, +0.82]  -> full (SB) -0.02
+   muscles            Spearman half +0.60  Pearson half +0.65 [+0.14, +0.94]  -> full (SB) +0.79
+   GRU+lin|trained    Spearman half +0.83  Pearson half +0.79 [+0.32, +0.97]  -> full (SB) +0.88
+   GRU+lin|untrained  Spearman half +0.26  Pearson half +0.41 [-0.14, +0.90]  -> full (SB) +0.58
+
+ B  M1 unit split-half: Spearman +0.60  Pearson +0.60 -> full (SB) +0.75
+
+ C  bootstrap over reaches
+   M1                 reliability +0.65   stable mouse pairs 3/15
+   kinematics         reliability -0.71   stable mouse pairs 0/15
+   muscles            reliability +0.67   stable mouse pairs 6/15
+   GRU+lin|trained    reliability +0.83   stable mouse pairs 9/15
+   GRU+lin|untrained  reliability +0.19   stable mouse pairs 3/15
+   M1 95% CIs: {'49': [-3.04, -2.48], '56': [-2.85, -2.37], '58': [-2.64, -1.96], '59': [-2.76, -2.23], '97': [-2.67, -1.9], '271': [-3.06, -2.4]}
+
+ D  noise-matched (14 reaches, 33 units): Spearman vs full +0.77; range of log T 0.76 -> 0.60
+    {'49': -2.79, '56': -2.41, '58': -2.22, '59': -2.25, '97': -2.19, '271': -2.26}
+
+ E  population split-half reliability {'49': 0.83, '56': 0.71, '58': 0.46, '59': 0.63, '97': 0.51, '271': 0.86}
+    rho(reliability, M1 log T): full -0.83 (p 0.04), noise-matched -0.77 (p 0.07)
+
+ F  n = 6: r needed for p<.05 = 0.81; M1 reliability 0.74
+   kinematics         max attainable r 0.00   power at that r 0.05
+   muscles            max attainable r 0.76   power at that r 0.41
+   GRU+lin|trained    max attainable r 0.81   power at that r 0.49
+   GRU+lin|untrained  max attainable r 0.65   power at that r 0.27
+
+=========== without M97
+ M1 log T per mouse: {'49': -3.0, '56': -2.75, '58': -2.69, '59': -2.66, '271': -3.11}
+
+ A  reach split-half of the across-mouse log-T vector (median over splits)
+   M1                 Spearman half +0.60  Pearson half +0.61 [-0.33, +0.96]  -> full (SB) +0.76
+   kinematics         Spearman half -0.10  Pearson half -0.19 [-0.91, +0.81]  -> full (SB) -0.48
+   muscles            Spearman half +0.80  Pearson half +0.73 [+0.15, +0.97]  -> full (SB) +0.84
+   GRU+lin|trained    Spearman half +0.80  Pearson half +0.77 [+0.28, +0.97]  -> full (SB) +0.87
+   GRU+lin|untrained  Spearman half -0.20  Pearson half -0.22 [-0.86, +0.79]  -> full (SB) -0.58
+
+ B  M1 unit split-half: Spearman +0.50  Pearson +0.59 -> full (SB) +0.74
+
+ C  bootstrap over reaches
+   M1                 reliability +0.45   stable mouse pairs 2/10
+   kinematics         reliability -1.87   stable mouse pairs 0/10
+   muscles            reliability +0.73   stable mouse pairs 5/10
+   GRU+lin|trained    reliability +0.82   stable mouse pairs 6/10
+   GRU+lin|untrained  reliability -1.15   stable mouse pairs 0/10
+   M1 95% CIs: {'49': [-3.06, -2.54], '56': [-2.84, -2.38], '58': [-2.64, -1.95], '59': [-2.75, -2.23], '271': [-3.06, -2.39]}
+
+ D  noise-matched (14 reaches, 33 units): Spearman vs full +0.60; range of log T 0.45 -> 0.56
+    {'49': -2.78, '56': -2.42, '58': -2.22, '59': -2.25, '271': -2.28}
+
+ E  population split-half reliability {'49': 0.83, '56': 0.71, '58': 0.45, '59': 0.63, '271': 0.86}
+    rho(reliability, M1 log T): full -0.90 (p 0.04), noise-matched -0.70 (p 0.19)
+
+ F  n = 5: r needed for p<.05 = 0.88; M1 reliability 0.76
+   kinematics         max attainable r 0.00   power at that r 0.05
+   muscles            max attainable r 0.80   power at that r 0.35
+   GRU+lin|trained    max attainable r 0.81   power at that r 0.37
+   GRU+lin|untrained  max attainable r 0.00   power at that r 0.05

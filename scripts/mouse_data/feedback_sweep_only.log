@@ -1,0 +1,33 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+M1 averages (fixed) and shuffles ...
+resuming: 6 rows already saved
+   kin|trained|mlp              eigscore=0.541 antisym=0.546 r2_skew=0.29 tangling=1.45e+04 r2_in=0.813 pr=5.32  shape real 0.758 shuf 0.567  fit 0.685
+   kin|untrained|mlp            eigscore=0.353 antisym=0.288 r2_skew=0.175 tangling=3.17e+04 r2_in=0.94 pr=3.27  shape real 0.786 shuf 0.581
+   fb25only|trained|rnn         eigscore=0.67 antisym=0.7 r2_skew=0.346 tangling=1.42e+04 r2_in=0.78 pr=3.7  shape real 0.807 shuf 0.603  fit 0.592
+   fb25only|trained|gru_linear  eigscore=0.643 antisym=0.684 r2_skew=0.333 tangling=1.54e+04 r2_in=0.769 pr=3.97  shape real 0.746 shuf 0.589  fit 0.587
+   fb25only|trained|pure_rnn    eigscore=0.573 antisym=0.603 r2_skew=0.258 tangling=2.65e+04 r2_in=0.705 pr=5.6  shape real 0.773 shuf 0.606  fit 0.571
+   fb25only|trained|mlp         eigscore=0.572 antisym=0.564 r2_skew=0.221 tangling=7.24e+04 r2_in=0.699 pr=5  shape real 0.724 shuf 0.561  fit 0.557
+   fb25only|untrained|rnn       eigscore=0.74 antisym=0.656 r2_skew=0.397 tangling=1.22e+04 r2_in=0.728 pr=3.04  shape real 0.701 shuf 0.525
+   fb25only|untrained|pure_rnn  eigscore=0.401 antisym=0.338 r2_skew=0.23 tangling=3.28e+04 r2_in=0.7 pr=3.52  shape real 0.685 shuf 0.576
+   fb25only|untrained|mlp       eigscore=0.37 antisym=0.292 r2_skew=0.138 tangling=7.06e+04 r2_in=0.716 pr=3.26  shape real 0.684 shuf 0.542
+   fb50only|trained|rnn         eigscore=0.742 antisym=0.759 r2_skew=0.403 tangling=1.33e+04 r2_in=0.757 pr=3.6  shape real 0.864 shuf 0.662  fit 0.495
+   fb50only|trained|gru_linear  eigscore=0.678 antisym=0.725 r2_skew=0.39 tangling=1.44e+04 r2_in=0.741 pr=3.97  shape real 0.825 shuf 0.632  fit 0.493
+   fb50only|trained|pure_rnn    eigscore=0.636 antisym=0.686 r2_skew=0.285 tangling=2.86e+04 r2_in=0.651 pr=5.71  shape real 0.700 shuf 0.491  fit 0.474
+   fb50only|trained|mlp         eigscore=0.652 antisym=0.702 r2_skew=0.267 tangling=2.72e+04 r2_in=0.644 pr=5.3  shape real 0.728 shuf 0.578  fit 0.459
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   fb50only|untrained|rnn       eigscore=0.747 antisym=0.666 r2_skew=0.409 tangling=1.25e+04 r2_in=0.648 pr=3.14  shape real 0.575 shuf 0.483
+   fb50only|untrained|pure_rnn  eigscore=0.467 antisym=0.443 r2_skew=0.273 tangling=2.55e+04 r2_in=0.624 pr=3.53  shape real 0.585 shuf 0.505
+   fb50only|untrained|mlp       eigscore=0.398 antisym=0.312 r2_skew=0.179 tangling=3.33e+04 r2_in=0.625 pr=3.35  shape real 0.579 shuf 0.494
+wrote feedback_sweep.json
+Saved feedback_sweep.png/.svg

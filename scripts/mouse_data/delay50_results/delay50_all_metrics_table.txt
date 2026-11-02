@@ -1,0 +1,28 @@
+Delay 50 (fb50only), 6 mice, reach-averaged; networks = median over 20 seeds.
+p = trained vs untrained, Wilcoxon paired by seed, Holm over 162 tests. Source: metrics_vs_untrained.json
+
+                           Tangling      R2_skew  Complex-eig      Antisym  Circulation    Net turns
+M1                            0.066        0.709        0.855        0.883        0.092        0.718
+M1 spike-shuffled             0.130        0.669        0.824        0.869        0.090        0.699
+kinematics (feedback)         0.709        0.133        0.237        0.204        0.105        0.821
+muscles                       0.676        0.107        0.240        0.270        0.067        0.510
+
+GRU+MLP trained               0.132        0.540        0.749        0.757        0.100        0.776
+GRU+MLP untrained             0.317        0.438        0.773        0.639        0.124        0.980
+  p_holm                      3e-04        3e-04        3e-01        3e-04        3e-04        3e-04
+
+GRU+lin trained               0.137        0.555        0.740        0.743        0.103        0.806
+GRU+lin untrained             0.317        0.438        0.773        0.639        0.124        0.980
+  p_holm                      3e-04        3e-04        3e-02        3e-04        6e-04        3e-04
+
+LSTM trained                  0.133        0.544        0.720        0.696        0.102        0.790
+LSTM untrained                0.314        0.445        0.772        0.653        0.125        0.985
+  p_holm                      3e-04        3e-04        3e-04        7e-03        3e-04        3e-04
+
+vanilla RNN trained           0.188        0.467        0.717        0.773        0.107        0.834
+vanilla RNN untrained         0.444        0.371        0.606        0.568        0.121        0.987
+  p_holm                      3e-04        3e-04        3e-04        3e-04        3e-04        3e-04
+
+MLP trained                   0.277        0.366        0.666        0.729        0.096        0.744
+MLP untrained                 0.437        0.283        0.617        0.581        0.111        0.971
+  p_holm                      3e-04        3e-04        1e-03        3e-04        3e-04        3e-04

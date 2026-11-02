@@ -1,0 +1,47 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+  draw 1/25
+  draw 2/25
+  draw 3/25
+  draw 4/25
+  draw 5/25
+  draw 6/25
+  draw 7/25
+  draw 8/25
+  draw 9/25
+  draw 10/25
+  draw 11/25
+  draw 12/25
+  draw 13/25
+  draw 14/25
+  draw 15/25
+  draw 16/25
+  draw 17/25
+  draw 18/25
+  draw 19/25
+  draw 20/25
+  draw 21/25
+  draw 22/25
+  draw 23/25
+  draw 24/25
+  draw 25/25
+
+======================================================================================
+Tangling vs R2_skew: does either survive the R2_full control?
+(averaged estimator, 8 mice, 20 seeds)
+======================================================================================
+  metric    architecture          raw   partial  p(partial)  +ve seeds
+  tangling  GRU + linear       +0.277    +0.233      0.0000    18/20 *
+  tangling  vanilla RNN        +0.351    +0.313      0.0000    20/20 *
+  tangling  feedforward        +0.102    +0.301      0.0000    19/20 *
+
+  r2_skew   GRU + linear       +0.557    -0.120      0.0591     7/20
+  r2_skew   vanilla RNN        +0.327    -0.133      0.1455     7/20
+  r2_skew   feedforward        +0.200    -0.260      0.0000     0/20 *
+
+Wrote tangling_control.json

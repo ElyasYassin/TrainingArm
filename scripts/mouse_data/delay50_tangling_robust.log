@@ -1,0 +1,88 @@
+  raw   K3  a0.05 median rnn -0.27( 5)  gru_l -0.25( 5)  lstm +0.14(12)  pure_ +0.08(13)  mlp -0.02(10)
+  raw   K3  a0.05 p90    rnn -0.31( 4)  gru_l -0.21( 5)  lstm -0.04( 9)  pure_ +0.33(17)  mlp +0.53(18)
+  raw   K3  a0.1  median rnn -0.32( 5)  gru_l -0.30( 4)  lstm +0.21(14)  pure_ +0.07(12)  mlp +0.02(10)
+  raw   K3  a0.1  p90    rnn -0.25( 4)  gru_l -0.10( 6)  lstm -0.11( 8)  pure_ +0.33(14)  mlp +0.44(17)
+  raw   K3  a0.2  median rnn -0.42( 4)  gru_l -0.36( 3)  lstm +0.24(16)  pure_ -0.02( 7)  mlp +0.06(13)
+  raw   K3  a0.2  p90    rnn -0.17( 6)  gru_l -0.01( 9)  lstm -0.09( 8)  pure_ +0.31(14)  mlp +0.35(14)
+  raw   K6  a0.05 median rnn +0.42(18)  gru_l +0.35(15)  lstm +0.59(20)  pure_ +0.33(15)  mlp +0.35(17)
+  raw   K6  a0.05 p90    rnn -0.11( 5)  gru_l -0.29( 6)  lstm -0.04( 8)  pure_ +0.10(12)  mlp +0.59(19)
+  raw   K6  a0.1  median rnn +0.39(17)  gru_l +0.31(16)  lstm +0.55(19)  pure_ +0.24(16)  mlp +0.19(14)
+  raw   K6  a0.1  p90    rnn -0.18( 6)  gru_l -0.31( 5)  lstm -0.16( 5)  pure_ +0.15(14)  mlp +0.62(19)
+  raw   K6  a0.2  median rnn +0.27(16)  gru_l +0.13(15)  lstm +0.51(19)  pure_ +0.17(13)  mlp +0.03( 9)
+  raw   K6  a0.2  p90    rnn -0.24( 6)  gru_l -0.38( 2)  lstm -0.26( 4)  pure_ +0.19(16)  mlp +0.58(19)
+  raw   K10 a0.05 median rnn +0.61(20)  gru_l +0.50(18)  lstm +0.72(19)  pure_ +0.40(16)  mlp +0.54(19)
+  raw   K10 a0.05 p90    rnn -0.04(10)  gru_l -0.21( 6)  lstm +0.01(10)  pure_ +0.27(16)  mlp +0.62(20)
+  raw   K10 a0.1  median rnn +0.58(20)  gru_l +0.46(17)  lstm +0.75(20)  pure_ +0.37(17)  mlp +0.47(18)
+  raw   K10 a0.1  p90    rnn -0.17( 7)  gru_l -0.30( 4)  lstm -0.22( 6)  pure_ +0.26(15)  mlp +0.61(20)
+  raw   K10 a0.2  median rnn +0.54(19)  gru_l +0.38(16)  lstm +0.72(19)  pure_ +0.39(15)  mlp +0.29(15)
+  raw   K10 a0.2  p90    rnn -0.20( 5)  gru_l -0.34( 4)  lstm -0.30( 3)  pure_ +0.18(14)  mlp +0.67(20)
+  soft  K3  a0.05 median rnn -0.45( 1)  gru_l -0.34( 6)  lstm -0.06( 6)  pure_ -0.10(10)  mlp -0.34( 0)
+  soft  K3  a0.05 p90    rnn -0.30( 6)  gru_l -0.08(10)  lstm -0.30( 4)  pure_ +0.24(13)  mlp +0.18(14)
+  soft  K3  a0.1  median rnn -0.47( 2)  gru_l -0.34( 3)  lstm +0.02( 9)  pure_ -0.06( 7)  mlp -0.24( 4)
+  soft  K3  a0.1  p90    rnn -0.29( 7)  gru_l -0.01(10)  lstm -0.37( 3)  pure_ +0.25(14)  mlp +0.06( 9)
+  soft  K3  a0.2  median rnn -0.51( 1)  gru_l -0.30( 2)  lstm +0.05( 9)  pure_ -0.06( 9)  mlp -0.17( 4)
+  soft  K3  a0.2  p90    rnn -0.27( 7)  gru_l +0.02(10)  lstm -0.38( 3)  pure_ +0.22(13)  mlp +0.02( 9)
+  soft  K6  a0.05 median rnn +0.70(20)  gru_l +0.61(19)  lstm +0.75(19)  pure_ +0.46(15)  mlp +0.62(19)
+  soft  K6  a0.05 p90    rnn +0.33(17)  gru_l -0.02(10)  lstm +0.34(19)  pure_ +0.39(18)  mlp +0.26(20)
+  soft  K6  a0.1  median rnn +0.75(20)  gru_l +0.66(18)  lstm +0.77(19)  pure_ +0.39(16)  mlp +0.41(17)
+  soft  K6  a0.1  p90    rnn +0.23(16)  gru_l +0.08(12)  lstm +0.32(19)  pure_ +0.50(20)  mlp +0.31(20)
+  soft  K6  a0.2  median rnn +0.68(19)  gru_l +0.52(16)  lstm +0.79(20)  pure_ +0.37(14)  mlp +0.33(16)
+  soft  K6  a0.2  p90    rnn +0.13(14)  gru_l -0.11( 9)  lstm +0.17(16)  pure_ +0.52(20)  mlp +0.41(20)
+  soft  K10 a0.05 median rnn +0.71(20)  gru_l +0.64(20)  lstm +0.74(19)  pure_ +0.38(18)  mlp +0.71(20)
+  soft  K10 a0.05 p90    rnn +0.28(16)  gru_l +0.28(15)  lstm +0.28(18)  pure_ +0.41(17)  mlp +0.29(20)
+  soft  K10 a0.1  median rnn +0.74(20)  gru_l +0.65(19)  lstm +0.81(19)  pure_ +0.46(16)  mlp +0.62(18)
+  soft  K10 a0.1  p90    rnn +0.28(16)  gru_l +0.21(15)  lstm +0.28(19)  pure_ +0.41(17)  mlp +0.37(20)
+  soft  K10 a0.2  median rnn +0.74(20)  gru_l +0.62(19)  lstm +0.88(20)  pure_ +0.50(17)  mlp +0.47(17)
+  soft  K10 a0.2  p90    rnn +0.29(17)  gru_l +0.13(14)  lstm +0.24(19)  pure_ +0.53(19)  mlp +0.50(20)
+  range K3  a0.05 median rnn -0.42( 1)  gru_l -0.27( 6)  lstm -0.05( 7)  pure_ -0.11(10)  mlp -0.36( 0)
+  range K3  a0.05 p90    rnn -0.27( 5)  gru_l +0.02(10)  lstm -0.33( 3)  pure_ +0.21(13)  mlp +0.05(10)
+  range K3  a0.1  median rnn -0.48( 2)  gru_l -0.21( 5)  lstm -0.06( 8)  pure_ -0.15( 7)  mlp -0.42( 2)
+  range K3  a0.1  p90    rnn -0.30( 7)  gru_l +0.05(10)  lstm -0.36( 3)  pure_ +0.24(14)  mlp -0.00( 9)
+  range K3  a0.2  median rnn -0.53( 1)  gru_l -0.20( 3)  lstm -0.08( 9)  pure_ -0.12(10)  mlp -0.40( 4)
+  range K3  a0.2  p90    rnn -0.26( 6)  gru_l +0.10(11)  lstm -0.34( 3)  pure_ +0.20(12)  mlp -0.11( 9)
+  range K6  a0.05 median rnn +0.16(14)  gru_l +0.12(12)  lstm +0.15(15)  pure_ -0.02(10)  mlp +0.10(15)
+  range K6  a0.05 p90    rnn +0.26(15)  gru_l -0.06( 9)  lstm +0.26(18)  pure_ +0.21(15)  mlp -0.06( 8)
+  range K6  a0.1  median rnn +0.22(15)  gru_l +0.15(13)  lstm +0.25(17)  pure_ +0.05(10)  mlp +0.26(20)
+  range K6  a0.1  p90    rnn +0.11(14)  gru_l -0.05(10)  lstm +0.18(15)  pure_ +0.26(16)  mlp -0.04( 8)
+  range K6  a0.2  median rnn +0.35(17)  gru_l +0.26(16)  lstm +0.49(20)  pure_ +0.20(14)  mlp +0.54(20)
+  range K6  a0.2  p90    rnn +0.08(13)  gru_l -0.18( 8)  lstm +0.14(16)  pure_ +0.37(20)  mlp +0.05(13)
+  range K10 a0.05 median rnn +0.70(20)  gru_l +0.58(19)  lstm +0.60(19)  pure_ +0.28(15)  mlp +0.72(20)
+  range K10 a0.05 p90    rnn +0.17(14)  gru_l +0.12(13)  lstm +0.17(18)  pure_ +0.28(17)  mlp +0.10(18)
+  range K10 a0.1  median rnn +0.76(20)  gru_l +0.63(18)  lstm +0.69(19)  pure_ +0.41(16)  mlp +0.73(20)
+  range K10 a0.1  p90    rnn +0.14(15)  gru_l +0.03(12)  lstm +0.12(16)  pure_ +0.26(16)  mlp +0.15(19)
+  range K10 a0.2  median rnn +0.75(20)  gru_l +0.62(18)  lstm +0.74(20)  pure_ +0.51(16)  mlp +0.67(19)
+  range K10 a0.2  p90    rnn +0.16(16)  gru_l -0.03( 9)  lstm +0.09(17)  pure_ +0.38(18)  mlp +0.25(19)
+
+Across variants (median [min, max]); n_pos = seeds out of 20 with partial > 0
+
+ M1 norm: ALL (54 variants)
+                          r trained         r untrained           partial r           n_pos
+   GRU+MLP      +0.15 [-0.45,+0.77] +0.33 [-0.20,+0.61] +0.14 [-0.53,+0.76]      14 [1-20]
+   GRU+lin      +0.11 [-0.35,+0.68] +0.33 [-0.20,+0.61] +0.02 [-0.38,+0.66]      10 [2-20]
+   LSTM         +0.20 [-0.46,+0.91] +0.34 [-0.31,+0.64] +0.17 [-0.38,+0.88]      16 [3-20]
+   vanilla RNN  +0.27 [-0.07,+0.77] +0.31 [-0.34,+0.78] +0.26 [-0.15,+0.53]      15 [7-20]
+   MLP          +0.26 [-0.50,+0.80] +0.58 [-0.33,+0.77] +0.29 [-0.42,+0.73]      17 [0-20]
+
+ M1 norm: raw (18 variants)
+                          r trained         r untrained           partial r           n_pos
+   GRU+MLP      +0.16 [-0.37,+0.65] +0.40 [+0.23,+0.61] -0.17 [-0.42,+0.61]       6 [4-20]
+   GRU+lin      +0.13 [-0.35,+0.61] +0.40 [+0.23,+0.61] -0.21 [-0.38,+0.50]       6 [2-18]
+   LSTM         +0.23 [-0.19,+0.81] +0.45 [+0.24,+0.60] +0.08 [-0.30,+0.75]      11 [3-20]
+   vanilla RNN  +0.25 [+0.07,+0.73] +0.52 [+0.10,+0.73] +0.25 [-0.02,+0.40]      14 [7-17]
+   MLP          +0.26 [-0.07,+0.68] +0.61 [+0.42,+0.69] +0.46 [-0.02,+0.67]      17 [9-20]
+
+ M1 norm: soft (18 variants)
+                          r trained         r untrained           partial r           n_pos
+   GRU+MLP      +0.37 [-0.45,+0.77] +0.31 [+0.18,+0.46] +0.28 [-0.51,+0.75]      16 [1-20]
+   GRU+lin      +0.34 [-0.28,+0.68] +0.31 [+0.18,+0.46] +0.11 [-0.34,+0.66]      13 [2-20]
+   LSTM         +0.36 [-0.45,+0.91] +0.33 [+0.08,+0.49] +0.28 [-0.38,+0.88]      19 [3-20]
+   vanilla RNN  +0.44 [+0.03,+0.77] +0.23 [-0.18,+0.78] +0.39 [-0.10,+0.53]      16 [7-20]
+   MLP          +0.38 [-0.43,+0.80] +0.52 [-0.30,+0.77] +0.32 [-0.34,+0.71]      17 [0-20]
+
+ M1 norm: range (18 variants)
+                          r trained         r untrained           partial r           n_pos
+   GRU+MLP      +0.09 [-0.44,+0.77] +0.20 [-0.20,+0.55] +0.15 [-0.53,+0.76]      14 [1-20]
+   GRU+lin      +0.08 [-0.17,+0.67] +0.20 [-0.20,+0.55] +0.04 [-0.27,+0.63]      10 [3-19]
+   LSTM         +0.03 [-0.46,+0.80] +0.15 [-0.31,+0.64] +0.15 [-0.36,+0.74]      16 [3-20]
+   vanilla RNN  +0.24 [-0.07,+0.76] +0.11 [-0.34,+0.68] +0.22 [-0.15,+0.51]      14 [7-20]
+   MLP          +0.10 [-0.50,+0.79] +0.43 [-0.33,+0.72] +0.08 [-0.42,+0.73]      14 [0-20]

@@ -1,0 +1,26 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+built 80 untrained networks
+
+  arch         untrained MSE   trained MSE   (median over seeds)
+  rnn                0.11276       0.00667
+  gru_linear         0.11189       0.00702
+  pure_rnn           0.11318       0.00696
+  mlp                0.11279       0.00810
+   M49: 14 reaches
+   M56: 28 reaches
+   M58: 22 reaches
+   M59: 25 reaches
+   M97: 24 reaches
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   M271: 90 reaches
+
+wrote best_seed_points_untrained.pkl, untrained_mse.json
+The batch file cannot be found.
+ERROR conda.cli.main_run:execute(49): `conda run python -u build_untrained.py` failed. (See above for error)

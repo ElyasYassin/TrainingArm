@@ -1,0 +1,157 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   M49: 14 reaches
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   M56: 28 reaches
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   M58: 22 reaches
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   M59: 25 reaches
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   M97: 24 reaches
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+Optimization failed.
+Desired error not necessarily achieved due to precision loss.
+   M271: 90 reaches
+
+================================================================================================
+PER REACH: real vs spike-shuffled (same counts, random times), 203 reaches
+================================================================================================
+  raw_counts    R2_skew 0.0295 vs 0.0344 (36% real>shuf, p=0.00048) | Complex-eig 0.0927 vs 0.126 (27% real>shuf, p=3.8e-15) | Antisym 0.0624 vs 0.0743 (38% real>shuf, p=6.3e-07) | Circulation 0.305 vs 0.325 (43% real>shuf, p=0.85) | Tangling 1.28e+05 vs 1.4e+05 (36% real>shuf, p=0.00031)
+  raw_smoothed  R2_skew 0.522 vs 0.502 (49% real>shuf, p=0.92) | Complex-eig 0.759 vs 0.747 (60% real>shuf, p=0.1) | Antisym 0.762 vs 0.758 (55% real>shuf, p=0.96) | Circulation 0.129 vs 0.125 (53% real>shuf, p=0.48) | Tangling 4e+03 vs 4.5e+03 (41% real>shuf, p=0.016)
+  standard      R2_skew 0.643 vs 0.654 (40% real>shuf, p=0.0016) | Complex-eig 0.821 vs 0.826 (45% real>shuf, p=0.0046) | Antisym 0.859 vs 0.86 (47% real>shuf, p=0.02) | Circulation 0.0906 vs 0.091 (50% real>shuf, p=0.63) | Tangling 1.8e+03 vs 1.79e+03 (52% real>shuf, p=0.15)
+
+================================================================================================
+AVERAGED per mouse: mice where real beats its shuffle (p < .05) of 6
+================================================================================================
+  raw_counts    R2_skew 1/6 (real 0.0412 vs 0.0359) | Complex-eig 1/6 (real 0.131 vs 0.122) | Antisym 0/6 (real 0.0796 vs 0.0695) | Circulation 1/6 (real 0.155 vs 0.365) | Tangling 2/6 (real 6.36e+04 vs 9.37e+04)
+  raw_smoothed  R2_skew 0/6 (real 0.582 vs 0.61) | Complex-eig 1/6 (real 0.809 vs 0.776) | Antisym 0/6 (real 0.843 vs 0.818) | Circulation 0/6 (real 0.13 vs 0.13) | Tangling 5/6 (real 1.39e+03 vs 3.33e+03)
+  standard      R2_skew 1/6 (real 0.748 vs 0.751) | Complex-eig 0/6 (real 0.85 vs 0.856) | Antisym 0/6 (real 0.915 vs 0.903) | Circulation 0/6 (real 0.0875 vs 0.0951) | Tangling 0/6 (real 1.26e+03 vs 1.3e+03)
+
+wrote m1_minimal_preproc.json

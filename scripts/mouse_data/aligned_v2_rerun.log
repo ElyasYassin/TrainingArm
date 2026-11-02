@@ -1,0 +1,260 @@
+alignment check over 524 reaches
+  start_time_kinematics : 0.226667 .. 0.226667 (1 unique)
+  end_time_kinematics   : 0.560000 .. 0.560000 (1 unique)
+  model window          : 0.333333 s (= 50.0 frames)
+  clip_dur - reach_dur  : 0.660000 .. 0.660000 -> start_time is the reach onset
+  true reach duration   : p10=0.107 med=0.253 p90=0.657 s; 39% exceed the model window
+
+building M1 on the model window ...
+  variant 'all': 8 mice, 409 reaches
+  variant 'keep': 8 mice, 213 reaches
+
+per-mouse metrics [aligned, all]:
+  M49: n= 23  m1_eig=0.772 rnn_eig=0.759 mlp_eig=0.716
+  M56: n= 40  m1_eig=0.727 rnn_eig=0.767 mlp_eig=0.704
+  M58: n= 26  m1_eig=0.751 rnn_eig=0.758 mlp_eig=0.664
+  M59: n= 33  m1_eig=0.674 rnn_eig=0.656 mlp_eig=0.572
+  M97: n=115  m1_eig=0.813 rnn_eig=0.789 mlp_eig=0.686
+  M159: n= 43  m1_eig=0.589 rnn_eig=0.767 mlp_eig=0.593
+  M164: n= 14  m1_eig=0.803 rnn_eig=0.817 mlp_eig=0.670
+  M271: n=115  m1_eig=0.704 rnn_eig=0.691 mlp_eig=0.493
+
+per-mouse metrics [aligned, keep]:
+  M49: n= 14  m1_eig=0.587 rnn_eig=0.731 mlp_eig=0.681
+  M56: n= 28  m1_eig=0.846 rnn_eig=0.810 mlp_eig=0.779
+  M58: n= 22  m1_eig=0.630 rnn_eig=0.747 mlp_eig=0.688
+  M59: n= 25  m1_eig=0.742 rnn_eig=0.711 mlp_eig=0.523
+  M97: n= 24  m1_eig=0.740 rnn_eig=0.767 mlp_eig=0.655
+  M159: n=  3  m1_eig=0.716 rnn_eig=0.728 mlp_eig=0.711
+  M164: n=  7  m1_eig=0.650 rnn_eig=0.708 mlp_eig=0.603
+  M271: n= 90  m1_eig=0.555 rnn_eig=0.677 mlp_eig=0.437
+
+chunk metrics [aligned, all, K=10]:
+  M49: 2 chunk(s) of 10  (from 23 reaches)
+  M56: 4 chunk(s) of 10  (from 40 reaches)
+  M58: 2 chunk(s) of 10  (from 26 reaches)
+  M59: 3 chunk(s) of 10  (from 33 reaches)
+  M97: 11 chunk(s) of 10  (from 115 reaches)
+  M159: 4 chunk(s) of 10  (from 43 reaches)
+  M164: 1 chunk(s) of 10  (from 14 reaches)
+  M271: 11 chunk(s) of 10  (from 115 reaches)
+
+chunk metrics [aligned, keep, K=10]:
+  M49: 1 chunk(s) of 10  (from 14 reaches)
+  M56: 2 chunk(s) of 10  (from 28 reaches)
+  M58: 2 chunk(s) of 10  (from 22 reaches)
+  M59: 2 chunk(s) of 10  (from 25 reaches)
+  M97: 2 chunk(s) of 10  (from 24 reaches)
+  M159: 0 chunk(s) of 10  (from 3 reaches)
+  M164: 0 chunk(s) of 10  (from 7 reaches)
+  M271: 9 chunk(s) of 10  (from 90 reaches)
+
+chunk metrics [aligned, all, K=5]:
+  M49: 4 chunk(s) of 5  (from 23 reaches)
+  M56: 8 chunk(s) of 5  (from 40 reaches)
+  M58: 5 chunk(s) of 5  (from 26 reaches)
+  M59: 6 chunk(s) of 5  (from 33 reaches)
+  M97: 23 chunk(s) of 5  (from 115 reaches)
+  M159: 8 chunk(s) of 5  (from 43 reaches)
+  M164: 2 chunk(s) of 5  (from 14 reaches)
+  M271: 23 chunk(s) of 5  (from 115 reaches)
+
+chunk metrics [aligned, keep, K=5]:
+  M49: 2 chunk(s) of 5  (from 14 reaches)
+  M56: 5 chunk(s) of 5  (from 28 reaches)
+  M58: 4 chunk(s) of 5  (from 22 reaches)
+  M59: 5 chunk(s) of 5  (from 25 reaches)
+  M97: 4 chunk(s) of 5  (from 24 reaches)
+  M159: 0 chunk(s) of 5  (from 3 reaches)
+  M164: 1 chunk(s) of 5  (from 7 reaches)
+  M271: 18 chunk(s) of 5  (from 90 reaches)
+Saved report_aligned_all8_all.png/.svg
+Saved report_aligned_no_outlier_all.png/.svg
+Saved report_aligned_extremes_all.png/.svg
+Saved report_aligned_chunks10_all.png/.svg
+Saved report_aligned_chunks5_all.png/.svg
+Saved report_aligned_all8_keep.png/.svg
+Saved report_aligned_no_outlier_keep.png/.svg
+Saved report_aligned_extremes_keep.png/.svg
+Saved report_aligned_chunks10_keep.png/.svg
+Saved report_aligned_chunks5_keep.png/.svg
+Saved report_aligned_delta.png/.svg
+
+Wrote report_summary_aligned.json (150 correlation rows)
+
+--- M1's own metrics: true-reach window -> model window ---
+  [all]  n=8 mice
+    Complex-eig    old=    0.495  new=    0.729  (old↔new r=+0.45)
+    Antisymmetry   old=    0.571  new=    0.797  (old↔new r=+0.24)
+    R2_skew        old=    0.064  new=    0.151  (old↔new r=+0.82)
+    Tangling       old=65649.921  new= 7508.529  (old↔new r=+0.56)
+    Circulation    old=    0.112  new=    0.112  (old↔new r=-0.22)
+  [keep]  n=8 mice
+    Complex-eig    old=    0.570  new=    0.683  (old↔new r=+0.40)
+    Antisymmetry   old=    0.616  new=    0.764  (old↔new r=+0.37)
+    R2_skew        old=    0.105  new=    0.147  (old↔new r=+0.84)
+    Tangling       old=63350.719  new= 6222.308  (old↔new r=+0.92)
+    Circulation    old=    0.083  new=    0.119  (old↔new r=+0.60)
+
+===== ALL reaches: M1 true-reach window vs model window =====
+scheme    metric       pair       r_old  p_old  |  r_new  p_new    n    note
+all8      Complex-eig  MLP-M1     +0.80  0.017  |  +0.59  0.121    8       *
+all8      Complex-eig  RNN-M1     +0.38  0.348  |  +0.48  0.224    8        
+all8      Complex-eig  RNN-MLP    +0.71  0.048  |  +0.71  0.048    8        
+all8      Antisymmetry MLP-M1     +0.70  0.055  |  +0.21  0.610    8        
+all8      Antisymmetry RNN-M1     +0.22  0.606  |  +0.26  0.542    8        
+all8      Antisymmetry RNN-MLP    +0.45  0.259  |  +0.45  0.259    8        
+all8      R2_skew      MLP-M1     +0.48  0.227  |  +0.44  0.276    8        
+all8      R2_skew      RNN-M1     +0.54  0.163  |  +0.43  0.293    8        
+all8      R2_skew      RNN-MLP    +0.65  0.079  |  +0.65  0.079    8        
+all8      Tangling     MLP-M1     +0.95  0.000  |  +0.46  0.248    8       *
+all8      Tangling     RNN-M1     +0.83  0.012  |  +0.45  0.263    8       *
+all8      Tangling     RNN-MLP    +0.89  0.003  |  +0.89  0.003    8        
+all8      Circulation  MLP-M1     -0.04  0.920  |  +0.43  0.290    8    SIGN
+all8      Circulation  RNN-M1     -0.31  0.462  |  +0.60  0.114    8    SIGN
+all8      Circulation  RNN-MLP    +0.47  0.239  |  +0.47  0.239    8        
+no_outlierComplex-eig  MLP-M1     +0.54  0.208  |  +0.75  0.051    7        
+no_outlierComplex-eig  RNN-M1     +0.06  0.891  |  +0.48  0.277    7        
+no_outlierComplex-eig  RNN-MLP    +0.62  0.136  |  +0.62  0.136    7        
+no_outlierAntisymmetry MLP-M1     +0.48  0.272  |  +0.44  0.324    7        
+no_outlierAntisymmetry RNN-M1     +0.57  0.181  |  +0.22  0.633    7        
+no_outlierAntisymmetry RNN-MLP    +0.70  0.079  |  +0.70  0.079    7        
+no_outlierR2_skew      MLP-M1     +0.33  0.469  |  +0.40  0.373    7        
+no_outlierR2_skew      RNN-M1     +0.29  0.521  |  +0.41  0.358    7        
+no_outlierR2_skew      RNN-MLP    +0.54  0.212  |  +0.54  0.212    7        
+no_outlierTangling     MLP-M1     +0.38  0.401  |  -0.01  0.989    7    SIGN
+no_outlierTangling     RNN-M1     +0.47  0.283  |  +0.10  0.826    7        
+no_outlierTangling     RNN-MLP    +0.66  0.107  |  +0.66  0.107    7        
+no_outlierCirculation  MLP-M1     +0.28  0.546  |  +0.42  0.346    7        
+no_outlierCirculation  RNN-M1     +0.08  0.862  |  +0.61  0.147    7        
+no_outlierCirculation  RNN-MLP    +0.46  0.299  |  +0.46  0.299    7        
+extremes  Complex-eig  MLP-M1     +0.90  0.103  |  +0.88  0.118    4        
+extremes  Complex-eig  RNN-M1     +0.88  0.118  |  +0.50  0.503    4        
+extremes  Complex-eig  RNN-MLP    +0.91  0.090  |  +0.82  0.182    4        
+extremes  Antisymmetry MLP-M1     +0.98  0.024  |  +0.43  0.567    4       *
+extremes  Antisymmetry RNN-M1     +0.59  0.415  |  +0.22  0.778    4        
+extremes  Antisymmetry RNN-MLP    +0.40  0.601  |  +0.90  0.101    4        
+extremes  R2_skew      MLP-M1     +0.48  0.522  |  +0.30  0.697    4        
+extremes  R2_skew      RNN-M1     +0.72  0.278  |  +0.59  0.414    4        
+extremes  R2_skew      RNN-MLP    +0.95  0.048  |  +0.92  0.079    4       *
+extremes  Tangling     MLP-M1     +0.99  0.014  |  +0.62  0.376    4       *
+extremes  Tangling     RNN-M1     +0.98  0.023  |  +0.68  0.318    4       *
+extremes  Tangling     RNN-MLP    +0.97  0.034  |  +0.95  0.053    4       *
+extremes  Circulation  MLP-M1     -0.10  0.902  |  +0.54  0.464    4    SIGN
+extremes  Circulation  RNN-M1     -0.43  0.572  |  +0.99  0.012    4   SIGN*
+extremes  Circulation  RNN-MLP    +0.93  0.066  |  +0.50  0.502    4        
+chunks10  Complex-eig  MLP-M1     +0.27  0.102  |  +0.22  0.177   38        
+chunks10  Complex-eig  RNN-M1     +0.16  0.341  |  +0.18  0.268   38        
+chunks10  Complex-eig  RNN-MLP    +0.72  0.000  |  +0.72  0.000   38        
+chunks10  Antisymmetry MLP-M1     +0.29  0.074  |  +0.20  0.227   38        
+chunks10  Antisymmetry RNN-M1     -0.05  0.756  |  +0.11  0.503   38    SIGN
+chunks10  Antisymmetry RNN-MLP    +0.23  0.164  |  +0.23  0.164   38        
+chunks10  R2_skew      MLP-M1     +0.52  0.001  |  +0.44  0.006   38        
+chunks10  R2_skew      RNN-M1     +0.08  0.627  |  +0.05  0.760   38        
+chunks10  R2_skew      RNN-MLP    +0.43  0.006  |  +0.43  0.006   38        
+chunks10  Tangling     MLP-M1     +0.08  0.623  |  -0.01  0.957   38    SIGN
+chunks10  Tangling     RNN-M1     -0.11  0.497  |  +0.07  0.656   38    SIGN
+chunks10  Tangling     RNN-MLP    +0.73  0.000  |  +0.73  0.000   38        
+chunks10  Circulation  MLP-M1     -0.18  0.279  |  +0.06  0.713   38    SIGN
+chunks10  Circulation  RNN-M1     +0.20  0.225  |  +0.03  0.841   38        
+chunks10  Circulation  RNN-MLP    -0.31  0.061  |  -0.31  0.061   38        
+chunks5   Complex-eig  MLP-M1     +0.03  0.823  |  +0.10  0.403   79        
+chunks5   Complex-eig  RNN-M1     +0.02  0.889  |  -0.05  0.642   79    SIGN
+chunks5   Complex-eig  RNN-MLP    +0.72  0.000  |  +0.72  0.000   79        
+chunks5   Antisymmetry MLP-M1     -0.00  0.989  |  +0.00  0.966   79    SIGN
+chunks5   Antisymmetry RNN-M1     -0.14  0.230  |  -0.13  0.267   79        
+chunks5   Antisymmetry RNN-MLP    +0.46  0.000  |  +0.46  0.000   79        
+chunks5   R2_skew      MLP-M1     +0.20  0.078  |  +0.13  0.259   79        
+chunks5   R2_skew      RNN-M1     -0.10  0.370  |  -0.13  0.256   79        
+chunks5   R2_skew      RNN-MLP    +0.72  0.000  |  +0.72  0.000   79        
+chunks5   Tangling     MLP-M1     +0.20  0.077  |  +0.18  0.121   79        
+chunks5   Tangling     RNN-M1     -0.11  0.346  |  +0.09  0.448   79    SIGN
+chunks5   Tangling     RNN-MLP    +0.37  0.001  |  +0.37  0.001   79        
+chunks5   Circulation  MLP-M1     -0.20  0.084  |  +0.13  0.240   79    SIGN
+chunks5   Circulation  RNN-M1     -0.08  0.466  |  +0.03  0.813   79    SIGN
+chunks5   Circulation  RNN-MLP    +0.35  0.001  |  +0.35  0.001   79        
+
+===== KEEP reaches: M1 true-reach window vs model window =====
+scheme    metric       pair       r_old  p_old  |  r_new  p_new    n    note
+all8      Complex-eig  MLP-M1     +0.58  0.128  |  +0.54  0.170    8        
+all8      Complex-eig  RNN-M1     +0.45  0.263  |  +0.75  0.031    8       *
+all8      Complex-eig  RNN-MLP    +0.84  0.009  |  +0.84  0.009    8        
+all8      Antisymmetry MLP-M1     +0.54  0.165  |  +0.27  0.512    8        
+all8      Antisymmetry RNN-M1     +0.32  0.443  |  +0.31  0.455    8        
+all8      Antisymmetry RNN-MLP    +0.89  0.003  |  +0.89  0.003    8        
+all8      R2_skew      MLP-M1     +0.10  0.807  |  +0.18  0.678    8        
+all8      R2_skew      RNN-M1     +0.10  0.816  |  +0.23  0.578    8        
+all8      R2_skew      RNN-MLP    +0.91  0.002  |  +0.91  0.002    8        
+all8      Tangling     MLP-M1     +0.28  0.502  |  +0.16  0.699    8        
+all8      Tangling     RNN-M1     -0.04  0.934  |  +0.24  0.571    8    SIGN
+all8      Tangling     RNN-MLP    +0.37  0.370  |  +0.37  0.370    8        
+all8      Circulation  MLP-M1     -0.48  0.227  |  -0.27  0.516    8        
+all8      Circulation  RNN-M1     +0.37  0.363  |  +0.93  0.001    8       *
+all8      Circulation  RNN-MLP    -0.06  0.888  |  -0.06  0.888    8        
+no_outlierComplex-eig  MLP-M1     -0.04  0.938  |  +0.25  0.591    7    SIGN
+no_outlierComplex-eig  RNN-M1     -0.05  0.920  |  +0.64  0.120    7    SIGN
+no_outlierComplex-eig  RNN-MLP    +0.76  0.049  |  +0.76  0.049    7        
+no_outlierAntisymmetry MLP-M1     +0.02  0.964  |  +0.01  0.983    7        
+no_outlierAntisymmetry RNN-M1     -0.20  0.675  |  +0.14  0.767    7    SIGN
+no_outlierAntisymmetry RNN-MLP    +0.86  0.012  |  +0.86  0.012    7        
+no_outlierR2_skew      MLP-M1     -0.08  0.873  |  -0.01  0.976    7        
+no_outlierR2_skew      RNN-M1     -0.20  0.664  |  -0.07  0.889    7        
+no_outlierR2_skew      RNN-MLP    +0.91  0.004  |  +0.91  0.004    7        
+no_outlierTangling     MLP-M1     +0.09  0.852  |  -0.23  0.622    7    SIGN
+no_outlierTangling     RNN-M1     -0.27  0.555  |  +0.61  0.146    7    SIGN
+no_outlierTangling     RNN-MLP    +0.38  0.397  |  +0.38  0.397    7        
+no_outlierCirculation  MLP-M1     -0.37  0.411  |  +0.07  0.875    7    SIGN
+no_outlierCirculation  RNN-M1     +0.22  0.629  |  +0.89  0.007    7       *
+no_outlierCirculation  RNN-MLP    +0.42  0.354  |  +0.42  0.354    7        
+extremes  Complex-eig  MLP-M1     +0.69  0.309  |  +0.60  0.403    4        
+extremes  Complex-eig  RNN-M1     +0.65  0.353  |  +0.81  0.194    4        
+extremes  Complex-eig  RNN-MLP    +0.89  0.110  |  +0.94  0.061    4        
+extremes  Antisymmetry MLP-M1     +0.86  0.135  |  +0.34  0.660    4        
+extremes  Antisymmetry RNN-M1     +0.67  0.330  |  +0.51  0.489    4        
+extremes  Antisymmetry RNN-MLP    +0.90  0.095  |  +0.98  0.018    4       *
+extremes  R2_skew      MLP-M1     +0.01  0.990  |  +0.89  0.108    4        
+extremes  R2_skew      RNN-M1     +0.09  0.911  |  +0.87  0.134    4        
+extremes  R2_skew      RNN-MLP    +1.00  0.004  |  +0.98  0.023    4        
+extremes  Tangling     MLP-M1     +0.88  0.119  |  +0.04  0.961    4        
+extremes  Tangling     RNN-M1     -0.25  0.748  |  +0.18  0.818    4    SIGN
+extremes  Tangling     RNN-MLP    +0.10  0.903  |  +0.14  0.864    4        
+extremes  Circulation  MLP-M1     -0.70  0.295  |  -0.53  0.473    4        
+extremes  Circulation  RNN-M1     +0.57  0.431  |  +0.96  0.044    4       *
+extremes  Circulation  RNN-MLP    -0.98  0.016  |  -0.45  0.545    4       *
+chunks10  Complex-eig  MLP-M1     +0.18  0.485  |  +0.32  0.191   18        
+chunks10  Complex-eig  RNN-M1     -0.29  0.247  |  -0.01  0.956   18        
+chunks10  Complex-eig  RNN-MLP    +0.54  0.021  |  +0.54  0.021   18        
+chunks10  Antisymmetry MLP-M1     +0.14  0.579  |  +0.08  0.754   18        
+chunks10  Antisymmetry RNN-M1     -0.31  0.214  |  -0.25  0.325   18        
+chunks10  Antisymmetry RNN-MLP    +0.44  0.069  |  +0.44  0.069   18        
+chunks10  R2_skew      MLP-M1     +0.38  0.121  |  +0.42  0.082   18        
+chunks10  R2_skew      RNN-M1     +0.16  0.536  |  +0.25  0.326   18        
+chunks10  R2_skew      RNN-MLP    +0.61  0.007  |  +0.61  0.007   18        
+chunks10  Tangling     MLP-M1     +0.27  0.283  |  +0.06  0.802   18        
+chunks10  Tangling     RNN-M1     -0.04  0.876  |  +0.24  0.345   18    SIGN
+chunks10  Tangling     RNN-MLP    +0.42  0.082  |  +0.42  0.082   18        
+chunks10  Circulation  MLP-M1     -0.10  0.691  |  +0.10  0.691   18    SIGN
+chunks10  Circulation  RNN-M1     -0.28  0.265  |  +0.50  0.035   18   SIGN*
+chunks10  Circulation  RNN-MLP    +0.47  0.051  |  +0.47  0.051   18        
+chunks5   Complex-eig  MLP-M1     +0.05  0.774  |  +0.37  0.022   39       *
+chunks5   Complex-eig  RNN-M1     -0.25  0.122  |  -0.02  0.888   39        
+chunks5   Complex-eig  RNN-MLP    +0.65  0.000  |  +0.65  0.000   39        
+chunks5   Antisymmetry MLP-M1     +0.02  0.902  |  +0.26  0.106   39        
+chunks5   Antisymmetry RNN-M1     -0.24  0.140  |  +0.01  0.932   39    SIGN
+chunks5   Antisymmetry RNN-MLP    +0.45  0.004  |  +0.45  0.004   39        
+chunks5   R2_skew      MLP-M1     +0.23  0.151  |  +0.51  0.001   39       *
+chunks5   R2_skew      RNN-M1     -0.03  0.868  |  +0.23  0.164   39    SIGN
+chunks5   R2_skew      RNN-MLP    +0.66  0.000  |  +0.66  0.000   39        
+chunks5   Tangling     MLP-M1     +0.01  0.966  |  +0.02  0.885   39        
+chunks5   Tangling     RNN-M1     -0.19  0.241  |  -0.06  0.704   39        
+chunks5   Tangling     RNN-MLP    +0.62  0.000  |  +0.62  0.000   39        
+chunks5   Circulation  MLP-M1     -0.03  0.864  |  +0.18  0.261   39    SIGN
+chunks5   Circulation  RNN-M1     -0.22  0.173  |  -0.04  0.793   39        
+chunks5   Circulation  RNN-MLP    +0.38  0.016  |  +0.38  0.016   39        
+
+===== significant (p<0.05) tests =====
+                              M1<->model   RNN<->MLP
+true-reach window, all              7/50       12/25
+true-reach window, keep             0/50       15/25
+model window (aligned), all         2/50       10/25
+model window (aligned), keep        7/50       15/25

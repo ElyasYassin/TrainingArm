@@ -65,5 +65,11 @@ testt.zip
 "no exploration"
 
 # Lab recording data (kept off GitHub)
-scripts/mouse_data/
+scripts/mouse_data/**
+!scripts/mouse_data/**/
+!scripts/mouse_data/**/*.py
+!scripts/mouse_data/**/*.sh
+!scripts/mouse_data/**/*.md
+!scripts/mouse_data/**/*.txt
+!scripts/mouse_data/**/*.log
 scripts/mouse_data_qc/

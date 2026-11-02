@@ -1,0 +1,64 @@
+8 mice · all 409 · keep 213
+
+per-mouse [all]:
+  M49: n= 23  M1    6,001  RNN   12,109  GRUlin    9,690  pureRNN   14,355  MLP   38,119
+  M56: n= 40  M1    4,972  RNN    9,544  GRUlin   12,455  pureRNN   18,444  MLP   29,659
+  M58: n= 26  M1    5,204  RNN   22,615  GRUlin   20,904  pureRNN   31,207  MLP   46,523
+  M59: n= 33  M1    6,520  RNN   17,570  GRUlin   13,558  pureRNN   29,707  MLP   33,782
+  M97: n=115  M1    4,292  RNN   14,607  GRUlin   20,984  pureRNN   19,004  MLP   24,963
+  M159: n= 43  M1   12,464  RNN   16,224  GRUlin   20,682  pureRNN   19,548  MLP   35,223
+  M164: n= 14  M1   10,000  RNN   13,744  GRUlin   10,930  pureRNN   14,523  MLP   28,334
+  M271: n=115  M1    8,689  RNN   29,761  GRUlin   20,908  pureRNN   28,550  MLP   83,935
+
+per-mouse [keep]:
+  M49: n= 14  M1    4,695  RNN   33,081  GRUlin   16,369  pureRNN   29,762  MLP   87,133
+  M56: n= 28  M1    4,688  RNN    8,724  GRUlin    8,762  pureRNN   13,408  MLP   28,895
+  M58: n= 22  M1    6,502  RNN   21,966  GRUlin   17,696  pureRNN   19,085  MLP   61,339
+  M59: n= 25  M1    3,568  RNN   29,496  GRUlin   27,239  pureRNN   47,989  MLP  189,764
+  M97: n= 24  M1    4,979  RNN   50,956  GRUlin   28,866  pureRNN   28,836  MLP   57,297
+  M159: n=  3  M1    3,746  RNN   12,987  GRUlin   11,110  pureRNN   13,047  MLP   20,345
+  M164: n=  7  M1    6,042  RNN   18,970  GRUlin   13,604  pureRNN    8,349  MLP   17,333
+  M271: n= 90  M1    5,962  RNN   25,142  GRUlin   22,359  pureRNN   42,673  MLP  110,404
+chunks [all, K=10]: 38 points
+chunks [keep, K=10]: 18 points
+chunks [all, K=5]: 79 points
+chunks [keep, K=5]: 39 points
+
+==============================================================================
+M1 vs each model — significant of 25, good reaches
+==============================================================================
+  M1-RNN          3/25   all8/Circulation(+0.88), no_outlier/Circulation(+0.86), chunks10/Circulation(+0.50)
+  M1-GRUlin       0/25   
+  M1-pureRNN      1/25   chunks5/R2_skew(+0.33)
+  M1-MLP          2/25   chunks5/Complex-eig(+0.37), chunks5/R2_skew(+0.51)
+
+==============================================================================
+granularity ladder — M1 vs each model, good reaches
+==============================================================================
+  metric       model       extremes n=4   no_outli n=7       all8 n=8  chunks10 n=18   chunks5 n=39
+  Complex-eig  RNN               +0.28          +0.58          +0.29          -0.01          -0.02 
+  Complex-eig  GRUlin            +0.37          -0.01          -0.07          +0.25          +0.00 
+  Complex-eig  pureRNN           -0.01          -0.16          -0.26          +0.04          -0.05 
+  Complex-eig  MLP               -0.08          +0.19          -0.09          +0.32          +0.37*
+
+  Antisymmetry RNN               +0.10          +0.05          -0.04          -0.25          +0.01 
+  Antisymmetry GRUlin            -0.35          -0.26          -0.19          -0.07          +0.06 
+  Antisymmetry pureRNN           -0.42          -0.31          -0.29          -0.20          +0.02 
+  Antisymmetry MLP               +0.42          -0.03          -0.14          +0.08          +0.26 
+
+  R2_skew      RNN               +0.14          -0.09          +0.09          +0.25          +0.23 
+  R2_skew      GRUlin            -0.20          -0.11          -0.04          +0.20          +0.23 
+  R2_skew      pureRNN           +0.51          +0.02          +0.05          +0.21          +0.33*
+  R2_skew      MLP               +0.00          -0.06          +0.06          +0.42          +0.51*
+
+  Tangling     RNN               -0.09          -0.00          -0.00          +0.24          -0.06 
+  Tangling     GRUlin            -0.30          -0.13          -0.04          -0.36          -0.12 
+  Tangling     pureRNN           -0.55          -0.49          -0.23          -0.14          +0.12 
+  Tangling     MLP               -0.48          -0.44          -0.30          +0.06          +0.02 
+
+  Circulation  RNN               +0.89          +0.86*         +0.88*         +0.50*         -0.04 
+  Circulation  GRUlin            -0.30          +0.31          +0.03          +0.19          +0.25 
+  Circulation  pureRNN           +0.40          +0.74          +0.53          +0.25          +0.01 
+  Circulation  MLP               -0.56          +0.13          -0.14          +0.10          +0.18 
+
+Wrote report_summary_variants.json: 500 correlations

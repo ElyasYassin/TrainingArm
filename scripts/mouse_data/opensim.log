@@ -1,0 +1,50 @@
+[2026-10-06 16:40:11.856] [info] ========================================================================
+[2026-10-06 16:40:11.857] [info] MocoCasADiSolver starting.
+[2026-10-06 16:40:11.857] [info] Tue Oct  6 16:40:11 2026
+[2026-10-06 16:40:11.857] [info] ------------------------------------------------------------------------
+[2026-10-06 16:40:11.857] [info] Costs: (total: 1)
+[2026-10-06 16:40:11.857] [info]   e. MocoControlGoal, enabled: true, mode: cost, weight: 1.0
+[2026-10-06 16:40:11.857] [info]         control: /tau0, weight: 1.0
+[2026-10-06 16:40:11.857] [info] Endpoint constraints: none
+[2026-10-06 16:40:11.858] [info] Kinematic constraints: none
+[2026-10-06 16:40:11.866] [info] Path constraints: none
+[2026-10-06 16:40:11.866] [info] States: (total: 2)
+[2026-10-06 16:40:11.866] [info]   /jointset/j0/q0/value. bounds: [-10, 10]
+[2026-10-06 16:40:11.866] [info]   /jointset/j0/q0/speed. bounds: [-50, 50]
+[2026-10-06 16:40:11.866] [info] Controls: (total: 1)
+[2026-10-06 16:40:11.866] [info]   /tau0. bounds: [-inf, inf]
+[2026-10-06 16:40:11.866] [info] Input controls: none
+[2026-10-06 16:40:11.866] [info] Parameters: none
+[2026-10-06 16:40:12.013] [info] Number of threads: 12
+[2026-10-06 16:40:12.455] [info] Set log level to Info.
+[2026-10-06 16:40:12.457] [info] ------------------------------------------------------------------------
+[2026-10-06 16:40:12.457] [info] Elapsed real time: 599 millisecond(s).
+[2026-10-06 16:40:12.457] [info] Tue Oct  6 16:40:12 2026
+[2026-10-06 16:40:12.457] [warning] MocoCasADiSolver did NOT succeed:
+[2026-10-06 16:40:12.457] [warning]   Maximum_Iterations_Exceeded
+[2026-10-06 16:40:12.457] [info] ========================================================================
+[2026-10-06 16:40:20.699] [info] ========================================================================
+[2026-10-06 16:40:20.699] [info] MocoCasADiSolver starting.
+[2026-10-06 16:40:20.699] [info] Tue Oct  6 16:40:20 2026
+[2026-10-06 16:40:20.699] [info] ------------------------------------------------------------------------
+[2026-10-06 16:40:20.699] [info] Costs: (total: 1)
+[2026-10-06 16:40:20.699] [info]   e. MocoControlGoal, enabled: true, mode: cost, weight: 1.0
+[2026-10-06 16:40:20.699] [info]         control: /tau0, weight: 1.0
+[2026-10-06 16:40:20.699] [info] Endpoint constraints: none
+[2026-10-06 16:40:20.699] [info] Kinematic constraints: none
+[2026-10-06 16:40:20.699] [info] Path constraints: none
+[2026-10-06 16:40:20.699] [info] States: (total: 2)
+[2026-10-06 16:40:20.699] [info]   /jointset/j0/q0/value. bounds: [-10, 10]
+[2026-10-06 16:40:20.699] [info]   /jointset/j0/q0/speed. bounds: [-50, 50]
+[2026-10-06 16:40:20.699] [info] Controls: (total: 1)
+[2026-10-06 16:40:20.699] [info]   /tau0. bounds: [-inf, inf]
+[2026-10-06 16:40:20.699] [info] Input controls: none
+[2026-10-06 16:40:20.699] [info] Parameters: none
+[2026-10-06 16:40:20.797] [info] Number of threads: 12
+[2026-10-06 16:40:21.037] [info] Set log level to Info.
+[2026-10-06 16:40:21.038] [info] ------------------------------------------------------------------------
+[2026-10-06 16:40:21.038] [info] Elapsed real time: 339 millisecond(s).
+[2026-10-06 16:40:21.038] [info] Tue Oct  6 16:40:21 2026
+[2026-10-06 16:40:21.038] [warning] MocoCasADiSolver did NOT succeed:
+[2026-10-06 16:40:21.038] [warning]   Maximum_Iterations_Exceeded
+[2026-10-06 16:40:21.038] [info] ========================================================================

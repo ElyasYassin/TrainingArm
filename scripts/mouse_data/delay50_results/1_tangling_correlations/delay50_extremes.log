@@ -1,0 +1,7 @@
+
+Muscle-fit R2 on all analysed reaches, delay 50 (seeds 42, 1, 7):
+  GRU+MLP      untrained R2 -4.73   trained R2 +0.46
+  GRU+lin      untrained R2 -4.73   trained R2 +0.47
+  LSTM         untrained R2 -4.86   trained R2 +0.45
+  vanilla RNN  untrained R2 -4.75   trained R2 +0.46
+  MLP          untrained R2 -4.86   trained R2 +0.45

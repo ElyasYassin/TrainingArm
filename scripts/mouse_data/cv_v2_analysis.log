@@ -1,0 +1,394 @@
+﻿
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+
+set "INCLUDE="  
+
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+
+) 
+
+
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+
+   kin done
+
+   fb25only done
+
+   fb50only done
+
+   cue done
+
+
+
+0  HELD-OUT MUSCLE R2 (v2 reaches only, mean ± sd over seeds x folds)
+
+   kin|rnn                0.690 ± 0.045  (n=25)
+
+   kin|gru_linear         0.690 ± 0.046  (n=25)
+
+   kin|pure_rnn           0.668 ± 0.057  (n=25)
+
+   kin|mlp                0.633 ± 0.042  (n=25)
+
+   fb25only|rnn           0.516 ± 0.038  (n=25)
+
+   fb25only|gru_linear    0.514 ± 0.036  (n=25)
+
+   fb25only|pure_rnn      0.502 ± 0.034  (n=25)
+
+   fb25only|mlp           0.508 ± 0.031  (n=25)
+
+   fb50only|rnn           0.397 ± 0.035  (n=25)
+
+   fb50only|gru_linear    0.402 ± 0.029  (n=25)
+
+   fb50only|pure_rnn      0.381 ± 0.031  (n=25)
+
+   fb50only|mlp           0.390 ± 0.032  (n=25)
+
+   cue|rnn                0.374 ± 0.034  (n=25)
+
+   cue|gru_linear         0.362 ± 0.080  (n=25)
+
+   cue|pure_rnn           0.278 ± 0.120  (n=25)
+
+
+
+1  LEVEL, trained vs untrained (5 seeds, Wilcoxon paired by seed, Holm)
+
+   M1: Tangling 0.0661  Net turns 0.718  R2_skew 0.709  Complex-eig 0.855  Antisymmetry 0.883  Circulation 0.0921
+
+   kinematics: Tangling 0.709  Net turns 0.821  R2_skew 0.133  Complex-eig 0.237  Antisymmetry 0.204  Circulation 0.105
+
+   muscles: Tangling 0.676  Net turns 0.51  R2_skew 0.107  Complex-eig 0.24  Antisymmetry 0.27  Circulation 0.067
+
+
+
+   Tangling
+
+     kin|trained|rnn            untrained    0.392 -> trained    0.267  p_holm 1.0e+00  n.s.          | M1 fold x6.38 -> x4.48 n.s.
+
+     kin|trained|gru_linear     untrained    0.392 -> trained    0.388  p_holm 1.0e+00  n.s.          | M1 fold x6.38 -> x6.30 n.s.
+
+     kin|trained|pure_rnn       untrained    0.562 -> trained    0.505  p_holm 1.0e+00  n.s.          | M1 fold x8.47 -> x7.35 n.s.
+
+     kin|trained|mlp            untrained    0.442 -> trained    0.261  p_holm 1.0e+00  n.s.          | M1 fold x6.63 -> x4.11 n.s.
+
+     fb25only|trained|rnn       untrained     0.32 -> trained    0.201  p_holm 1.0e+00  n.s.          | M1 fold x4.84 -> x3.19 n.s.
+
+     fb25only|trained|gru_linear untrained     0.32 -> trained    0.166  p_holm 1.0e+00  n.s.          | M1 fold x4.84 -> x2.68 n.s.
+
+     fb25only|trained|pure_rnn  untrained    0.582 -> trained    0.234  p_holm 1.0e+00  n.s.          | M1 fold x10.24 -> x3.72 n.s.
+
+     fb25only|trained|mlp       untrained    0.683 -> trained    0.307  p_holm 1.0e+00  n.s.          | M1 fold x10.56 -> x4.56 n.s.
+
+     fb50only|trained|rnn       untrained    0.322 -> trained    0.132  p_holm 1.0e+00  n.s.          | M1 fold x4.84 -> x2.00 n.s.
+
+     fb50only|trained|gru_linear untrained    0.322 -> trained    0.126  p_holm 1.0e+00  n.s.          | M1 fold x4.84 -> x2.05 n.s.
+
+     fb50only|trained|pure_rnn  untrained    0.426 -> trained    0.219  p_holm 1.0e+00  n.s.          | M1 fold x6.48 -> x3.20 n.s.
+
+     fb50only|trained|mlp       untrained    0.453 -> trained    0.272  p_holm 1.0e+00  n.s.          | M1 fold x6.91 -> x4.96 n.s.
+
+     cue|trained|rnn            untrained     2.24 -> trained   0.0422  p_holm 1.0e+00  n.s.          | M1 fold x33.14 -> x1.45 n.s.
+
+     cue|trained|gru_linear     untrained     2.24 -> trained   0.0437  p_holm 1.0e+00  n.s.          | M1 fold x33.14 -> x1.51 n.s.
+
+     cue|trained|pure_rnn       untrained     1.32 -> trained    0.788  p_holm 1.0e+00  n.s.          | M1 fold x21.75 -> x13.07 n.s.
+
+
+
+   Net turns
+
+     kin|trained|rnn            untrained    0.779 -> trained    0.776  p_holm 1.0e+00  n.s.          | M1 fold x1.11 -> x1.11 n.s.
+
+     kin|trained|gru_linear     untrained    0.779 -> trained    0.807  p_holm 1.0e+00  n.s.          | M1 fold x1.11 -> x1.11 n.s.
+
+     kin|trained|pure_rnn       untrained    0.786 -> trained    0.825  p_holm 1.0e+00  n.s.          | M1 fold x1.11 -> x1.16 n.s.
+
+     kin|trained|mlp            untrained    0.797 -> trained    0.698  p_holm 1.0e+00  n.s.          | M1 fold x1.14 -> x1.12 n.s.
+
+     fb25only|trained|rnn       untrained    0.962 -> trained    0.793  p_holm 1.0e+00  n.s.          | M1 fold x1.37 -> x1.12 n.s.
+
+     fb25only|trained|gru_linear untrained    0.962 -> trained    0.802  p_holm 1.0e+00  n.s.          | M1 fold x1.37 -> x1.13 n.s.
+
+     fb25only|trained|pure_rnn  untrained    0.968 -> trained    0.798  p_holm 1.0e+00  n.s.          | M1 fold x1.41 -> x1.15 n.s.
+
+     fb25only|trained|mlp       untrained    0.946 -> trained    0.776  p_holm 1.0e+00  n.s.          | M1 fold x1.38 -> x1.10 n.s.
+
+     fb50only|trained|rnn       untrained    0.981 -> trained    0.758  p_holm 1.0e+00  n.s.          | M1 fold x1.37 -> x1.09 n.s.
+
+     fb50only|trained|gru_linear untrained    0.981 -> trained    0.806  p_holm 1.0e+00  n.s.          | M1 fold x1.37 -> x1.13 n.s.
+
+     fb50only|trained|pure_rnn  untrained    0.976 -> trained    0.774  p_holm 1.0e+00  n.s.          | M1 fold x1.39 -> x1.11 n.s.
+
+     fb50only|trained|mlp       untrained    0.974 -> trained    0.759  p_holm 1.0e+00  n.s.          | M1 fold x1.38 -> x1.08 n.s.
+
+     cue|trained|rnn            untrained    0.643 -> trained    0.698  p_holm 1.0e+00  n.s.          | M1 fold x1.12 -> x1.06 n.s.
+
+     cue|trained|gru_linear     untrained    0.643 -> trained    0.683  p_holm 1.0e+00  n.s.          | M1 fold x1.12 -> x1.07 n.s.
+
+     cue|trained|pure_rnn       untrained    0.629 -> trained    0.774  p_holm 1.0e+00  n.s.          | M1 fold x1.14 -> x1.09 n.s.
+
+
+
+   R2_skew
+
+     kin|trained|rnn            untrained    0.481 -> trained    0.366  p_holm 1.0e+00  n.s.          | M1 fold x1.49 -> x1.92 n.s.
+
+     kin|trained|gru_linear     untrained    0.481 -> trained    0.268  p_holm 1.0e+00  n.s.          | M1 fold x1.49 -> x2.60 n.s.
+
+     kin|trained|pure_rnn       untrained    0.355 -> trained    0.195  p_holm 1.0e+00  n.s.          | M1 fold x1.93 -> x3.70 n.s.
+
+     kin|trained|mlp            untrained    0.326 -> trained    0.345  p_holm 1.0e+00  n.s.          | M1 fold x2.20 -> x1.98 n.s.
+
+     fb25only|trained|rnn       untrained    0.435 -> trained    0.357  p_holm 1.0e+00  n.s.          | M1 fold x1.63 -> x2.07 n.s.
+
+     fb25only|trained|gru_linear untrained    0.435 -> trained    0.417  p_holm 1.0e+00  n.s.          | M1 fold x1.63 -> x1.70 n.s.
+
+     fb25only|trained|pure_rnn  untrained    0.283 -> trained    0.365  p_holm 1.0e+00  n.s.          | M1 fold x2.41 -> x2.05 n.s.
+
+     fb25only|trained|mlp       untrained      0.2 -> trained    0.213  p_holm 1.0e+00  n.s.          | M1 fold x3.54 -> x3.59 n.s.
+
+     fb50only|trained|rnn       untrained    0.444 -> trained     0.52  p_holm 1.0e+00  n.s.          | M1 fold x1.59 -> x1.40 n.s.
+
+     fb50only|trained|gru_linear untrained    0.444 -> trained    0.566  p_holm 1.0e+00  n.s.          | M1 fold x1.59 -> x1.33 n.s.
+
+     fb50only|trained|pure_rnn  untrained    0.374 -> trained    0.451  p_holm 1.0e+00  n.s.          | M1 fold x1.89 -> x1.63 n.s.
+
+     fb50only|trained|mlp       untrained    0.272 -> trained    0.376  p_holm 1.0e+00  n.s.          | M1 fold x2.67 -> x2.03 n.s.
+
+     cue|trained|rnn            untrained    0.321 -> trained     0.44  p_holm 1.0e+00  n.s.          | M1 fold x2.19 -> x1.67 n.s.
+
+     cue|trained|gru_linear     untrained    0.321 -> trained    0.494  p_holm 1.0e+00  n.s.          | M1 fold x2.19 -> x1.42 n.s.
+
+     cue|trained|pure_rnn       untrained    0.358 -> trained    0.442  p_holm 1.0e+00  n.s.          | M1 fold x1.98 -> x1.54 n.s.
+
+
+
+   Complex-eig
+
+     kin|trained|rnn            untrained    0.551 -> trained    0.375  p_holm 1.0e+00  n.s.          | M1 fold x1.48 -> x2.14 n.s.
+
+     kin|trained|gru_linear     untrained    0.551 -> trained    0.288  p_holm 1.0e+00  n.s.          | M1 fold x1.48 -> x2.81 n.s.
+
+     kin|trained|pure_rnn       untrained    0.375 -> trained    0.221  p_holm 1.0e+00  n.s.          | M1 fold x2.28 -> x3.59 n.s.
+
+     kin|trained|mlp            untrained    0.451 -> trained    0.444  p_holm 1.0e+00  n.s.          | M1 fold x1.80 -> x1.97 n.s.
+
+     fb25only|trained|rnn       untrained    0.759 -> trained    0.635  p_holm 1.0e+00  n.s.          | M1 fold x1.14 -> x1.34 n.s.
+
+     fb25only|trained|gru_linear untrained    0.759 -> trained    0.633  p_holm 1.0e+00  n.s.          | M1 fold x1.14 -> x1.35 n.s.
+
+     fb25only|trained|pure_rnn  untrained    0.403 -> trained    0.644  p_holm 1.0e+00  n.s.          | M1 fold x2.00 -> x1.32 n.s.
+
+     fb25only|trained|mlp       untrained     0.54 -> trained    0.575  p_holm 1.0e+00  n.s.          | M1 fold x1.50 -> x1.47 n.s.
+
+     fb50only|trained|rnn       untrained    0.776 -> trained    0.759  p_holm 1.0e+00  n.s.          | M1 fold x1.12 -> x1.14 n.s.
+
+     fb50only|trained|gru_linear untrained    0.776 -> trained     0.75  p_holm 1.0e+00  n.s.          | M1 fold x1.12 -> x1.17 n.s.
+
+     fb50only|trained|pure_rnn  untrained    0.604 -> trained    0.712  p_holm 1.0e+00  n.s.          | M1 fold x1.44 -> x1.21 n.s.
+
+     fb50only|trained|mlp       untrained    0.602 -> trained    0.672  p_holm 1.0e+00  n.s.          | M1 fold x1.45 -> x1.29 n.s.
+
+     cue|trained|rnn            untrained    0.297 -> trained    0.557  p_holm 1.0e+00  n.s.          | M1 fold x2.80 -> x1.56 n.s.
+
+     cue|trained|gru_linear     untrained    0.297 -> trained    0.536  p_holm 1.0e+00  n.s.          | M1 fold x2.80 -> x1.60 n.s.
+
+     cue|trained|pure_rnn       untrained    0.165 -> trained    0.644  p_holm 1.0e+00  n.s.          | M1 fold x5.14 -> x1.31 n.s.
+
+
+
+   Antisymmetry
+
+     kin|trained|rnn            untrained    0.517 -> trained    0.384  p_holm 1.0e+00  n.s.          | M1 fold x1.68 -> x2.21 n.s.
+
+     kin|trained|gru_linear     untrained    0.517 -> trained    0.348  p_holm 1.0e+00  n.s.          | M1 fold x1.68 -> x2.55 n.s.
+
+     kin|trained|pure_rnn       untrained    0.356 -> trained    0.254  p_holm 1.0e+00  n.s.          | M1 fold x2.40 -> x3.30 n.s.
+
+     kin|trained|mlp            untrained    0.478 -> trained    0.385  p_holm 1.0e+00  n.s.          | M1 fold x1.84 -> x2.15 n.s.
+
+     fb25only|trained|rnn       untrained    0.644 -> trained    0.663  p_holm 1.0e+00  n.s.          | M1 fold x1.37 -> x1.29 n.s.
+
+     fb25only|trained|gru_linear untrained    0.644 -> trained    0.668  p_holm 1.0e+00  n.s.          | M1 fold x1.37 -> x1.32 n.s.
+
+     fb25only|trained|pure_rnn  untrained    0.367 -> trained    0.669  p_holm 1.0e+00  n.s.          | M1 fold x2.40 -> x1.28 n.s.
+
+     fb25only|trained|mlp       untrained    0.525 -> trained    0.575  p_holm 1.0e+00  n.s.          | M1 fold x1.66 -> x1.59 n.s.
+
+     fb50only|trained|rnn       untrained    0.654 -> trained    0.751  p_holm 1.0e+00  n.s.          | M1 fold x1.36 -> x1.13 n.s.
+
+     fb50only|trained|gru_linear untrained    0.654 -> trained    0.755  p_holm 1.0e+00  n.s.          | M1 fold x1.36 -> x1.18 n.s.
+
+     fb50only|trained|pure_rnn  untrained     0.57 -> trained      0.8  p_holm 1.0e+00  n.s.          | M1 fold x1.57 -> x1.14 n.s.
+
+     fb50only|trained|mlp       untrained     0.57 -> trained    0.735  p_holm 1.0e+00  n.s.          | M1 fold x1.55 -> x1.24 n.s.
+
+     cue|trained|rnn            untrained    0.498 -> trained    0.567  p_holm 1.0e+00  n.s.          | M1 fold x1.79 -> x1.59 n.s.
+
+     cue|trained|gru_linear     untrained    0.498 -> trained    0.547  p_holm 1.0e+00  n.s.          | M1 fold x1.79 -> x1.55 n.s.
+
+     cue|trained|pure_rnn       untrained    0.193 -> trained    0.663  p_holm 1.0e+00  n.s.          | M1 fold x4.61 -> x1.32 n.s.
+
+
+
+   Circulation
+
+     kin|trained|rnn            untrained   0.0998 -> trained   0.0996  p_holm 1.0e+00  n.s.          | M1 fold x1.09 -> x1.11 n.s.
+
+     kin|trained|gru_linear     untrained   0.0998 -> trained    0.103  p_holm 1.0e+00  n.s.          | M1 fold x1.09 -> x1.11 n.s.
+
+     kin|trained|pure_rnn       untrained    0.101 -> trained    0.106  p_holm 1.0e+00  n.s.          | M1 fold x1.11 -> x1.15 n.s.
+
+     kin|trained|mlp            untrained    0.102 -> trained   0.0905  p_holm 1.0e+00  n.s.          | M1 fold x1.14 -> x1.13 n.s.
+
+     fb25only|trained|rnn       untrained    0.119 -> trained    0.102  p_holm 1.0e+00  n.s.          | M1 fold x1.29 -> x1.12 n.s.
+
+     fb25only|trained|gru_linear untrained    0.119 -> trained    0.103  p_holm 1.0e+00  n.s.          | M1 fold x1.29 -> x1.13 n.s.
+
+     fb25only|trained|pure_rnn  untrained    0.104 -> trained    0.102  p_holm 1.0e+00  n.s.          | M1 fold x1.17 -> x1.15 n.s.
+
+     fb25only|trained|mlp       untrained   0.0977 -> trained   0.0966  p_holm 1.0e+00  n.s.          | M1 fold x1.08 -> x1.08 n.s.
+
+     fb50only|trained|rnn       untrained    0.123 -> trained   0.0972  p_holm 1.0e+00  n.s.          | M1 fold x1.31 -> x1.09 n.s.
+conda : C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\scipy\stats\_morestats.py:3414: UserWarning: Exact 
+p-value calculation does not work if there are zeros. Switching to normal approximation.
+At line:1 char:302
++ ... tch {} } }; conda run -n myosuite python -u cv_v2_analysis.py *> cv_v ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Elyas\... approximation.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+  warnings.warn("Exact p-value calculation does not work if there are "
+
+C:\Users\Elyas\anaconda3\envs\myosuite\lib\site-packages\scipy\stats\_morestats.py:3428: UserWarning: Sample size too 
+small for normal approximation.
+
+  warnings.warn("Sample size too small for normal approximation.")
+
+
+
+     fb50only|trained|gru_linear untrained    0.123 -> trained    0.103  p_holm 1.0e+00  n.s.          | M1 fold x1.31 -> x1.13 n.s.
+
+     fb50only|trained|pure_rnn  untrained     0.12 -> trained      0.1  p_holm 1.0e+00  n.s.          | M1 fold x1.30 -> x1.11 n.s.
+
+     fb50only|trained|mlp       untrained    0.107 -> trained   0.0975  p_holm 1.0e+00  n.s.          | M1 fold x1.19 -> x1.08 n.s.
+
+     cue|trained|rnn            untrained   0.0793 -> trained   0.0895  p_holm 1.0e+00  n.s.          | M1 fold x1.17 -> x1.06 n.s.
+
+     cue|trained|gru_linear     untrained   0.0793 -> trained   0.0877  p_holm 1.0e+00  n.s.          | M1 fold x1.17 -> x1.07 n.s.
+
+     cue|trained|pure_rnn       untrained   0.0658 -> trained   0.0972  p_holm 1.0e+00  n.s.          | M1 fold x1.48 -> x1.08 n.s.
+
+
+
+   summary per condition: beyond input / toward input / n.s. ; closer to M1 / further
+
+     kin-driven (0 ms)   0 /  0 / 24   ;  closer  0  further  0
+
+     delay 25 ms         0 /  0 / 24   ;  closer  0  further  0
+
+     delay 50 ms         0 /  0 / 24   ;  closer  0  further  0
+
+     cue only            0 /  0 / 18   ;  closer  0  further  0
+
+
+
+   tangling level: median trained network vs M1 range 0.045-0.096
+
+     kin|trained|rnn            median 0.269  x4.07 of M1   values inside M1 range 0%
+
+     kin|trained|gru_linear     median 0.391  x5.92 of M1   values inside M1 range 0%
+
+     kin|trained|pure_rnn       median 0.505  x7.65 of M1   values inside M1 range 0%
+
+     kin|trained|mlp            median 0.269  x4.07 of M1   values inside M1 range 0%
+
+     fb25only|trained|rnn       median 0.200  x3.02 of M1   values inside M1 range 0%
+
+     fb25only|trained|gru_linear median 0.171  x2.59 of M1   values inside M1 range 0%
+
+     fb25only|trained|pure_rnn  median 0.235  x3.56 of M1   values inside M1 range 0%
+
+     fb25only|trained|mlp       median 0.307  x4.65 of M1   values inside M1 range 0%
+
+     fb50only|trained|rnn       median 0.130  x1.97 of M1   values inside M1 range 20%
+
+     fb50only|trained|gru_linear median 0.126  x1.91 of M1   values inside M1 range 20%
+
+     fb50only|trained|pure_rnn  median 0.187  x2.84 of M1   values inside M1 range 0%
+
+     fb50only|trained|mlp       median 0.275  x4.16 of M1   values inside M1 range 0%
+
+     cue|trained|rnn            median 0.041  x0.62 of M1   values inside M1 range 40%
+
+     cue|trained|gru_linear     median 0.043  x0.65 of M1   values inside M1 range 33%
+
+     cue|trained|pure_rnn       median 0.766  x11.60 of M1   values inside M1 range 0%
+
+
+
+   conditions (recurrent archs pooled): median fold-distance from M1
+
+     Tangling      cue only x1.54  <  delay 50 ms x2.11  <  delay 25 ms x3.19  <  kin-driven (0 ms) x6.30   (best vs worst p 8.1e-02)
+
+     Net turns     cue only x1.07  <  kin-driven (0 ms) x1.11  <  delay 50 ms x1.11  <  delay 25 ms x1.13   (best vs worst p 3.4e-05)
+
+     R2_skew       delay 50 ms x1.40  <  cue only x1.51  <  delay 25 ms x1.99  <  kin-driven (0 ms) x2.60   (best vs worst p 5.1e-06)
+
+     Complex-eig   delay 50 ms x1.17  <  delay 25 ms x1.33  <  cue only x1.53  <  kin-driven (0 ms) x2.87   (best vs worst p 3.4e-06)
+
+     Antisymmetry  delay 50 ms x1.14  <  delay 25 ms x1.29  <  cue only x1.44  <  kin-driven (0 ms) x2.55   (best vs worst p 3.4e-06)
+
+     Circulation   cue only x1.07  <  kin-driven (0 ms) x1.11  <  delay 50 ms x1.11  <  delay 25 ms x1.13   (best vs worst p 1.9e-05)
+
+     Overall       delay 50 ms x1.31  <  cue only x1.39  <  delay 25 ms x1.55  <  kin-driven (0 ms) x2.23   (best vs worst p 3.4e-06)
+
+
+
+2-5  CORRELATIONS WITH M1, mean over 5 seeds: trained (untrained)  [* trained > untrained p<.05]
+
+   network                         r_tangling       r_r2_skew       r_antisym         reach_Z        reach_Z2        extremes             rsa     rsa_partial        cca_full       cca_resid
+
+   kin|trained|rnn             +0.621(+0.42)   +0.200(-0.03)   +0.248(+0.38)   -0.147(-0.79)   -0.669(-0.32) +14.800(+15.80)   +0.055(+0.07)   -0.006(-0.05)   +0.019(+0.01)   +0.018(+0.02) 
+
+   kin|trained|gru_linear      +0.596(+0.42)   +0.161(-0.03)   -0.275(+0.38)   -0.546(-0.79)   -0.779(-0.32) +14.600(+15.80)   +0.064(+0.07)   +0.004(-0.05)   +0.029(+0.01)   +0.025(+0.02) 
+
+   kin|trained|pure_rnn        +0.510(+0.68)   -0.444(+0.42)   -0.388(+0.34)   +0.044(-2.90)   -0.777(-2.18) +13.800(+13.20)   +0.043(+0.06)   +0.000(-0.06)   +0.013(+0.03)   +0.026(+0.05) 
+
+   kin|trained|mlp             +0.814(+0.56)   +0.362(-0.08)   +0.009(+0.08)   -1.690(-3.19)   -1.049(-1.90) +10.600(+11.80)   +0.076(+0.06)   +0.007(-0.05)   +0.037(+0.04)   +0.028(+0.02) 
+
+   fb25only|trained|rnn        +0.721(+0.62)   -0.202(+0.05)   +0.304(-0.33)   -1.662(-1.85)   -0.975(-1.07) +12.800(+15.60)   +0.064(+0.07)   +0.002(-0.04)   +0.004(+0.01)   -0.008(+0.02) 
+
+   fb25only|trained|gru_linear  +0.688(+0.62)   -0.033(+0.05)   +0.148(-0.33)   -2.687(-1.85)   -1.735(-1.07) +12.000(+15.60)   +0.063(+0.07)   -0.009(-0.04)   +0.016(+0.01)   +0.003(+0.02) 
+
+   fb25only|trained|pure_rnn   +0.759(+0.31)   -0.426(+0.44)   -0.301(+0.17)   -1.867(-2.92)   -1.394(-1.40) +15.000(+11.40)   +0.041(+0.06)   -0.003(-0.05)   +0.013(+0.03)   -0.021(+0.00) 
+
+   fb25only|trained|mlp        +0.824(+0.32)   -0.618(+0.20)   -0.090(-0.44)   -1.949(-2.60)   -1.130(-1.52) +15.600(+13.80)   +0.080(+0.06)   +0.012(-0.05)   +0.026(+0.02)   +0.019(+0.02) 
+
+   fb50only|trained|rnn        +0.828(+0.45)   -0.216(-0.01)   +0.527(-0.33)   -1.682(-2.05)   -0.534(-0.85) +14.800(+15.80)   +0.061(+0.06)   +0.001(-0.05)   -0.004(+0.01)   +0.001(+0.01) 
+
+   fb50only|trained|gru_linear  +0.674(+0.45)   -0.247(-0.01)   +0.164(-0.33)   -2.292(-2.05)   -1.663(-0.85) +11.800(+15.80)   +0.053(+0.06)   -0.014(-0.05)   -0.005(+0.01)   -0.000(+0.01) 
+
+   fb50only|trained|pure_rnn   +0.542(+0.49)   -0.194(+0.14)   -0.122(-0.36)   -1.437(-3.16)   -0.869(-1.45) +14.200(+10.80)   +0.035(+0.06)   -0.009(-0.05)   +0.005(+0.02)   -0.009(-0.01) 
+
+   fb50only|trained|mlp        +0.361(+0.73)   -0.393(+0.01)   -0.176(-0.34)   -2.000(-2.97)   -1.464(-1.12) +14.400(+12.40)   +0.080(+0.06)   +0.013(-0.05)   +0.020(+0.01)   +0.012(+0.00) 
+
+   cue|trained|rnn             +0.299(-0.28)   +0.647(+0.19)   -0.262(-0.04)   +0.295(+1.28)   +0.569(-0.12) +18.400(+17.60)   +0.000(+0.00)   -0.013(-0.03)   -0.007(-0.01)   -0.004(+0.02) 
+
+   cue|trained|gru_linear      +0.240(-0.28)   +0.666(+0.19)   +0.037(-0.04)   +1.037(+1.28)   +0.915(-0.12) +18.200(+17.60)   -0.013(+0.00)   -0.033(-0.03)   +0.012(-0.01)   +0.011(+0.02) 
+
+   cue|trained|pure_rnn        -0.129(-0.10)   +0.081(+0.13)   +0.333(-0.15)   -0.717(-0.55)   -0.285(+0.22) +15.400(+15.80)   -0.014(+0.00)   -0.022(-0.03)   -0.025(-0.00)   -0.002(+0.00) 
+
+   extremes chance 16.60; extremes significant per seed: kin/GRU+MLP 0/5  kin/GRU+lin 0/5  kin/vanilla RNN 0/5  kin/MLP 0/5  fb25only/GRU+MLP 0/5  fb25only/GRU+lin 0/5  fb25only/vanilla RNN 0/5  fb25only/MLP 0/5  fb50only/GRU+MLP 0/5  fb50only/GRU+lin 0/5  fb50only/vanilla RNN 0/5  fb50only/MLP 0/5  cue/GRU+MLP 1/5  cue/GRU+lin 1/5  cue/vanilla RNN 0/5
+
+
+
+wrote cv_v2_analysis.json
+
+

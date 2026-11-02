@@ -1,0 +1,61 @@
+   rnn averages done
+   gru_linear averages done
+   lstm averages done
+   pure_rnn averages done
+   mlp averages done
+   shape cut|20 k2 done
+   shape cut|20 k3 done
+   shape pad|30 k2 done
+   shape pad|30 k3 done
+
+LEVEL over 108 variants (6 M1 versions x 18 tangling variants)
+  GRU+MLP      x  5.9 from M1 [1.7-22.4]   untrained x 16.9   trained < untrained: median 20/20 seeds (min 20)
+  GRU+lin      x  6.2 from M1 [1.7-22.1]   untrained x 16.9   trained < untrained: median 20/20 seeds (min 20)
+  LSTM         x  4.8 from M1 [1.7-16.1]   untrained x 17.0   trained < untrained: median 20/20 seeds (min 20)
+  vanilla RNN  x 10.0 from M1 [2.4-53.1]   untrained x 21.8   trained < untrained: median 20/20 seeds (min 14)
+  MLP          x 13.6 from M1 [3.5-106.9]   untrained x 22.9   trained < untrained: median 20/20 seeds (min 20)
+  gated < vanilla < MLP in 90/108 variants
+  p_gru_vs_mlp       p < .05 in 108/108 (max p 3.07e-06)
+  p_lstm_vs_vanilla  p < .05 in 108/108 (max p 2.69e-06)
+  p_vanilla_vs_mlp   p < .05 in 84/108 (max p 0.776)
+  most common orders: [('LSTM < GRU+MLP < GRU+lin < vanilla RNN < MLP', 54), ('GRU+MLP < LSTM < GRU+lin < vanilla RNN < MLP', 24), ('LSTM < GRU+MLP < GRU+lin < MLP < vanilla RNN', 18)]
+
+SHAPE cut|20|k2  (Procrustes similarity, mean over mice; M1 lag-1 ac 0.938 -> smooth sigma 4.0 samples)
+  refs: kinematics 0.72  muscles 0.43   M1 vs random smooth 0.68
+                trained  untrained  shuf M1  smooth  oth mouse   seeds above: untr / shufM1 / smooth / oth
+  GRU+MLP          0.72       0.58     0.63    0.62       0.71   20 / 20 / 20 / 19   (p 0.000 / 0.000 / 0.000 / 0.001)
+  GRU+lin          0.70       0.58     0.61    0.61       0.68   20 / 20 / 20 / 19   (p 0.000 / 0.000 / 0.000 / 0.000)
+  LSTM             0.72       0.57     0.59    0.61       0.71   20 / 20 / 20 / 15   (p 0.000 / 0.000 / 0.000 / 0.009)
+  vanilla RNN      0.65       0.56     0.57    0.58       0.64   19 / 20 / 20 / 18   (p 0.000 / 0.000 / 0.000 / 0.001)
+  MLP              0.72       0.59     0.59    0.61       0.72   20 / 20 / 20 /  0   (p 0.000 / 0.000 / 0.000 / 0.000)
+  GRU+MLP vs MLP p 0.735; LSTM vs MLP p 0.473; GRU+MLP vs vanilla p 0.000116
+
+SHAPE cut|20|k3  (Procrustes similarity, mean over mice; M1 lag-1 ac 0.938 -> smooth sigma 4.0 samples)
+  refs: kinematics 0.65  muscles 0.58   M1 vs random smooth 0.85
+                trained  untrained  shuf M1  smooth  oth mouse   seeds above: untr / shufM1 / smooth / oth
+  GRU+MLP          0.83       0.57     0.69    0.78       0.83   20 / 20 / 20 / 10   (p 0.000 / 0.000 / 0.000 / 0.674)
+  GRU+lin          0.82       0.57     0.69    0.78       0.81   20 / 20 / 20 / 18   (p 0.000 / 0.000 / 0.000 / 0.000)
+  LSTM             0.79       0.57     0.65    0.73       0.80   20 / 20 / 20 /  2   (p 0.000 / 0.000 / 0.000 / 0.000)
+  vanilla RNN      0.76       0.54     0.66    0.74       0.76   20 / 20 / 20 / 15   (p 0.000 / 0.000 / 0.000 / 0.044)
+  MLP              0.78       0.56     0.63    0.72       0.77   20 / 20 / 20 / 17   (p 0.000 / 0.000 / 0.000 / 0.000)
+  GRU+MLP vs MLP p 0.000129; LSTM vs MLP p 0.0167; GRU+MLP vs vanilla p 4.68e-05
+
+SHAPE pad|30|k2  (Procrustes similarity, mean over mice; M1 lag-1 ac 0.948 -> smooth sigma 5.75 samples)
+  refs: kinematics 0.77  muscles 0.43   M1 vs random smooth 0.86
+                trained  untrained  shuf M1  smooth  oth mouse   seeds above: untr / shufM1 / smooth / oth
+  GRU+MLP          0.77       0.58     0.76    0.73       0.76   20 / 13 / 20 / 19   (p 0.000 / 0.452 / 0.000 / 0.001)
+  GRU+lin          0.74       0.58     0.77    0.70       0.73   20 /  2 / 20 / 19   (p 0.000 / 0.000 / 0.000 / 0.000)
+  LSTM             0.76       0.57     0.78    0.70       0.76   20 /  1 / 20 / 14   (p 0.000 / 0.000 / 0.000 / 0.058)
+  vanilla RNN      0.69       0.57     0.74    0.66       0.68   19 /  0 / 20 / 18   (p 0.000 / 0.000 / 0.000 / 0.000)
+  MLP              0.75       0.60     0.76    0.72       0.77   20 /  9 / 20 /  0   (p 0.000 / 0.546 / 0.000 / 0.000)
+  GRU+MLP vs MLP p 0.19; LSTM vs MLP p 0.379; GRU+MLP vs vanilla p 2.04e-05
+
+SHAPE pad|30|k3  (Procrustes similarity, mean over mice; M1 lag-1 ac 0.948 -> smooth sigma 6.0 samples)
+  refs: kinematics 0.67  muscles 0.59   M1 vs random smooth 0.92
+                trained  untrained  shuf M1  smooth  oth mouse   seeds above: untr / shufM1 / smooth / oth
+  GRU+MLP          0.83       0.56     0.80    0.84       0.84   20 / 20 /  8 /  5   (p 0.000 / 0.000 / 0.330 / 0.011)
+  GRU+lin          0.82       0.56     0.81    0.84       0.82   20 / 15 /  1 / 13   (p 0.000 / 0.015 / 0.000 / 0.017)
+  LSTM             0.80       0.56     0.79    0.79       0.81   20 / 20 / 20 /  4   (p 0.000 / 0.000 / 0.000 / 0.001)
+  vanilla RNN      0.76       0.54     0.77    0.78       0.76   20 /  6 /  0 /  9   (p 0.000 / 0.105 / 0.000 / 0.701)
+  MLP              0.78       0.56     0.75    0.77       0.79   20 / 20 / 15 /  1   (p 0.000 / 0.000 / 0.002 / 0.000)
+  GRU+MLP vs MLP p 5.25e-05; LSTM vs MLP p 0.000509; GRU+MLP vs vanilla p 1.25e-05

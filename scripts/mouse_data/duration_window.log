@@ -1,0 +1,95 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+   rnn done
+   gru_linear done
+   lstm done
+   pure_rnn done
+   mlp done
+built (8s)
+fixed done (566s)
+outreach done (1134s)
+full done (1298s)
+
+================ window: fixed
+ A  failure - success, log tangling (Stouffer over mice)
+   M1                     Z +2.68 p 0.007 (5/5 +)   M49 +0.29  M56 +0.08  M58 +0.28  M59 +0.32  M271 +0.17
+   M1|soft                Z +1.25 p 0.213 (3/5 +)   M49 +0.27  M56 -0.05  M58 +0.14  M59 +0.14  M271 -0.04
+   kinematics             Z +0.36 p 0.716 (2/5 +)   M49 +0.01  M56 -0.05  M58 -0.11  M59 +0.28  M271 -0.05
+   muscles                Z -0.36 p 0.722 (3/5 +)   M49 -0.49  M56 -0.29  M58 +0.16  M59 +0.29  M271 +0.14
+   GRU+MLP trained        Z +0.75 p 0.451 (3/5 +)   M49 -0.05  M56 -0.02  M58 +0.10  M59 +0.26  M271 +0.03
+   GRU+MLP untrained      Z +0.46 p 0.644 (2/5 +)   M49 -0.22  M56 +0.18  M58 -0.01  M59 +0.17  M271 -0.10
+   GRU+lin trained        Z +0.42 p 0.674 (3/5 +)   M49 -0.04  M56 -0.04  M58 +0.07  M59 +0.14  M271 +0.00
+   GRU+lin untrained      Z +0.74 p 0.459 (3/5 +)   M49 -0.24  M56 +0.18  M58 +0.02  M59 +0.16  M271 -0.12
+   LSTM trained           Z +0.17 p 0.864 (2/5 +)   M49 -0.10  M56 -0.06  M58 +0.14  M59 +0.22  M271 -0.14
+   LSTM untrained         Z +0.04 p 0.968 (1/5 +)   M49 -0.28  M56 +0.26  M58 -0.03  M59 -0.10  M271 -0.14
+   vanilla RNN trained    Z +0.43 p 0.664 (3/5 +)   M49 -0.06  M56 +0.16  M58 +0.06  M59 +0.19  M271 -0.02
+   vanilla RNN untrained  Z +0.65 p 0.518 (3/5 +)   M49 -0.28  M56 +0.22  M58 +0.28  M59 +0.21  M271 -0.09
+   MLP trained            Z -0.18 p 0.861 (2/5 +)   M49 -0.21  M56 -0.08  M58 -0.10  M59 +0.07  M271 +0.19
+   MLP untrained          Z +0.48 p 0.628 (3/5 +)   M49 -0.48  M56 +0.32  M58 +0.24  M59 +0.03  M271 -0.21
+ B  short - long reaches (any outcome)
+   M1                     Z +2.65 p 0.008 (6/6 +)   M49 +0.14  M56 +0.17  M58 +0.24  M59 +0.24  M97 +0.72  M271 +0.07
+   kinematics             Z +0.23 p 0.818 (4/6 +)   M49 -0.01  M56 +0.16  M58 -0.30  M59 +0.17  M97 +0.07  M271 +0.07
+   muscles                Z +2.23 p 0.026 (5/6 +)   M49 -0.01  M56 +0.59  M58 +0.49  M59 +0.05  M97 +0.56  M271 +0.19
+ C  tangling level, median over mice (nets: median over seeds)
+   M1                     0.066
+   kinematics             0.709
+   muscles                0.676
+   rnn|trained            0.124
+   rnn|untrained          0.314
+   gru_linear|trained     0.135
+   gru_linear|untrained   0.314
+   lstm|trained           0.128
+   lstm|untrained         0.319
+   pure_rnn|trained       0.198
+   pure_rnn|untrained     0.421
+   mlp|trained            0.280
+   mlp|untrained          0.449
+
+================ window: outreach
+ A  failure - success, log tangling (Stouffer over mice)
+   M1                     Z -1.73 p 0.084 (0/5 +)   M49 -0.02  M56 -0.26  M58 -0.42  M59 -0.73  M271 -0.02
+   M1|soft                Z -1.34 p 0.179 (1/5 +)   M49 +0.38  M56 -0.04  M58 -0.49  M59 -0.54  M271 -0.24
+   kinematics             Z +1.70 p 0.089 (5/5 +)   M49 +0.15  M56 +0.06  M58 +0.11  M59 +0.11  M271 +0.51
+   muscles                Z -1.62 p 0.106 (1/5 +)   M49 -0.48  M56 -0.56  M58 -0.43  M59 +0.03  M271 -0.47
+   GRU+MLP trained        Z +0.69 p 0.491 (4/5 +)   M49 +0.33  M56 +0.12  M58 -0.21  M59 +0.00  M271 +0.01
+   GRU+MLP untrained      Z +0.35 p 0.725 (3/5 +)   M49 +0.22  M56 -0.06  M58 +0.12  M59 +0.08  M271 -0.06
+   GRU+lin trained        Z +0.17 p 0.861 (2/5 +)   M49 +0.34  M56 +0.09  M58 -0.26  M59 -0.07  M271 -0.01
+   GRU+lin untrained      Z +0.25 p 0.799 (3/5 +)   M49 +0.23  M56 -0.09  M58 +0.08  M59 +0.10  M271 -0.05
+   LSTM trained           Z -1.24 p 0.214 (1/5 +)   M49 +0.24  M56 -0.40  M58 -0.20  M59 -0.06  M271 -0.31
+   LSTM untrained         Z +0.58 p 0.559 (3/5 +)   M49 +0.30  M56 -0.03  M58 +0.09  M59 +0.12  M271 -0.03
+   vanilla RNN trained    Z +0.72 p 0.472 (3/5 +)   M49 +0.08  M56 -0.06  M58 +0.20  M59 +0.26  M271 -0.08
+   vanilla RNN untrained  Z +0.11 p 0.911 (2/5 +)   M49 -0.15  M56 -0.07  M58 +0.31  M59 +0.03  M271 -0.11
+   MLP trained            Z +0.91 p 0.365 (4/5 +)   M49 +0.39  M56 -0.29  M58 +0.27  M59 +0.06  M271 +0.14
+   MLP untrained          Z +0.16 p 0.876 (2/5 +)   M49 -0.02  M56 +0.09  M58 +0.30  M59 -0.03  M271 -0.12
+ B  short - long reaches (any outcome)
+   M1                     Z -1.37 p 0.172 (2/6 +)   M49 -0.59  M56 -0.27  M58 -0.37  M59 -0.54  M97 +0.53  M271 +0.17
+   kinematics             Z -0.06 p 0.950 (4/6 +)   M49 +0.27  M56 +0.11  M58 -0.23  M59 +0.03  M97 -0.52  M271 +0.22
+   muscles                Z -0.16 p 0.869 (3/6 +)   M49 +0.66  M56 +0.48  M58 -0.43  M59 -0.34  M97 -1.43  M271 +0.11
+ C  tangling level, median over mice (nets: median over seeds)
+   M1                     0.020
+   kinematics             0.939
+   muscles                0.111
+   rnn|trained            0.045
+   rnn|untrained          0.096
+   gru_linear|trained     0.048
+   gru_linear|untrained   0.096
+   lstm|trained           0.040
+   lstm|untrained         0.093
+   pure_rnn|trained       0.084
+   pure_rnn|untrained     0.410
+   mlp|trained            0.158
+   mlp|untrained          0.473
+
+================ window: full
+ A  failure - success, log tangling (Stouffer over mice)
+   M1                     Z -0.55 p 0.582 (2/5 +)   M49 -0.02  M56 +0.06  M58 -0.78  M59 -0.98  M271 +1.18
+   M1|soft                Z -1.24 p 0.216 (3/5 +)   M49 +0.05  M56 +0.07  M58 -0.96  M59 -0.87  M271 +0.67
+ B  short - long reaches (any outcome)
+   M1                     Z -4.22 p 0.000 (0/6 +)   M49 -0.50  M56 -0.13  M58 -1.20  M59 -1.14  M97 -0.05  M271 -1.91
+ C  tangling level, median over mice (nets: median over seeds)
+   M1                     0.088

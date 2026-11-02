@@ -1,0 +1,193 @@
+similarity_to_m1.py:70: RuntimeWarning: invalid value encountered in log
+  d = {mk: np.array([abs(np.log(per[m][mk]) - np.log(V["M1"][m][mk])) for m in mice])
+
+====================================================================================================
+CONDITIONS -- fold-distance from M1 (recurrent archs pooled, 60 nets each); lower = closer
+====================================================================================================
+
+Tangling (Russo)   cue only x1.50  <  delay 100 ms x2.16  <  delay 50 ms x2.32  <  delay 25 ms x3.09  <  delay 150 ms x3.90  <  kin-driven (0 ms) x6.83    (Kruskal p 5.0e-26)
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 2.4e-17 ***   mice 6/6
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.1e-18 ***   mice 6/6
+    delay 100 ms       closer than kin-driven (0 ms)  p_holm 1.7e-17 ***   mice 6/6
+    delay 150 ms       closer than kin-driven (0 ms)  p_holm 8.8e-03 **    mice 6/6
+    cue only           closer than kin-driven (0 ms)  p_holm 3.0e-02 *     mice 6/6
+    delay 50 ms        closer than delay 25 ms        p_holm 4.9e-09 ***   mice 6/6
+    delay 100 ms       closer than delay 25 ms        p_holm 1.1e-03 **    mice 6/6
+    delay 25 ms        closer than delay 150 ms       p_holm 8.6e-02 n.s.  mice 5/6
+    cue only           closer than delay 25 ms        p_holm 1.5e-01 n.s.  mice 6/6
+    delay 100 ms       closer than delay 50 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    delay 50 ms        closer than delay 150 ms       p_holm 5.8e-09 ***   mice 6/6
+    cue only           closer than delay 50 ms        p_holm 2.6e-01 n.s.  mice 5/6
+    delay 100 ms       closer than delay 150 ms       p_holm 2.8e-07 ***   mice 6/6
+    cue only           closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 4/6
+    cue only           closer than delay 150 ms       p_holm 5.9e-02 n.s.  mice 6/6
+
+Net turns          cue only x1.07  <  kin-driven (0 ms) x1.11  <  delay 150 ms x1.12  <  delay 50 ms x1.13  <  delay 100 ms x1.13  <  delay 25 ms x1.13    (Kruskal p 2.2e-11)
+    kin-driven (0 ms)  closer than delay 25 ms        p_holm 2.2e-03 **    mice 5/6
+    kin-driven (0 ms)  closer than delay 50 ms        p_holm 3.4e-02 *     mice 6/6
+    kin-driven (0 ms)  closer than delay 100 ms       p_holm 8.9e-01 n.s.  mice 4/6
+    kin-driven (0 ms)  closer than delay 150 ms       p_holm 1.0e+00 n.s.  mice 3/6
+    cue only           closer than kin-driven (0 ms)  p_holm 5.3e-03 **    mice 4/6
+    delay 50 ms        closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    delay 100 ms       closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    delay 150 ms       closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    cue only           closer than delay 25 ms        p_holm 5.2e-09 ***   mice 4/6
+    delay 50 ms        closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 3/6
+    delay 150 ms       closer than delay 50 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    cue only           closer than delay 50 ms        p_holm 2.7e-08 ***   mice 4/6
+    delay 150 ms       closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 3/6
+    cue only           closer than delay 100 ms       p_holm 1.4e-04 ***   mice 4/6
+    cue only           closer than delay 150 ms       p_holm 2.7e-04 ***   mice 6/6
+
+R²_skew            kin-driven (0 ms) xnan  <  delay 50 ms x1.41  <  delay 100 ms x1.57  <  delay 25 ms x1.71  <  delay 150 ms x2.01  <  cue only xnan    (Kruskal p nan)
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 100 ms       closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 150 ms       closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    cue only           closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 50 ms        closer than delay 25 ms        p_holm 1.6e-10 ***   mice 5/6
+    delay 100 ms       closer than delay 25 ms        p_holm 7.0e-02 n.s.  mice 5/6
+    delay 25 ms        closer than delay 150 ms       p_holm 2.2e-04 ***   mice 6/6
+    cue only           closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 5/6
+    delay 50 ms        closer than delay 100 ms       p_holm 2.0e-01 n.s.  mice 4/6
+    delay 50 ms        closer than delay 150 ms       p_holm 2.4e-13 ***   mice 6/6
+    cue only           closer than delay 50 ms        p_holm 1.0e+00 n.s.  mice 5/6
+    delay 100 ms       closer than delay 150 ms       p_holm 1.2e-07 ***   mice 6/6
+    cue only           closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 5/6
+    cue only           closer than delay 150 ms       p_holm 1.0e+00 n.s.  mice 6/6
+
+Complex-eig        delay 50 ms x1.17  <  delay 100 ms x1.23  <  delay 25 ms x1.23  <  delay 150 ms x1.36  <  cue only x1.84  <  kin-driven (0 ms) x3.57    (Kruskal p 1.5e-54)
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 3.7e-19 ***   mice 6/6
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 3.7e-19 ***   mice 6/6
+    delay 100 ms       closer than kin-driven (0 ms)  p_holm 3.7e-19 ***   mice 6/6
+    delay 150 ms       closer than kin-driven (0 ms)  p_holm 4.2e-19 ***   mice 6/6
+    cue only           closer than kin-driven (0 ms)  p_holm 3.7e-14 ***   mice 6/6
+    delay 50 ms        closer than delay 25 ms        p_holm 1.9e-07 ***   mice 5/6
+    delay 100 ms       closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    delay 25 ms        closer than delay 150 ms       p_holm 3.6e-02 *     mice 5/6
+    delay 25 ms        closer than cue only           p_holm 7.2e-18 ***   mice 6/6
+    delay 50 ms        closer than delay 100 ms       p_holm 1.2e-03 **    mice 4/6
+    delay 50 ms        closer than delay 150 ms       p_holm 1.5e-08 ***   mice 5/6
+    delay 50 ms        closer than cue only           p_holm 3.9e-19 ***   mice 6/6
+    delay 100 ms       closer than delay 150 ms       p_holm 8.8e-03 **    mice 5/6
+    delay 100 ms       closer than cue only           p_holm 2.9e-18 ***   mice 6/6
+    delay 150 ms       closer than cue only           p_holm 2.2e-11 ***   mice 6/6
+
+Antisymmetry       delay 50 ms x1.16  <  delay 25 ms x1.22  <  delay 100 ms x1.24  <  delay 150 ms x1.47  <  cue only x1.92  <  kin-driven (0 ms) x3.63    (Kruskal p 9.0e-61)
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 3.7e-19 ***   mice 6/6
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 3.7e-19 ***   mice 6/6
+    delay 100 ms       closer than kin-driven (0 ms)  p_holm 3.7e-19 ***   mice 6/6
+    delay 150 ms       closer than kin-driven (0 ms)  p_holm 4.2e-19 ***   mice 6/6
+    cue only           closer than kin-driven (0 ms)  p_holm 5.7e-15 ***   mice 6/6
+    delay 50 ms        closer than delay 25 ms        p_holm 5.8e-04 ***   mice 5/6
+    delay 25 ms        closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 2/6
+    delay 25 ms        closer than delay 150 ms       p_holm 3.4e-12 ***   mice 6/6
+    delay 25 ms        closer than cue only           p_holm 2.1e-18 ***   mice 6/6
+    delay 50 ms        closer than delay 100 ms       p_holm 1.3e-04 ***   mice 4/6
+    delay 50 ms        closer than delay 150 ms       p_holm 1.5e-17 ***   mice 6/6
+    delay 50 ms        closer than cue only           p_holm 3.7e-19 ***   mice 6/6
+    delay 100 ms       closer than delay 150 ms       p_holm 2.3e-11 ***   mice 6/6
+    delay 100 ms       closer than cue only           p_holm 1.3e-18 ***   mice 6/6
+    delay 150 ms       closer than cue only           p_holm 9.3e-11 ***   mice 6/6
+
+Circulation        cue only x1.07  <  kin-driven (0 ms) x1.09  <  delay 150 ms x1.12  <  delay 50 ms x1.13  <  delay 100 ms x1.13  <  delay 25 ms x1.13    (Kruskal p 1.9e-16)
+    kin-driven (0 ms)  closer than delay 25 ms        p_holm 6.0e-04 ***   mice 5/6
+    kin-driven (0 ms)  closer than delay 50 ms        p_holm 3.1e-03 **    mice 6/6
+    kin-driven (0 ms)  closer than delay 100 ms       p_holm 1.6e-01 n.s.  mice 5/6
+    kin-driven (0 ms)  closer than delay 150 ms       p_holm 2.3e-01 n.s.  mice 4/6
+    cue only           closer than kin-driven (0 ms)  p_holm 4.2e-03 **    mice 4/6
+    delay 50 ms        closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 2/6
+    delay 100 ms       closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    delay 150 ms       closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    cue only           closer than delay 25 ms        p_holm 3.8e-13 ***   mice 4/6
+    delay 50 ms        closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 3/6
+    delay 150 ms       closer than delay 50 ms        p_holm 1.0e+00 n.s.  mice 3/6
+    cue only           closer than delay 50 ms        p_holm 4.1e-12 ***   mice 4/6
+    delay 150 ms       closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 2/6
+    cue only           closer than delay 100 ms       p_holm 2.9e-07 ***   mice 4/6
+    cue only           closer than delay 150 ms       p_holm 2.1e-06 ***   mice 5/6
+
+Overall (all 6)    kin-driven (0 ms) xnan  <  delay 50 ms x1.34  <  delay 100 ms x1.37  <  delay 25 ms x1.46  <  delay 150 ms x1.73  <  cue only xnan    (Kruskal p nan)
+    delay 25 ms        closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 50 ms        closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 100 ms       closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 150 ms       closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    cue only           closer than kin-driven (0 ms)  p_holm 1.0e+00 n.s.  mice 6/6
+    delay 50 ms        closer than delay 25 ms        p_holm 3.0e-08 ***   mice 6/6
+    delay 100 ms       closer than delay 25 ms        p_holm 2.9e-03 **    mice 5/6
+    delay 25 ms        closer than delay 150 ms       p_holm 3.1e-08 ***   mice 6/6
+    cue only           closer than delay 25 ms        p_holm 1.0e+00 n.s.  mice 5/6
+    delay 50 ms        closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 3/6
+    delay 50 ms        closer than delay 150 ms       p_holm 6.3e-16 ***   mice 6/6
+    cue only           closer than delay 50 ms        p_holm 1.0e+00 n.s.  mice 5/6
+    delay 100 ms       closer than delay 150 ms       p_holm 4.1e-12 ***   mice 6/6
+    cue only           closer than delay 100 ms       p_holm 1.0e+00 n.s.  mice 5/6
+    cue only           closer than delay 150 ms       p_holm 1.0e+00 n.s.  mice 6/6
+
+====================================================================================================
+ARCHITECTURES -- fold-distance from M1 (kin + delay 25 + delay 50 pooled, 60 nets each); lower = closer
+====================================================================================================
+
+Tangling (Russo)   GRU+lin x2.87  <  GRU+MLP x3.02  <  vanilla RNN x4.01  <  MLP x4.59    (Kruskal p 1.8e-08)
+    GRU+lin            closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 5/6
+    GRU+MLP            closer than vanilla RNN        p_holm 1.2e-03 **    mice 6/6
+    GRU+MLP            closer than MLP                p_holm 2.0e-07 ***   mice 6/6
+    GRU+lin            closer than vanilla RNN        p_holm 2.6e-03 **    mice 6/6
+    GRU+lin            closer than MLP                p_holm 4.4e-02 *     mice 6/6
+    vanilla RNN        closer than MLP                p_holm 1.0e+00 n.s.  mice 5/6
+
+Net turns          MLP x1.09  <  GRU+MLP x1.11  <  GRU+lin x1.12  <  vanilla RNN x1.14    (Kruskal p 3.0e-08)
+    GRU+MLP            closer than GRU+lin            p_holm 1.0e+00 n.s.  mice 4/6
+    GRU+MLP            closer than vanilla RNN        p_holm 5.2e-03 **    mice 5/6
+    MLP                closer than GRU+MLP            p_holm 5.4e-01 n.s.  mice 5/6
+    GRU+lin            closer than vanilla RNN        p_holm 2.0e-02 *     mice 5/6
+    MLP                closer than GRU+lin            p_holm 1.2e-01 n.s.  mice 5/6
+    MLP                closer than vanilla RNN        p_holm 1.1e-07 ***   mice 5/6
+
+R²_skew            GRU+lin x1.57  <  GRU+MLP x1.76  <  vanilla RNN xnan  <  MLP x2.09    (Kruskal p nan)
+    GRU+lin            closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 4/6
+    vanilla RNN        closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 6/6
+    GRU+MLP            closer than MLP                p_holm 5.9e-05 ***   mice 6/6
+    vanilla RNN        closer than GRU+lin            p_holm 1.0e+00 n.s.  mice 6/6
+    GRU+lin            closer than MLP                p_holm 5.2e-04 ***   mice 6/6
+    MLP                closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 6/6
+
+Complex-eig        GRU+lin x1.22  <  GRU+MLP x1.27  <  vanilla RNN x1.28  <  MLP x1.52    (Kruskal p 8.8e-03)
+    GRU+lin            closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 6/6
+    GRU+MLP            closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 2/6
+    GRU+MLP            closer than MLP                p_holm 7.9e-01 n.s.  mice 6/6
+    GRU+lin            closer than vanilla RNN        p_holm 6.6e-01 n.s.  mice 6/6
+    GRU+lin            closer than MLP                p_holm 1.2e-01 n.s.  mice 6/6
+    vanilla RNN        closer than MLP                p_holm 7.9e-01 n.s.  mice 6/6
+
+Antisymmetry       GRU+lin x1.22  <  GRU+MLP x1.27  <  vanilla RNN x1.28  <  MLP x1.63    (Kruskal p 6.3e-02)
+    GRU+lin            closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 5/6
+    GRU+MLP            closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 4/6
+    GRU+MLP            closer than MLP                p_holm 1.0e+00 n.s.  mice 6/6
+    GRU+lin            closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 5/6
+    GRU+lin            closer than MLP                p_holm 4.1e-01 n.s.  mice 6/6
+    vanilla RNN        closer than MLP                p_holm 1.0e+00 n.s.  mice 6/6
+
+Circulation        MLP x1.10  <  GRU+MLP x1.11  <  GRU+lin x1.12  <  vanilla RNN x1.15    (Kruskal p 1.9e-04)
+    GRU+MLP            closer than GRU+lin            p_holm 1.0e+00 n.s.  mice 4/6
+    GRU+MLP            closer than vanilla RNN        p_holm 6.2e-02 n.s.  mice 5/6
+    MLP                closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 4/6
+    GRU+lin            closer than vanilla RNN        p_holm 3.1e-01 n.s.  mice 6/6
+    MLP                closer than GRU+lin            p_holm 7.9e-01 n.s.  mice 4/6
+    MLP                closer than vanilla RNN        p_holm 1.7e-03 **    mice 5/6
+
+Overall (all 6)    GRU+lin x1.42  <  GRU+MLP x1.49  <  vanilla RNN xnan  <  MLP x1.76    (Kruskal p nan)
+    GRU+lin            closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 6/6
+    vanilla RNN        closer than GRU+MLP            p_holm 1.0e+00 n.s.  mice 6/6
+    GRU+MLP            closer than MLP                p_holm 1.2e-01 n.s.  mice 6/6
+    vanilla RNN        closer than GRU+lin            p_holm 1.0e+00 n.s.  mice 6/6
+    GRU+lin            closer than MLP                p_holm 6.9e-02 n.s.  mice 6/6
+    MLP                closer than vanilla RNN        p_holm 1.0e+00 n.s.  mice 6/6
+Traceback (most recent call last):
+  File "similarity_to_m1.py", line 205, in <module>
+    main()
+  File "similarity_to_m1.py", line 108, in main
+    fig_groups(res)
+  File "similarity_to_m1.py", line 173, in fig_groups
+    ax.scatter(k + rng.uniform(-.2, .2, len(v)), v, s=6, color=cmap[g], alpha=.6)
+KeyError: 'fb100only'

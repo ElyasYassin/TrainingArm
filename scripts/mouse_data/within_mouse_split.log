@@ -1,0 +1,80 @@
+   M49: 14 reaches, 81 units
+   M56: 28 reaches, 102 units
+   M58: 22 reaches, 53 units
+   M59: 25 reaches, 110 units
+   M97: 24 reaches, 61 units
+   M271: 90 reaches, 33 units
+   rnn done
+   gru_linear done
+   lstm done
+   pure_rnn done
+   mlp done
+
+A  median splits, delta = log T(high half) - log T(low half), default variant
+
+  peak speed
+   mouse       M1  p(rand)     kin    GRU+MLP    GRU+lin       LSTM  vanilla R        MLP
+   M49      -0.10    0.594   -0.01      -0.21      -0.13      -0.09      +0.13      +0.20
+   M56      -0.13    0.510   -0.47      -0.03      -0.04      -0.12      -0.14      -0.13
+   M58      -0.20    0.413   -0.09      +0.14      +0.08      +0.30      +0.34      +0.22
+   M59      -0.05    0.833   +0.10      +0.12      +0.08      +0.03      +0.18      +0.39
+   M97      -0.11    0.751   -0.07      +0.25      +0.03      +0.09      +0.18      +0.11
+   M271     +0.13    0.637   +0.19      +0.02      -0.02      +0.03      +0.02      +0.18
+     GRU+MLP      sign agrees with M1: trained 0.43, untrained 0.23
+     GRU+lin      sign agrees with M1: trained 0.43, untrained 0.23
+     LSTM         sign agrees with M1: trained 0.50, untrained 0.33
+     vanilla RNN  sign agrees with M1: trained 0.33, untrained 0.23
+     MLP          sign agrees with M1: trained 0.40, untrained 0.17
+
+  amplitude
+   mouse       M1  p(rand)     kin    GRU+MLP    GRU+lin       LSTM  vanilla R        MLP
+   M49      -0.02    0.903   +0.04      -0.08      -0.02      +0.06      +0.09      +0.18
+   M56      -0.03    0.875   -0.36      -0.02      -0.18      -0.12      -0.19      -0.01
+   M58      -0.29    0.224   +0.34      +0.11      -0.06      +0.05      +0.02      +0.04
+   M59      -0.04    0.878   +0.11      +0.20      +0.11      +0.09      +0.16      +0.46
+   M97      +0.51    0.129   +0.02      +0.12      +0.10      +0.02      +0.22      +0.13
+   M271     -0.35    0.192   -0.08      -0.01      -0.18      -0.04      -0.01      -0.27
+     GRU+MLP      sign agrees with M1: trained 0.50, untrained 0.50
+     GRU+lin      sign agrees with M1: trained 0.70, untrained 0.50
+     LSTM         sign agrees with M1: trained 0.50, untrained 0.47
+     vanilla RNN  sign agrees with M1: trained 0.43, untrained 0.27
+     MLP          sign agrees with M1: trained 0.37, untrained 0.33
+
+  muscle drive
+   mouse       M1  p(rand)     kin    GRU+MLP    GRU+lin       LSTM  vanilla R        MLP
+   M49      -0.04    0.830   +0.01      -0.17      -0.03      -0.18      -0.35      -0.49
+   M56      +0.00    0.998   +0.28      -0.08      -0.12      -0.11      +0.09      -0.14
+   M58      +0.41    0.078   -0.09      -0.06      -0.19      -0.40      -0.19      -0.43
+   M59      -0.04    0.870   +0.17      -0.01      +0.00      -0.04      -0.16      -0.59
+   M97      -0.39    0.256   -0.39      -0.96      -0.69      -0.73      -0.92      -0.59
+   M271     -0.08    0.750   -0.10      -0.05      -0.26      -0.01      -0.30      +0.05
+     GRU+MLP      sign agrees with M1: trained 0.63, untrained 0.60
+     GRU+lin      sign agrees with M1: trained 0.63, untrained 0.60
+     LSTM         sign agrees with M1: trained 0.53, untrained 0.77
+     vanilla RNN  sign agrees with M1: trained 0.83, untrained 0.70
+     MLP          sign agrees with M1: trained 0.60, untrained 0.77
+
+B  reach influence on the average's tangling, pooled within-mouse z (default variant)
+   M1 unit-split reliability r = +0.05 [-0.10, +0.17]
+   kinematics   r vs M1 +0.136 (p 0.052)
+   muscles      r vs M1 +0.146 (p 0.036)
+                    r trained   r untrained   partial|untr  partial|kin
+   GRU+MLP       +0.076 p0.111  +0.003 p0.962   +0.075 p0.114     +0.082
+   GRU+lin       +0.122 p0.006  +0.003 p0.962   +0.123 p0.007     +0.121
+   LSTM          -0.018 p0.743  +0.043 p0.417   -0.021 p0.694     -0.013
+   vanilla RNN   +0.138 p0.010  -0.020 p0.742   +0.144 p0.003     +0.129
+   MLP           +0.053 p0.335  +0.001 p0.986   +0.054 p0.314     +0.064
+
+C  robustness of B: mean r trained / partial|untrained per variant
+   K3  median M1 raw  rnn +0.01/+0.01  gru_l +0.01/+0.01  lstm +0.06/+0.05  pure_ +0.07/+0.06  mlp +0.06/+0.05
+   K3  median M1 soft rnn +0.02/+0.02  gru_l -0.05/-0.05  lstm +0.06/+0.05  pure_ +0.01/+0.01  mlp +0.01/-0.00
+   K3  p90    M1 raw  rnn +0.06/+0.05  gru_l +0.01/+0.01  lstm +0.06/+0.06  pure_ +0.10/+0.09  mlp +0.04/+0.06
+   K3  p90    M1 soft rnn -0.04/-0.03  gru_l -0.02/-0.02  lstm +0.01/+0.00  pure_ +0.02/+0.02  mlp -0.06/-0.05
+   K6  median M1 raw  rnn +0.08/+0.07  gru_l +0.12/+0.12  lstm -0.02/-0.02  pure_ +0.14/+0.14  mlp +0.05/+0.05
+   K6  median M1 soft rnn +0.05/+0.06  gru_l +0.07/+0.07  lstm +0.01/+0.01  pure_ +0.06/+0.07  mlp +0.02/+0.03
+   K6  p90    M1 raw  rnn +0.02/+0.06  gru_l +0.06/+0.08  lstm +0.01/+0.03  pure_ +0.03/+0.04  mlp -0.11/-0.06
+   K6  p90    M1 soft rnn +0.04/+0.02  gru_l +0.04/+0.03  lstm +0.01/+0.00  pure_ +0.04/+0.04  mlp -0.02/-0.05
+   K10 median M1 raw  rnn +0.05/+0.05  gru_l +0.10/+0.10  lstm -0.02/-0.02  pure_ +0.10/+0.10  mlp +0.09/+0.09
+   K10 median M1 soft rnn +0.06/+0.07  gru_l +0.07/+0.08  lstm +0.01/+0.01  pure_ +0.02/+0.03  mlp +0.02/+0.02
+   K10 p90    M1 raw  rnn +0.06/+0.07  gru_l +0.01/+0.01  lstm +0.01/+0.01  pure_ +0.05/+0.05  mlp -0.06/-0.04
+   K10 p90    M1 soft rnn +0.02/-0.01  gru_l +0.03/+0.01  lstm +0.00/-0.00  pure_ -0.01/+0.00  mlp +0.04/+0.01

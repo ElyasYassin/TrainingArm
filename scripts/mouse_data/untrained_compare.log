@@ -1,0 +1,86 @@
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>if defined INCLUDE_CONDA_NVCC_BACKUP (
+set "INCLUDE="  
+ set "INCLUDE_CONDA_NVCC_BACKUP=" 
+) 
+
+C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\mouse_data>set "OCL_ICD_FILENAMES=" 
+6 mice, 203 reaches, 20 seeds x 4 architectures x 2 sets
+
+======================================================================================
+1  LEVEL vs M1 (per-reach, pooled over seeds; EQ = TOST p < .05 at +/-20%)
+======================================================================================
+  metric       arch            M1   trained  ratio   ovl     untrained  ratio   ovl
+  R2_skew      RNN          0.643      0.28   0.44  0.14         0.421   0.66  0.26
+  R2_skew      GRUlin       0.643     0.187   0.29  0.05         0.421   0.66  0.26
+  R2_skew      pureRNN      0.643    0.0932   0.15  0.00         0.281   0.44  0.12
+  R2_skew      MLP          0.643     0.296   0.46  0.15         0.174   0.27  0.07
+  Complex-eig  RNN          0.821     0.394   0.48  0.05          0.64   0.78  0.22
+  Complex-eig  GRUlin       0.821      0.32   0.39  0.00          0.64   0.78  0.22
+  Complex-eig  pureRNN      0.821     0.279   0.34  0.00         0.361   0.44  0.01
+  Complex-eig  MLP          0.821     0.542   0.66  0.12         0.355   0.43  0.08
+  Antisymmetry RNN          0.859     0.312   0.36  0.05         0.586   0.68  0.06
+  Antisymmetry GRUlin       0.859     0.239   0.28  0.00         0.586   0.68  0.06
+  Antisymmetry pureRNN      0.859      0.18   0.21  0.00         0.321   0.37  0.00
+  Antisymmetry MLP          0.859     0.549   0.64  0.12         0.297   0.35  0.03
+  Circulation  RNN         0.0906     0.102   1.13  0.54 EQ     0.0954   1.05  0.79 EQ
+  Circulation  GRUlin      0.0906       0.1   1.11  0.61 EQ     0.0954   1.05  0.79 EQ
+  Circulation  pureRNN     0.0906     0.088   0.97  0.83 EQ     0.0955   1.05  0.82 EQ
+  Circulation  MLP         0.0906    0.0917   1.01  0.93 EQ     0.0937   1.03  0.93 EQ
+  Tangling     RNN        1.8e+03  4.88e+04  27.12  0.10      1.02e+04   5.67  0.05
+  Tangling     GRUlin     1.8e+03   1.5e+05  83.05  0.02      1.02e+04   5.67  0.05
+  Tangling     pureRNN    1.8e+03  3.27e+05 181.70  0.00      3.78e+04  20.97  0.01
+  Tangling     MLP        1.8e+03  1.43e+04   7.94  0.07      3.24e+04  17.98  0.04
+
+======================================================================================
+2  COVARIATION vs M1 (within mouse, per reach; sig = seeds with |Z| > 1.96 out of 20)
+======================================================================================
+  metric       arch      trained: sig   med Z  untrained: sig   med Z  paired dZ  Wilcoxon p
+  R2_skew      RNN             0/20      +0.35        0/20       -0.39     +0.94      0.0014
+  R2_skew      GRUlin          0/20      +0.61        0/20       -0.39     +0.99      0.0004
+  R2_skew      pureRNN         0/20      +0.64        0/20       -0.99     +1.65      0.0000
+  R2_skew      MLP             0/20      -0.82       18/20       -2.28     +1.42      0.0000
+  Complex-eig  RNN             3/20      -1.24        1/20       +1.09     -2.47      0.0000
+  Complex-eig  GRUlin          2/20      -1.51        1/20       +1.09     -2.73      0.0000
+  Complex-eig  pureRNN         1/20      -0.97       13/20       +2.41     -3.27      0.0000
+  Complex-eig  MLP             6/20      -1.49        1/20       +1.13     -2.57      0.0000
+  Antisymmetry RNN             0/20      +0.13        0/20       +0.34     -0.38      0.0583
+  Antisymmetry GRUlin          0/20      +0.75        0/20       +0.34     +0.28      0.0240
+  Antisymmetry pureRNN         0/20      +0.29       11/20       +2.05     -1.48      0.0000
+  Antisymmetry MLP             1/20      -0.31        0/20       +0.35     -0.62      0.0004
+  Circulation  RNN             0/20      +0.21        1/20       +0.95     -0.80      0.0000
+  Circulation  GRUlin          0/20      -0.63        1/20       +0.95     -1.54      0.0000
+  Circulation  pureRNN         1/20      +0.03        0/20       +0.68     -0.67      0.0032
+  Circulation  MLP             0/20      -0.70        0/20       +0.54     -1.67      0.0000
+  Tangling     RNN             0/20      -0.09        0/20       +0.65     -0.90      0.0056
+  Tangling     GRUlin          0/20      +0.07        0/20       +0.65     -0.55      0.0007
+  Tangling     pureRNN         0/20      -0.30        0/20       -0.81     +0.55      0.0172
+  Tangling     MLP             0/20      -0.81       16/20       -2.30     +1.60      0.0000
+
+======================================================================================
+2  COVARIATION vs kinematics (within mouse, per reach; sig = seeds with |Z| > 1.96 out of 20)
+======================================================================================
+  metric       arch      trained: sig   med Z  untrained: sig   med Z  paired dZ  Wilcoxon p
+  R2_skew      RNN             9/20      +1.89       20/20       +3.16     -1.58      0.0000
+  R2_skew      GRUlin          1/20      +1.12       20/20       +3.16     -2.08      0.0000
+  R2_skew      pureRNN         7/20      +1.81        4/20       +1.21     +0.55      0.2024
+  R2_skew      MLP             1/20      +1.21        0/20       +0.59     +0.67      0.0001
+  Complex-eig  RNN             6/20      +1.68       13/20       +2.20     -0.71      0.0192
+  Complex-eig  GRUlin          2/20      +0.96       13/20       +2.20     -1.36      0.0002
+  Complex-eig  pureRNN         5/20      +1.27       14/20       +2.19     -0.75      0.0003
+  Complex-eig  MLP             1/20      +0.62       15/20       +2.34     -1.69      0.0000
+  Antisymmetry RNN             0/20      -0.05        0/20       -0.08     +0.06      0.8408
+  Antisymmetry GRUlin          0/20      -0.97        0/20       -0.08     -0.70      0.0049
+  Antisymmetry pureRNN         3/20      -0.90        5/20       +1.58     -2.45      0.0000
+  Antisymmetry MLP             0/20      -0.17        5/20       +1.81     -2.07      0.0000
+  Circulation  RNN            20/20      +6.54       20/20       +9.85     -2.96      0.0000
+  Circulation  GRUlin         20/20      +5.52       20/20       +9.85     -4.10      0.0000
+  Circulation  pureRNN        10/20      +2.04       20/20       +9.86     -7.51      0.0000
+  Circulation  MLP            20/20      +5.56       20/20      +11.12     -5.73      0.0000
+  Tangling     RNN             2/20      +1.09        0/20       -0.40     +1.63      0.0000
+  Tangling     GRUlin          2/20      +0.29        0/20       -0.40     +0.77      0.0897
+  Tangling     pureRNN         1/20      +0.23        4/20       +1.30     -1.17      0.0002
+  Tangling     MLP             0/20      -0.48        3/20       +1.66     -1.99      0.0000
+
+wrote untrained_compare.json
+Saved untrained_compare.png/.svg
