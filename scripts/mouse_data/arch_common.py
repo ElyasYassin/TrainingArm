@@ -24,9 +24,11 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+import os
 import numpy as np
 import torch
 import torch.nn as nn
+from typing import List
 
 # Reuse the battle-tested OpenSim parsers from the flat-trial RNN pipeline.
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # scripts/
@@ -48,7 +50,7 @@ DROPOUT     = 0.2
 # degenerate OpenSim result -- drop it (same logic as rnn_kinematics_jpca).
 ACT_MIN = 0.01
 
-DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+DEVICE = os.environ.get("ARCH_DEVICE") or ("cuda" if torch.cuda.is_available() else "cpu")
 
 
 # ---------------------------------------------------------------------------
@@ -256,6 +258,154 @@ class MusclePureRNN(nn.Module):
         """x: (1, T, F) -> (T, HIDDEN_SIZE) last-layer RNN hidden states."""
         out, _ = self.rnn(x)
         return out.squeeze(0)
+
+
+STEP_MS = (50.0 / 150.0) / 88 * 1000      # network time step, ~3.79 ms (= arch_cue_train.STEP_MS)
+
+
+@torch.jit.script
+def _leaky_layer(x: torch.Tensor, w_ih: torch.Tensor, w_hh: torch.Tensor, b: torch.Tensor,
+                 a: float) -> torch.Tensor:
+    """One leaky tanh layer over a (B, T, F) sequence (TorchScript: ~2x faster than eager)."""
+    xi = torch.matmul(x, w_ih.t()) + b
+    h = torch.zeros(x.shape[0], w_hh.shape[0], dtype=x.dtype, device=x.device)
+    outs: List[torch.Tensor] = []
+    for t in range(x.shape[1]):
+        h = (1.0 - a) * h + a * torch.tanh(xi[:, t] + torch.matmul(h, w_hh.t()))
+        outs.append(h)
+    return torch.stack(outs, 1)
+
+
+class LeakyRNN(nn.Module):
+    """
+    Stacked leaky (continuous-time) tanh RNN, Euler-discretised:
+
+        h_t = (1 - a) h_{t-1} + a tanh(W_in x_t + W_rec h_{t-1} + b),   a = dt / tau
+
+    a = 1 recovers nn.RNN exactly. Each layer is an nn.RNNCell (same parameters and
+    initialisation as nn.RNN); dropout between layers as in nn.RNN. Returns
+    (outputs (B, T, H) of the last layer, None) so it is a drop-in for `.rnn`.
+    """
+
+    def __init__(self, input_size, hidden_size, num_layers, tau_ms, dt_ms=STEP_MS, dropout=0.0):
+        super().__init__()
+        self.alpha = float(dt_ms / tau_ms)
+        self.tau_ms = float(tau_ms)
+        self.cells = nn.ModuleList([nn.RNNCell(input_size if i == 0 else hidden_size, hidden_size,
+                                               nonlinearity="tanh") for i in range(num_layers)])
+        self.drop = nn.Dropout(dropout)
+        self.hidden_size = hidden_size
+
+    def forward(self, x):
+        inp = x
+        for li, cell in enumerate(self.cells):
+            inp = _leaky_layer(inp, cell.weight_ih, cell.weight_hh, cell.bias_ih + cell.bias_hh,
+                               self.alpha)
+            if li < len(self.cells) - 1:
+                inp = self.drop(inp)
+        return inp, None
+
+
+class MuscleLeakyRNN(nn.Module):
+    """
+    MusclePureRNN with leaky (continuous-time) units of time constant TAU_MS: identical
+    width, depth, readout, initialisation family and training recipe; only the leak differs.
+    The standard firing-rate RNN of motor-cortex modelling (e.g. Sussillo et al. 2015). The
+    leak sets the units' memory in milliseconds, so information no longer has to survive
+    ~13 full state overwrites to span a 50 ms feedback delay at a 3.79 ms step.
+    PRE-SPECIFIED (2026-11-05, before any leaky network was trained): TAU_MS = 50 is the
+    primary model; 20 and 100 ms are sensitivity checks (MuscleLeakyRNN20 / 100).
+    """
+    TAU_MS = 50.0
+
+    def __init__(self, input_size: int, output_size: int):
+        super().__init__()
+        self.rnn = LeakyRNN(input_size, HIDDEN_SIZE, NUM_LAYERS, self.TAU_MS,
+                            dropout=DROPOUT if NUM_LAYERS > 1 else 0.0)
+        self.out = nn.Linear(HIDDEN_SIZE, output_size)
+
+    def forward(self, x):
+        out, _ = self.rnn(x)
+        return torch.sigmoid(self.out(out))
+
+    @torch.no_grad()
+    def hidden_states(self, x):
+        out, _ = self.rnn(x)
+        return out.squeeze(0)
+
+
+class MuscleMLPSmooth(nn.Module):
+    """
+    Control for the "recurrence = temporal smoothing" explanation: MuscleMLP whose input is
+    first passed through a FIXED causal exponential filter (time constant TAU_MS, not learned):
+        u_t = (1 - a) u_{t-1} + a x_t,  a = dt / tau,  u_{-1} = 0
+    so the network sees a smoothed, slightly lagged copy of its input but has no recurrence
+    and no learnable memory. Same layers, width, initialisation and training recipe as MuscleMLP.
+    PRE-SPECIFIED (2026-11-05, before training): tau = 20 ms primary, 50 ms secondary;
+    delays 25/50/100 ms; primary tests at delay 50: tangling vs GRU/MLP and noise robustness
+    (white and smooth noise) vs the recurrent networks.
+    """
+    TAU_MS = 20.0
+
+    def __init__(self, input_size: int, output_size: int):
+        super().__init__()
+        self.alpha = float(STEP_MS / self.TAU_MS)
+        self.fc1 = nn.Linear(input_size, HIDDEN_SIZE)
+        self.fc2 = nn.Linear(HIDDEN_SIZE, HIDDEN_SIZE)
+        self.drop = nn.Dropout(DROPOUT)
+        self.out = nn.Linear(HIDDEN_SIZE, output_size)
+
+    def smooth(self, x):
+        squeeze = x.dim() == 2
+        if squeeze:
+            x = x.unsqueeze(0)
+        a, u, outs = self.alpha, torch.zeros_like(x[:, 0]), []
+        for t in range(x.shape[1]):
+            u = (1 - a) * u + a * x[:, t]
+            outs.append(u)
+        y = torch.stack(outs, 1)
+        return y.squeeze(0) if squeeze else y
+
+    def _hidden(self, x):
+        h = torch.tanh(self.fc1(self.smooth(x)))
+        return torch.tanh(self.fc2(h))
+
+    def forward(self, x):
+        return torch.sigmoid(self.out(self.drop(self._hidden(x))))
+
+    @torch.no_grad()
+    def hidden_states(self, x):
+        if x.dim() == 3:
+            x = x.squeeze(0)
+        return self._hidden(x)
+
+
+class MuscleMLPSmooth50(MuscleMLPSmooth):
+    TAU_MS = 50.0
+
+
+class MuscleOrthoRNN(MusclePureRNN):
+    """
+    MusclePureRNN with ORTHOGONAL initialisation of the recurrent weights (both layers,
+    gain 1; Saxe et al. 2014, Le et al. 2015): the standard remedy for vanilla RNNs that must
+    carry information over many steps. Architecture, input weights, biases, readout and the
+    training recipe are unchanged; untrained twins share this initialisation.
+    PRE-SPECIFIED (2026-11-05, before training): primary test at delay 50 = tangling vs the
+    vanilla RNN and the GRU, with held-out fit and the trained-vs-untrained effect as checks.
+    """
+
+    def __init__(self, input_size: int, output_size: int):
+        super().__init__(input_size, output_size)
+        for li in range(NUM_LAYERS):
+            nn.init.orthogonal_(getattr(self.rnn, f"weight_hh_l{li}"), gain=1.0)
+
+
+class MuscleLeakyRNN20(MuscleLeakyRNN):
+    TAU_MS = 20.0
+
+
+class MuscleLeakyRNN100(MuscleLeakyRNN):
+    TAU_MS = 100.0
 
 
 class MuscleMLP(nn.Module):

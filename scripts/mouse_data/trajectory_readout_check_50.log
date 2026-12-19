@@ -1,0 +1,20 @@
+Delay 50, K = 6, 13 mice, 20 seeds. Procrustes similarity of each network layer (median over mice) to:
+                             M1  muscles kinematics
+  GRU (MLP head)          0.898    0.828      0.890
+  GRU + linear readout    0.897    0.838      0.889
+  LSTM h                  0.866    0.866      0.889
+  LSTM cell c             0.919    0.795      0.891
+  Vanilla RNN             0.838    0.799      0.844
+  MLP                     0.852    0.801      0.865
+
+Paired over mice, similarity to M1:
+  GRU (MLP head) > GRU + linear readout: 12/13, p 0.0081
+  GRU + linear readout > LSTM h: 10/13, p 0.0266
+  LSTM cell c > LSTM h: 11/13, p 0.0017
+  GRU + linear readout > Vanilla RNN: 13/13, p 0.0002
+  GRU + linear readout > MLP: 12/13, p 0.0005
+  LSTM h > MLP: 11/13, p 0.0061
+  LSTM cell c > GRU (MLP head): 10/13, p 0.0479
+  Vanilla RNN > MLP: 3/13, p 0.2734
+
+Within mouse, across the 6 layers: corr(similarity to muscles, similarity to M1) median -0.00

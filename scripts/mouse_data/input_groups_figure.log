@@ -1,0 +1,41 @@
+  ran MLP
+  ran MLP untrained
+  ran RNN
+  ran RNN untrained
+  ran GRU
+  ran GRU untrained
+  ran LSTM
+  ran LSTM untrained
+Delay 50 ms, 13 mice. similarity: top 3 PCs; tangling: median Q, top 6 PCs, / same mouse's M1
+M1 tangling median 0.0537
+  Other mice's M1        sim 0.898 [0.816-0.925]   tangling x M1   1.25 [0.46-1.73]
+  LSTM                   sim 0.892 [0.800-0.940]   tangling x M1   2.64 [1.18-3.60]
+  GRU                    sim 0.883 [0.815-0.939]   tangling x M1   2.43 [1.16-3.61]
+  All kinematics         sim 0.874 [0.731-0.927]   tangling x M1   3.10 [1.49-4.51]
+  Elbow position         sim 0.869 [0.669-0.934]   tangling x M1   1.64 [0.46-7.81]
+  Hand position          sim 0.868 [0.642-0.925]   tangling x M1   1.95 [0.58-8.13]
+  Joint angles           sim 0.838 [0.678-0.923]   tangling x M1   2.91 [0.79-5.29]
+  MLP                    sim 0.836 [0.668-0.920]   tangling x M1   5.96 [2.40-11.84]
+  Fiber length           sim 0.823 [0.673-0.921]   tangling x M1   2.07 [0.75-5.38]
+  RNN                    sim 0.815 [0.709-0.902]   tangling x M1   3.85 [2.11-5.84]
+  MLP untrained          sim 0.762 [0.556-0.864]   tangling x M1   8.73 [3.68-18.05]
+  GRU untrained          sim 0.744 [0.525-0.876]   tangling x M1   3.91 [1.91-6.65]
+  LSTM untrained         sim 0.743 [0.521-0.882]   tangling x M1   2.75 [1.36-4.78]
+  RNN untrained          sim 0.738 [0.531-0.851]   tangling x M1   6.67 [2.93-11.39]
+  Tendon force           sim 0.668 [0.551-0.856]   tangling x M1   7.52 [4.47-14.24]
+  Phase-randomised M1    sim 0.664 [0.512-0.820]   tangling x M1  18.46 [3.91-50.84]
+  Muscle activation      sim 0.653 [0.479-0.833]   tangling x M1  10.03 [4.35-24.02]
+  Fiber velocity         sim 0.522 [0.372-0.608]   tangling x M1  16.16 [5.38-34.01]
+  Joint speeds           sim 0.513 [0.329-0.640]   tangling x M1   9.35 [5.71-20.08]
+
+paired tests over mice (Wilcoxon):
+  GRU vs MLP: sim higher 12/13 p 0.0034 | tangling lower 13/13 p 0.0002
+  LSTM vs MLP: sim higher 12/13 p 0.0034 | tangling lower 13/13 p 0.0002
+  RNN vs MLP: sim higher 3/13 p 0.4548 | tangling lower 13/13 p 0.0002
+  GRU vs All kinematics: sim higher 10/13 p 0.0479 | tangling lower 9/13 p 0.0398
+  LSTM vs All kinematics: sim higher 11/13 p 0.0327 | tangling lower 10/13 p 0.0398
+  MLP vs All kinematics: sim higher 4/13 p 0.0327 | tangling lower 0/13 p 0.0002
+  RNN vs All kinematics: sim higher 2/13 p 0.0266 | tangling lower 1/13 p 0.0017
+  GRU vs GRU untrained: sim higher 12/13 p 0.0007 | tangling lower 13/13 p 0.0002
+  LSTM vs LSTM untrained: sim higher 12/13 p 0.0007 | tangling lower 12/13 p 0.0024
+  All kinematics vs Muscle activation: sim higher 13/13 p 0.0002 | tangling lower 13/13 p 0.0002

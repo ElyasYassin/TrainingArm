@@ -65,13 +65,16 @@ from torch.utils.data import DataLoader, TensorDataset
 
 from arch_common import (
     MuscleRNN, MuscleGRULinear, MusclePureRNN, MuscleMLP, MuscleLSTM, DEVICE,
+    MuscleLeakyRNN, MuscleLeakyRNN20, MuscleLeakyRNN100, MuscleOrthoRNN, MuscleMLPSmooth, MuscleMLPSmooth50,
     load_reaches_by_mouse, neural_mice,
 )
 
 HERE = Path(__file__).parent
 SEEDS_ALL = json.load(open(HERE / "arch_seeds.json"))["seeds"]
 ARCHS = {"rnn": MuscleRNN, "gru_linear": MuscleGRULinear, "pure_rnn": MusclePureRNN}
-ARCHS_EXTRA = {"lstm": MuscleLSTM}                  # opt-in via --archs lstm
+ARCHS_EXTRA = {"lstm": MuscleLSTM, "leaky_rnn": MuscleLeakyRNN, "leaky_rnn20": MuscleLeakyRNN20,
+               "leaky_rnn100": MuscleLeakyRNN100, "ortho_rnn": MuscleOrthoRNN,
+               "mlp_smooth20": MuscleMLPSmooth, "mlp_smooth50": MuscleMLPSmooth50}                  # opt-in via --archs lstm
 ARCHS_NOCUE = {**ARCHS, "mlp": MuscleMLP}
 PREP, GO_WIDTH = 20, 3
 STEP_MS = (50.0 / 150.0) / 88 * 1000      # 1/3 s window over 89 samples ~ 3.79 ms

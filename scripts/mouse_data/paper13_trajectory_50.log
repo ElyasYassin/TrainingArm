@@ -1,0 +1,34 @@
+  ran GRU
+  ran GRU untrained
+  ran LSTM
+  ran Vanilla RNN
+  ran MLP
+
+Delay 50 ms. Procrustes similarity to the same mouse's M1 (top-6 PCs), median over 13 mice (nets: mean over 20 seeds per mouse)
+  GRU            0.898  [0.810-0.934]
+  GRU untrained  0.818  [0.666-0.886]
+  LSTM           0.866  [0.778-0.938]
+  Vanilla RNN    0.838  [0.702-0.902]
+  MLP            0.852  [0.677-0.922]
+  Kinematics     0.885  [0.741-0.932]
+  Muscles        0.759  [0.571-0.822]
+
+Paired over mice (Wilcoxon), trained GRU vs ...
+  GRU > GRU untrained  12/13 mice, p 0.0005
+  GRU > LSTM           10/13 mice, p 0.0034
+  GRU > Vanilla RNN    13/13 mice, p 0.0002
+  GRU > MLP            13/13 mice, p 0.0002
+  GRU > Kinematics     10/13 mice, p 0.0215
+  GRU > Muscles        13/13 mice, p 0.0002
+
+Own-mouse vs other-mouse M1 (mean similarity; p = permutation over mice)
+  GRU            own 0.891 other 0.893  p 0.688
+  GRU untrained  own 0.792 other 0.798  p 0.783
+  LSTM           own 0.872 other 0.879  p 0.942
+  Vanilla RNN    own 0.841 other 0.846  p 0.934
+  MLP            own 0.840 other 0.847  p 0.889
+  Kinematics     own 0.868 other 0.866  p 0.381
+  Muscles        own 0.737 other 0.745  p 0.900
+
+examples: ['56', '97', '58', '168'] 
+wrote C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\scripts\images\final_figures\mouse_trajectories.png

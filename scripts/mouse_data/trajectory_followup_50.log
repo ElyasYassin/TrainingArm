@@ -1,0 +1,132 @@
+Delay 50 ms, 13 mice, 498 reaches. Data dims: {'Joint angles': 4, 'Joint speeds': 4, 'Hand position': 3, 'Elbow position': 3, 'Kinematics (all 14)': 14, 'Fiber length': 21, 'Fiber velocity': 21, 'Proprio (FL+FV)': 42, 'Tendon force': 21, 'Muscle activation': 21, 'Kin + proprio': 56}
+
+=== K = 3: Procrustes similarity to the same mouse's M1, median [min-max] over mice (* = system has fewer than K dims, zero-padded, so similarity is capped)
+  Other mice's M1         0.898 [0.816-0.925]
+  GRU trained             0.890 [0.822-0.940]
+  Kinematics (all 14)     0.874 [0.731-0.927]
+  Elbow position          0.869 [0.669-0.934]
+  Hand position           0.868 [0.642-0.925]
+  Kin + proprio           0.856 [0.740-0.922]
+  Proprio (FL+FV)         0.849 [0.714-0.911]
+  Joint angles            0.838 [0.678-0.923]
+  LSTM trained            0.838 [0.778-0.944]
+  MLP trained             0.836 [0.668-0.920]
+  Fiber length            0.823 [0.673-0.921]
+  Vanilla RNN trained     0.815 [0.709-0.902]
+  MLP untrained           0.762 [0.556-0.864]
+  GRU untrained           0.744 [0.525-0.876]
+  Tendon force            0.668 [0.551-0.856]
+  Phase-randomised M1     0.664 [0.512-0.820]
+  Muscle activation       0.653 [0.479-0.833]
+  Fiber velocity          0.522 [0.372-0.608]
+  Joint speeds            0.513 [0.329-0.640]
+  GRU trained > MLP trained: 12/13 mice, p 0.0007
+  LSTM trained > MLP trained: 10/13 mice, p 0.0266
+  Vanilla RNN trained > MLP trained: 3/13 mice, p 0.4548
+  GRU trained > LSTM trained: 10/13 mice, p 0.0105
+  GRU trained > Vanilla RNN trained: 13/13 mice, p 0.0002
+  LSTM trained > Vanilla RNN trained: 11/13 mice, p 0.0327
+  LSTM trained > Kinematics (all 14): 6/13 mice, p 0.7869
+  Vanilla RNN trained > Kinematics (all 14): 2/13 mice, p 0.0266
+  GRU trained > Kinematics (all 14): 11/13 mice, p 0.0215
+  MLP trained > Kinematics (all 14): 4/13 mice, p 0.0327
+  Kinematics (all 14) > Muscle activation: 13/13 mice, p 0.0002
+  Kinematics (all 14) > Proprio (FL+FV): 10/13 mice, p 0.0398
+  GRU trained > Phase-randomised M1: 13/13 mice, p 0.0002
+  Kinematics (all 14) > Phase-randomised M1: 12/13 mice, p 0.0005
+  Muscle activation > Phase-randomised M1: 7/13 mice, p 0.8926
+
+=== K = 6: Procrustes similarity to the same mouse's M1, median [min-max] over mice (* = system has fewer than K dims, zero-padded, so similarity is capped)
+  Other mice's M1         0.914 [0.848-0.934]
+  GRU trained             0.898 [0.810-0.934]
+  Kinematics (all 14)     0.885 [0.741-0.932]
+  LSTM trained            0.866 [0.778-0.938]
+  Elbow position        * 0.854 [0.665-0.917]
+  MLP trained             0.852 [0.677-0.922]
+  Hand position         * 0.845 [0.638-0.907]
+  Kin + proprio           0.839 [0.761-0.919]
+  Vanilla RNN trained     0.838 [0.702-0.902]
+  Proprio (FL+FV)         0.827 [0.737-0.908]
+  Joint angles          * 0.820 [0.678-0.914]
+  GRU untrained           0.818 [0.666-0.886]
+  Fiber length            0.818 [0.677-0.911]
+  MLP untrained           0.796 [0.674-0.890]
+  Tendon force            0.772 [0.581-0.833]
+  Muscle activation       0.759 [0.571-0.822]
+  Phase-randomised M1     0.698 [0.524-0.840]
+  Fiber velocity          0.546 [0.415-0.633]
+  Joint speeds          * 0.543 [0.354-0.662]
+  GRU trained > MLP trained: 13/13 mice, p 0.0002
+  LSTM trained > MLP trained: 11/13 mice, p 0.0061
+  Vanilla RNN trained > MLP trained: 3/13 mice, p 0.2734
+  GRU trained > LSTM trained: 10/13 mice, p 0.0034
+  GRU trained > Vanilla RNN trained: 13/13 mice, p 0.0002
+  LSTM trained > Vanilla RNN trained: 11/13 mice, p 0.0017
+  LSTM trained > Kinematics (all 14): 7/13 mice, p 0.7869
+  Vanilla RNN trained > Kinematics (all 14): 2/13 mice, p 0.0327
+  GRU trained > Kinematics (all 14): 10/13 mice, p 0.0215
+  MLP trained > Kinematics (all 14): 4/13 mice, p 0.0398
+  Kinematics (all 14) > Muscle activation: 13/13 mice, p 0.0002
+  Kinematics (all 14) > Proprio (FL+FV): 11/13 mice, p 0.0061
+  GRU trained > Phase-randomised M1: 13/13 mice, p 0.0002
+  Kinematics (all 14) > Phase-randomised M1: 12/13 mice, p 0.0007
+  Muscle activation > Phase-randomised M1: 10/13 mice, p 0.1465
+
+=== K = 10: Procrustes similarity to the same mouse's M1, median [min-max] over mice (* = system has fewer than K dims, zero-padded, so similarity is capped)
+  Other mice's M1         0.914 [0.850-0.936]
+  GRU trained             0.904 [0.811-0.938]
+  Kinematics (all 14)     0.887 [0.743-0.933]
+  LSTM trained            0.878 [0.783-0.944]
+  MLP trained             0.860 [0.680-0.924]
+  Elbow position        * 0.850 [0.664-0.913]
+  Hand position         * 0.841 [0.631-0.904]
+  Vanilla RNN trained     0.841 [0.704-0.901]
+  Kin + proprio           0.841 [0.766-0.922]
+  Proprio (FL+FV)         0.824 [0.742-0.907]
+  GRU untrained           0.819 [0.671-0.888]
+  Fiber length            0.815 [0.677-0.908]
+  Joint angles          * 0.812 [0.671-0.910]
+  MLP untrained           0.799 [0.681-0.893]
+  Tendon force            0.783 [0.596-0.851]
+  Muscle activation       0.767 [0.583-0.845]
+  Phase-randomised M1     0.713 [0.556-0.826]
+  Fiber velocity          0.553 [0.421-0.637]
+  Joint speeds          * 0.542 [0.355-0.658]
+  GRU trained > MLP trained: 13/13 mice, p 0.0002
+  LSTM trained > MLP trained: 11/13 mice, p 0.0061
+  Vanilla RNN trained > MLP trained: 3/13 mice, p 0.1677
+  GRU trained > LSTM trained: 10/13 mice, p 0.0105
+  GRU trained > Vanilla RNN trained: 13/13 mice, p 0.0002
+  LSTM trained > Vanilla RNN trained: 12/13 mice, p 0.0007
+  LSTM trained > Kinematics (all 14): 7/13 mice, p 0.4548
+  Vanilla RNN trained > Kinematics (all 14): 2/13 mice, p 0.0327
+  GRU trained > Kinematics (all 14): 12/13 mice, p 0.0034
+  MLP trained > Kinematics (all 14): 4/13 mice, p 0.1099
+  Kinematics (all 14) > Muscle activation: 13/13 mice, p 0.0002
+  Kinematics (all 14) > Proprio (FL+FV): 11/13 mice, p 0.0061
+  GRU trained > Phase-randomised M1: 13/13 mice, p 0.0002
+  Kinematics (all 14) > Phase-randomised M1: 12/13 mice, p 0.0005
+  Muscle activation > Phase-randomised M1: 10/13 mice, p 0.1677
+
+=== Per-PC capture: correlation over time of M1 PC k with the aligned system's PC k (median over mice)
+  M1 variance explained: PC1 66.8% PC2 20.1% PC3 6.2% PC4 3.3% PC5 1.6% PC6 0.9% PC7 0.5% PC8 0.3% PC9 0.1% PC10 0.1%
+  aligned with K = 6:
+    GRU trained            +0.96 +0.95 +0.93 +0.90 +0.81 +0.54
+    LSTM trained           +0.95 +0.95 +0.93 +0.87 +0.83 +0.48
+    Vanilla RNN trained    +0.95 +0.94 +0.92 +0.87 +0.74 +0.59
+    MLP trained            +0.94 +0.92 +0.90 +0.87 +0.74 +0.57
+    GRU untrained          +0.86 +0.91 +0.89 +0.84 +0.67 +0.71
+    Kinematics (all 14)    +0.93 +0.89 +0.81 +0.83 +0.65 +0.75
+    Proprio (FL+FV)        +0.89 +0.88 +0.75 +0.77 +0.64 +0.64
+    Muscle activation      +0.89 +0.87 +0.83 +0.80 +0.70 +0.49
+    Phase-randomised M1    +0.71 +0.81 +0.75 +0.79 +0.69 +0.74
+  aligned with K = 10:
+    GRU trained            +0.96 +0.95 +0.93 +0.92 +0.91 +0.85 +0.86 +0.78 +0.75 +0.55
+    LSTM trained           +0.95 +0.95 +0.94 +0.90 +0.89 +0.83 +0.80 +0.76 +0.70 +0.60
+    Vanilla RNN trained    +0.95 +0.95 +0.93 +0.91 +0.86 +0.85 +0.82 +0.74 +0.74 +0.60
+    MLP trained            +0.94 +0.92 +0.90 +0.89 +0.79 +0.78 +0.76 +0.74 +0.75 +0.70
+    GRU untrained          +0.86 +0.91 +0.90 +0.85 +0.75 +0.78 +0.71 +0.73 +0.74 +0.62
+    Kinematics (all 14)    +0.93 +0.89 +0.81 +0.83 +0.73 +0.76 +0.63 +0.61 +0.58 +0.55
+    Proprio (FL+FV)        +0.89 +0.88 +0.76 +0.78 +0.66 +0.67 +0.68 +0.63 +0.67 +0.51
+    Muscle activation      +0.91 +0.88 +0.85 +0.82 +0.82 +0.73 +0.71 +0.70 +0.67 +0.64
+    Phase-randomised M1    +0.73 +0.82 +0.76 +0.80 +0.76 +0.81 +0.77 +0.80 +0.77 +0.74

@@ -1,0 +1,38 @@
+per-reach split scores ready
+
+===== delay 25 ms, GRU (20 seeds) =====
+A. across mice: similarity median 0.902; vs M1 tangling rho -0.13 (p 0.668, partial|reach count -0.01); vs net tangling rho +0.01 (p 0.986); vs reach count rho +0.17
+B. split by kin tangling: similarity low half - high half = +0.006 (low better in 7/13 mice); random-split null -0.001, p(low > high) 0.204
+B. split by net tangling: similarity low half - high half = +0.025 (low better in 9/13 mice); random-split null +0.001, p(low > high) 0.010
+B. split by m1  tangling: similarity low half - high half = -0.016 (low better in 4/13 mice); random-split null +0.001, p(low > high) 0.965
+
+===== delay 25 ms, GRU untrained (20 seeds) =====
+A. across mice: similarity median 0.821; vs M1 tangling rho +0.19 (p 0.529, partial|reach count +0.20); vs net tangling rho -0.10 (p 0.748); vs reach count rho -0.13
+B. split by kin tangling: similarity low half - high half = +0.020 (low better in 11/13 mice); random-split null +0.000, p(low > high) 0.055
+B. split by net tangling: similarity low half - high half = +0.020 (low better in 10/13 mice); random-split null +0.002, p(low > high) 0.060
+B. split by m1  tangling: similarity low half - high half = +0.000 (low better in 7/13 mice); random-split null +0.002, p(low > high) 0.542
+
+===== delay 25 ms, MLP (20 seeds) =====
+A. across mice: similarity median 0.855; vs M1 tangling rho +0.18 (p 0.566, partial|reach count +0.10); vs net tangling rho -0.27 (p 0.364); vs reach count rho -0.20
+B. split by kin tangling: similarity low half - high half = +0.017 (low better in 8/13 mice); random-split null +0.001, p(low > high) 0.090
+B. split by net tangling: similarity low half - high half = +0.036 (low better in 10/13 mice); random-split null +0.000, p(low > high) 0.005
+B. split by m1  tangling: similarity low half - high half = -0.018 (low better in 4/13 mice); random-split null +0.000, p(low > high) 0.896
+
+===== delay 50 ms, GRU (20 seeds) =====
+A. across mice: similarity median 0.898; vs M1 tangling rho -0.02 (p 0.943, partial|reach count +0.12); vs net tangling rho +0.30 (p 0.325); vs reach count rho +0.14
+B. split by kin tangling: similarity low half - high half = +0.007 (low better in 7/13 mice); random-split null +0.000, p(low > high) 0.274
+B. split by net tangling: similarity low half - high half = +0.028 (low better in 12/13 mice); random-split null +0.001, p(low > high) 0.005
+B. split by m1  tangling: similarity low half - high half = -0.013 (low better in 6/13 mice); random-split null +0.000, p(low > high) 0.935
+
+===== delay 50 ms, GRU untrained (20 seeds) =====
+A. across mice: similarity median 0.818; vs M1 tangling rho +0.11 (p 0.721, partial|reach count +0.28); vs net tangling rho +0.43 (p 0.138); vs reach count rho +0.02
+B. split by kin tangling: similarity low half - high half = +0.021 (low better in 9/13 mice); random-split null +0.001, p(low > high) 0.060
+B. split by net tangling: similarity low half - high half = +0.008 (low better in 6/13 mice); random-split null -0.001, p(low > high) 0.299
+B. split by m1  tangling: similarity low half - high half = +0.004 (low better in 9/13 mice); random-split null +0.002, p(low > high) 0.458
+
+===== delay 50 ms, MLP (20 seeds) =====
+A. across mice: similarity median 0.852; vs M1 tangling rho +0.06 (p 0.845, partial|reach count +0.09); vs net tangling rho -0.53 (p 0.061); vs reach count rho -0.05
+B. split by kin tangling: similarity low half - high half = +0.016 (low better in 11/13 mice); random-split null -0.000, p(low > high) 0.075
+B. split by net tangling: similarity low half - high half = +0.034 (low better in 9/13 mice); random-split null -0.001, p(low > high) 0.005
+B. split by m1  tangling: similarity low half - high half = -0.014 (low better in 3/13 mice); random-split null -0.003, p(low > high) 0.925
+wrote C:\Users\Elyas\OneDrive - The University of Colorado Denver\Desktop\temp\TrainingArm\results\11_population_trajectories\pc_tangling_split

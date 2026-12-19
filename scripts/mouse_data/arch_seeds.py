@@ -38,6 +38,7 @@ from torch.utils.data import DataLoader, TensorDataset
 
 from arch_common import (
     MuscleRNN, MuscleMLP, MuscleGRULinear, MusclePureRNN, MuscleLSTM, DEVICE,
+    MuscleLeakyRNN, MuscleLeakyRNN20, MuscleLeakyRNN100, MuscleOrthoRNN,
     load_reaches_by_mouse, neural_mice,
 )
 
@@ -54,7 +55,9 @@ PATIENCE = 40
 ARCHS = [("rnn", MuscleRNN, True), ("gru_linear", MuscleGRULinear, True),
          ("pure_rnn", MusclePureRNN, True), ("mlp", MuscleMLP, False)]
 OUT = HERE / "arch_seeds.json"
-EXTRA = {"lstm": (MuscleLSTM, True)}       # opt-in via --archs; written to arch_seeds_{archs}.json
+EXTRA = {"lstm": (MuscleLSTM, True), "leaky_rnn": (MuscleLeakyRNN, True),
+         "leaky_rnn20": (MuscleLeakyRNN20, True), "leaky_rnn100": (MuscleLeakyRNN100, True),
+         "ortho_rnn": (MuscleOrthoRNN, True)}       # opt-in via --archs; written to arch_seeds_{archs}.json
 
 
 def run_epoch(model, loader, optim, crit, train):

@@ -1,0 +1,46 @@
+
+=== Fig 1: Procrustes similarity to the same mouse's M1 (top-6 PCs, delay 50), per mouse = mean of 20 seeds
+  GRU trained   median 0.897 [0.802-0.932]
+  MLP trained   median 0.852 [0.677-0.922]
+  GRU untrained median 0.818 [0.666-0.886]
+  MLP untrained median 0.796 [0.674-0.890]
+  GRU trained > MLP trained: 12/13 mice, Wilcoxon p 0.0005, sign test p 0.0034
+  GRU trained > GRU untrained: 12/13 mice, Wilcoxon p 0.0007, sign test p 0.0034
+  MLP trained > MLP untrained: 11/13 mice, Wilcoxon p 0.0012, sign test p 0.0225
+  GRU training gain > MLP training gain: 12/13 mice, Wilcoxon p 0.0012, sign test p 0.0034
+  within-mouse (20 GRU seeds vs 20 MLP seeds, one-sided Mann-Whitney): p < .05 in 11/13 mice
+
+=== Fig 2: across-mouse tangling correlation vs the reach-count-only (fake-mouse) null
+  M1 tangling vs reach count: rho -0.73 p 0.0047
+  d0 GRU  trained: mean rho +0.19, fake-mouse median +0.23, p 0.642
+  d0 MLP  trained: mean rho +0.21, fake-mouse median +0.25, p 0.577
+  d25 GRU  trained: mean rho +0.58, fake-mouse median +0.26, p 0.040
+  d25 MLP  trained: mean rho -0.08, fake-mouse median +0.27, p 0.955
+  d50 GRU  trained: mean rho +0.45, fake-mouse median +0.35, p 0.303
+  d50 MLP  trained: mean rho +0.05, fake-mouse median +0.31, p 0.871
+  d100 GRU  trained: mean rho +0.33, fake-mouse median +0.31, p 0.403
+  d100 MLP  trained: mean rho +0.26, fake-mouse median +0.06, p 0.214
+  d0 GRU  training effect +0.07, fake median -0.15, p 0.224
+  d25 GRU  training effect +0.46, fake median -0.06, p 0.020
+  d50 GRU  training effect +0.36, fake median +0.03, p 0.045
+  d100 GRU  training effect +0.23, fake median -0.03, p 0.109
+  GRU training effect pooled over 4 delays +0.28, fake-mouse p 0.005
+  d0 MLP  training effect -0.21, fake median -0.15, p 0.637
+  d25 MLP  training effect -0.20, fake median -0.03, p 0.801
+  d50 MLP  training effect -0.12, fake median +0.05, p 0.736
+  d100 MLP  training effect +0.11, fake median -0.13, p 0.149
+  MLP training effect pooled over 4 delays -0.10, fake-mouse p 0.637
+
+=== Fig 3: strong seeds (rho > 0, p < .05) per network vs MLP; seed bootstrap 10000x + two mouse-level nulls
+  d0 GRU              strong  0/20 vs MLP 0: seed-bootstrap p 1.0000, mouse-label perm p 0.9171, fake-mouse p 0.687
+  d0 Vanilla RNN      strong  0/20 vs MLP 0: seed-bootstrap p 1.0000, mouse-label perm p 0.9038, fake-mouse p 0.801
+  d0 LSTM (GRU-like)  strong  0/20 vs MLP 0: seed-bootstrap p 1.0000, mouse-label perm p 0.9202, fake-mouse p 0.682
+  d25 GRU              strong 12/20 vs MLP 0: seed-bootstrap p 0.0000, mouse-label perm p 0.0074, fake-mouse p 0.020
+  d25 Vanilla RNN      strong  4/20 vs MLP 0: seed-bootstrap p 0.0093, mouse-label perm p 0.0292, fake-mouse p 0.338
+  d25 LSTM (GRU-like)  strong  8/20 vs MLP 0: seed-bootstrap p 0.0000, mouse-label perm p 0.0136, fake-mouse p 0.080
+  d50 GRU              strong  5/20 vs MLP 0: seed-bootstrap p 0.0037, mouse-label perm p 0.0290, fake-mouse p 0.239
+  d50 Vanilla RNN      strong  4/20 vs MLP 0: seed-bootstrap p 0.0111, mouse-label perm p 0.0330, fake-mouse p 0.333
+  d50 LSTM (GRU-like)  strong  9/20 vs MLP 0: seed-bootstrap p 0.0000, mouse-label perm p 0.0082, fake-mouse p 0.085
+  d100 GRU              strong  4/20 vs MLP 0: seed-bootstrap p 0.0122, mouse-label perm p 0.0293, fake-mouse p 0.303
+  d100 Vanilla RNN      strong  0/20 vs MLP 0: seed-bootstrap p 1.0000, mouse-label perm p 0.9316, fake-mouse p 0.935
+  d100 LSTM (GRU-like)  strong  3/20 vs MLP 0: seed-bootstrap p 0.0378, mouse-label perm p 0.0436, fake-mouse p 0.368
